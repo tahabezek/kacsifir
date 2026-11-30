@@ -3,6 +3,102 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-11-30 turu
+
+**Tur notu:** Reddit, X ve Ekşi Sözlük'ün canlı sıralamalarına bu turda güvenilir biçimde ulaşılamadı (yalnızca üçüncü taraf yansıları göründü); bu yüzden viral eğilim iddiası yapılmadı. Öneriler, bilinen "sayı ve ölçek" kalıplarından ve doğrulanabilir bilimsel kaynaklardan seçildi. Web aramasıyla doğrulananlar: PRB 117 milyar tahmini, Rubik küpü konum sayısı, Egevang ve arkadaşlarının (PNAS 2010) göç ölçümü, Sender ve arkadaşlarının (PLOS Biology 2016) hücre sayımı, Dünya'nın 2027 günberi anı. Diğer değerler (İstanbul alanı, kar yoğunluğu, piramit kütlesi) yayından önce birincil kaynakla teyit edilmeli. Önceki turlarla çakışan konular (Webb, Sezar'ın nefesi, Ay'a yürüyüş, ağaç sayısı, DNA/DVD vb.) bilerek tekrarlanmadı.
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Dünya'da şimdiye kadar yaşamış her 100 insandan yalnızca 7'si şu an hayatta
+- Kanca: Dünya'da şimdiye kadar yaşamış her 100 insandan kaçı şu anda hayatta?
+- Sayılar: PRB tahmini: şimdiye kadar doğan ≈ **117 milyar** insan. Bugünkü nüfus ≈ 8,2 milyar. Oran: 8,2 ÷ 117 = **0,070 ≈ %7**. Ters çevirirsek: (117 − 8,2) ÷ 8,2 = **≈ 13,3 geçmiş insan, yaşayan her kişiye karşılık**. (PRB, 2022 nüfusu ≈ 7,96 milyarla %6,8 hesaplar.)
+- Kaynaklar: https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/ (PRB, 117 milyar ve %6,8) · https://pubmed.ncbi.nlm.nih.gov/12288594/ (Haub'un yöntem makalesi). Güncel nüfus için BM Dünya Nüfus Beklentileri.
+- Görsel metafor: Bir sinema salonu yerine "nesil çekmeceleri": uzun bir arşiv dolabında her çekmece bir dönem; en sağdaki ince çekmece bugün. Çekmeceler tarih boyunca dolarken kırmızı kalem yalnızca bugünün ince şeridini işaretler. Sıfır, o ince şeritte kendini arar.
+- Türkiye bağlantısı: Anadolu'ya özgü katmanlar: Göbeklitepe, Hititler, Bizans, Osmanlı; "bugün Türkiye'de yaşayan 86,5 milyon kişi" şeridi (TÜİK, 1 Ekim 2026: 86.502.286) bütün tarihe oranla bir kıl kalınlığı.
+- Neden şimdi / tarih: Tarihsiz, ama yılbaşı "bir yıl daha" temasıyla uyar.
+- Puan (1-10): 9 · Soru tek cümle ve cevap şaşırtıcı; her yaştan kişi bunu bir arkadaşına gönderir; doğruluk güveni orta (tahmin).
+- Tuzaklar: 117 milyar bir tahmindir; PRB, tarih öncesi için veri bulunmadığını açıkça yazar. Başlangıç tarihi (modern insanın ilk görülüşü) varsayımı sonucu değiştirir (eski sürümlerde 105 ve 108 milyar). "Kesin" denmez; "yaklaşık" denir.
+
+### Bir insanın vücudunda 30 trilyon hücre var: bu, Dünya nüfusunun 3.700 katı
+- Kanca: Senin vücudundaki hücre sayısı, Dünya'daki insan sayısından kaç kat fazla?
+- Sayılar: Referans yetişkin erkek ≈ **30 trilyon** insan hücresi (3,0×10¹³). Dünya nüfusu ≈ 8,2×10⁹. Oran: 3,0×10¹³ ÷ 8,2×10⁹ = **≈ 3.659**. Aynı çalışmada bakteri ≈ **38 trilyon** (≈ 1,3 bakteri/hücre): 38×10¹² ÷ 8,2×10⁹ = **≈ 4.634**.
+- Kaynaklar: https://pmc.ncbi.nlm.nih.gov/articles/4991899 (Sender, Fuchs, Milo, PLOS Biology 2016, "Revised estimates for the number of human and bacteria cells in the body") · https://www.sciencenews.org/article/body%E2%80%99s-bacteria-don%E2%80%99t-outnumber-human-cells-so-much-after-all
+- Görsel metafor: Bir insan silueti, içi yoğun tek tek noktalarla dolu; kamera içeri girdikçe her nokta kendi içinde bir "dünya nüfusu" kalabalığına dönüşür. Kırmızı kalem yalnızca "3.659" sayısını işaretler.
+- Türkiye bağlantısı: "Bütün Türkiye'nin (86,5 milyon) 346.000 katı" (3,0×10¹³ ÷ 8,65×10⁷ = 346.821 ≈ 347 bin kat); Türkiye'nin her insanı için ayrı bir "kendi nüfusu".
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 8 · Efsane kırıcı yan (10:1 efsanesi), sayı net; görsellik güçlü.
+- Tuzaklar: Sayı bir referans erkek için tahmindir (70 kg, 20–30 yaş, 1,7 m); kişiden kişiye değişir ve tahmin yöntemine göre kaydığı için "yaklaşık" denmeli. "Bakteriler hücrelerden fazladır" efsanesi (10:1) eski bir hesaptır; yeni oran ≈ 1:1. Sağlık tavsiyesi verilmez.
+
+### İstanbul'a 1 santim kar yağarsa, İstanbullu'ların toplam ağırlığının 5,6 katı kar düşer
+- Kanca: İstanbul'a bir santim kar yağsa, yere kaç ton kar düşer?
+- Sayılar: İstanbul il yüzölçümü ≈ 5.461 km² = 5,461×10⁹ m². × 0,01 m = 5,461×10⁷ m³ kar. Taze kar yoğunluğu ≈ 100 kg/m³ (50–150 aralığı): × 100 = **5,46×10⁹ kg ≈ 5,5 milyon ton**. İstanbul nüfusu ≈ 15,7 milyon × 62 kg = 9,73×10⁸ kg ≈ 973.000 ton; oran 5,46×10⁹ ÷ 9,73×10⁸ = **≈ 5,6 kat**. (10 cm kar: 55 milyon ton.)
+- Kaynaklar: https://nsidc.org/learn/parts-cryosphere/snow/science-snow (kar yoğunluğu) · https://www.tuik.gov.tr (nüfus) · yüzölçümü için İBB / Harita Genel Müdürlüğü; **bu turda doğrulanamadı**, yayından önce teyit edilmeli.
+- Görsel metafor: Bir İstanbul silueti (Boğaz, iki köprü, Galata); üstüne kar taneleri düşer ve her tane 1.000 ton olarak sayılır; yere birikince tonaj şeridi bir kamyon dizisine dönüşür (kamyon yükü 25 ton ise 5,46×10⁶ ÷ 25 = 218.400 kamyon).
+- Türkiye bağlantısı: Tamamen İstanbul'a özgü; "kış, kar tatili, İBB tuzlama aracı" yerelliği.
+- Neden şimdi / tarih: Aralık–Şubat; İstanbul'da ilk kar haberi çıktığı gün yayınlanırsa güncelliği yüksek.
+- Puan (1-10): 8 · Mevsimsel, yerel, kanca somut; doğruluk güveni orta (yoğunluk varsayımı).
+- Tuzaklar: Yoğunluk varsayımdır (ıslak kar 200–400 kg/m³'e çıkar; tonaj iki-dört katına gider). İl sınırındaki alan, şehrin yerleşik alanından büyüktür. Hiç kar yağmayan alan olabilir; "bütün il aynı kalınlıkta" bir düşünce deneyidir.
+
+### Iğdır'da güneş Edirne'den yaklaşık 75 dakika önce doğuyor, ama saatimiz aynı
+- Kanca: Türkiye'nin tek bir saati var; peki güneş Edirne ile Iğdır'da aynı anda mı doğuyor?
+- Sayılar: Türkiye'nin en batısı ≈ 26,0°D (Edirne) ve en doğusu ≈ 44,8°D (Iğdır). Boylam farkı 18,8°; Dünya 360° ÷ 24 saat = **15° saatte** → 4 dakika/derece. 18,8 × 4 = **75 dakika**. (Boylam değerleri yaklaşıktır; kentlerin merkezleri arasında ≈ 18,4° = 74 dakika.)
+- Kaynaklar: https://www.timeanddate.com/sun/turkey (güneş doğuş saatleri, iki kent) · https://www.mgm.gov.tr (Meteoroloji; saat bilgisi). **Bu turda sayfalar açılıp teyit edilmedi**; birebir doğuş saatleri yayından önce timeanddate'ten alınmalı.
+- Görsel metafor: Türkiye haritası üzerinde sınır çizgisi gibi ilerleyen bir "gün doğumu çizgisi"; çizgi Iğdır'dan başlar, Edirne'ye ulaşmak için cetvelde 75 dakika sayar. Üstte tek bir duvar saati hep aynı değeri gösterir. Kırmızı kalem yalnızca "75 dakika"yı işaretler.
+- Türkiye bağlantısı: Tamamen Türkiye; 2016'dan beri kalıcı yaz saati (UTC+3) tartışması; kışın Edirne'de sabah ezanı ve güneş saatleri arasındaki fark.
+- Neden şimdi / tarih: Kış gündönümü (21 Aralık) öncesi; "sabah karanlıkta okula/işe gitme" gündemiyle uyar. İstenirse önerilerdeki "Kış gündönümünde İstanbul'da gündüz 9 saat 13 dakika" ile aynı hafta değil, ayrı bir güne yayılır.
+- Puan (1-10): 8 · Yerel, anlaşılır, tek hesapla ispatlanır; tartışma yaratabilir (siyasete kaymamalı, yalnızca hesap).
+- Tuzaklar: Doğuş saatleri yalnızca boylama değil, enleme ve mevsime de bağlıdır; 75 dakika "öğle vakti" farkıdır, doğuş farkı mevsimle birkaç dakika sapar. Saat dilimi politikası (yaz saati) konusunda yorum yapılmaz.
+
+### Bir Rubik küpünün 43 kentilyon konumu var: saniyede birini denesen 1,37 trilyon yıl
+- Kanca: Bir Rubik küpünü karıştırabileceğin her hâli saniyede bir denesen, hepsini bitirmen kaç yıl sürer?
+- Sayılar: Konum sayısı = 8! × 3⁷ × 12! × 2¹¹ ÷ 2 = **43.252.003.274.489.856.000 ≈ 4,33×10¹⁹**. ÷ 31.557.600 s/yıl = **1,37×10¹² yıl = 1,37 trilyon yıl**. Evrenin yaşı 13,8 milyar yıl: 1,37×10¹² ÷ 1,38×10¹⁰ = **≈ 99 evren**. Her konum 5,7 cm'lik bir küpün yüzü kadar yer kaplarsa (0,057² = 0,003249 m²): 4,33×10¹⁹ × 0,003249 = 1,41×10¹⁷ m² ≈ **275 Dünya yüzeyi** (Dünya ≈ 5,1×10¹⁴ m²). Her konumu çözmek en fazla **20 hamle** (Tanrı sayısı).
+- Kaynaklar: https://cube20.org/ (Rokicki, Kociemba, Davidson, Dethridge; 2010) · https://mathworld.wolfram.com/RubiksCube.html (konum sayısı formülü)
+- Görsel metafor: Bir Rubik küpü; her çevirmede yüzlerden küçük küpler çoğalarak gerçek ölçekte bir "Rubik küp ormanına" dönüşür; ormanın yan kesiti Dünya yüzeyine örtüldüğünde 275 kat taşar.
+- Türkiye bağlantısı: Rubik Ernő Macar; 1974'te bulundu; Türkiye'de "Rubik küp çözme" rekorları ve okullardaki yarışmalar (rekor sayısı doğrulanmadı). 43 kentilyon yerine "Türkiye'de 86,5 milyon kişi var; her kişiye 5×10¹¹ konum düşer": 4,33×10¹⁹ ÷ 8,65×10⁷ = 5,0×10¹¹.
+- Neden şimdi / tarih: Tarihsiz; yeni yıl hediye sezonu.
+- Puan (1-10): 7 · Sayı kesin ve doğrulanabilir, kanca iyi; deste/sudoku ile benzer kalıp (tekrar riski), bu yüzden görsel metafor farklı olmalı.
+- Tuzaklar: "Konum" sayısı, simetri eşdeğerleri hâlinde çok azalır (yaklaşık 901 milyon yüzlük sınıf, ayrıca doğrulanmalı). 20 sayısı yarım dönüş sayılı ölçüdür; çeyrek dönüş ölçüsünde 26. Sağlam bir küp 3×3×3, kenarı 5,7 cm standarttır (WCA).
+
+### Bütün insanlığın ağırlığı yaklaşık 85 Büyük Piramit eder
+- Kanca: Dünya'daki bütün insanları tek bir teraziye koysan kaç Büyük Piramit çeker?
+- Sayılar: 8,2×10⁹ kişi × 62 kg (Walpole ve arkadaşlarının dünya ortalaması) = **5,08×10¹¹ kg ≈ 508 milyon ton**. Büyük Piramit ≈ 6×10⁹ kg (≈ 5,9–6 milyon ton, kaynağa göre değişir). Oran: 5,08×10¹¹ ÷ 6×10⁹ = **≈ 85 piramit**.
+- Kaynaklar: https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-12-439 (Walpole ve arkadaşları 2012, insanlığın biyokütlesi) · https://www.pnas.org/doi/10.1073/pnas.1711842115 (Bar-On, Phillips, Milo 2018, biyokütle dağılımı). Piramit kütlesi için Britannica / Mısır Eski Eserler Bakanlığı; **doğrulanmadı**, yayından önce teyit edilmeli.
+- Görsel metafor: Bir tarla; her piramit bir insan kalabalığının yığıldığı terazi kefesine dönüşür; piramitler sıra sıra dizilerek yan yana 85 olunca ufuk çizgisi dolar. Karıncalar/şeker küpü kalıbından farklı olarak nesne "kütle terazisi".
+- Türkiye bağlantısı: Türkiye'nin bütün insanları (86,5 milyon × 62 kg ≈ 5,4×10⁹ kg ≈ 5,4 milyon ton) bir Büyük Piramit'ten **hafiftir** (≈ 0,9 piramit). Sürpriz: bütün Türkiye yaklaşık bir piramit eder.
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 7 · Kanca somut ve ilginç; doğruluk güveni orta (62 kg ortalaması ve piramit kütlesi tahmin).
+- Tuzaklar: 62 kg ortalaması 2005 verisinden; bugün biraz farklı olabilir; çocuklar dahil. Piramit kütlesi kaynaktan kaynağa 5,75–6,5 milyon ton arasında; sonuç "yaklaşık 80–90" olarak söylenmeli. Kilo veya beden üzerine yorum yapılmaz.
+
+### Kutup sumrusu ömründe Ay'a üç kez gidip gelecek kadar uçar
+- Kanca: Yalnızca 100 gram ağırlığında bir kuş, ömründe Ay'a kaç kez gidip gelir?
+- Sayılar: Egevang ve arkadaşlarına göre yılda ortalama **70.900 km** (bazı kuşlarda 81.600 km'ye kadar). Ömür ≈ 30 yıl: 70.900 × 30 = **2.127.000 km ≈ 2,1 milyon km**. Ay'a gidiş-dönüş: 2 × 384.400 = 768.800 km; 2.127.000 ÷ 768.800 = **≈ 2,8 kez**. Dünya çevresi 40.075 km: 2.127.000 ÷ 40.075 = **≈ 53 tur**.
+- Kaynaklar: https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/ (Egevang ve diğerleri, PNAS 2010) · https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird (ömür başına ≈ 2,4 milyon km tahmini; 30 yıl ömür varsayımı gazete kaynaklıdır)
+- Görsel metafor: Bir dünya küresi; kuşun izlediği S biçimli kuzey-güney zikzağı küre üstünde kalın bir iplik gibi dolanır; ömür boyunca ip yumağı Dünya'yı 53 kez sarar ve Ay'a uzanan iplik gibi gerilir. Kırmızı kalem tek bir kuşu işaretler.
+- Türkiye bağlantısı: Boğaziçi ve Çamlıca göç gözlem noktaları, leylek ve yırtıcı kuş göçleri (kutup sumrusu Türkiye'den geçmez; bu yüzden karşılaştırma olarak "Boğaz'dan geçen leylekler" kullanılır, bu sayı doğrulanmadı).
+- Neden şimdi / tarih: Tarihsiz; ilkbahar göç mevsiminde güçlenir (Mart–Nisan).
+- Puan (1-10): 6 · Kanca iyi ama "kıyı kuşu" (Hangisi bölümü) ile benzer kalıp; doğruluk güveni iyi (yıllık değer ölçümlü, ömür varsayımlı).
+- Tuzaklar: 30 yıl ömür bir üst sınırdır; ortalama ömür daha kısadır. Rota, düz çizgi değil zikzaktır. Kuşun ağırlığı yaklaşık 100 gram (90–110), kaynakla teyit edilmeli.
+
+### Dünya 3 Ocak 2027'de Güneş'e en yakın noktasından geçiyor: kışın, 5 milyon km daha yakın
+- Kanca: Dünya, Güneş'e kışın mı yazın mı daha yakındır?
+- Sayılar: Günberi: **3 Ocak 2027, yaklaşık 02:33 UTC (Türkiye saatiyle 05:33)**, mesafe ≈ **147,1 milyon km** (0,9833 AU). Günöte (Temmuz başı) ≈ **152,1 milyon km**. Fark = 152,1 − 147,1 = **5,0 milyon km**; 5,0 ÷ 152,1 = **%3,3**. Işık yolculuğu: 147,1×10⁶ ÷ 299.792 = **490,7 s ≈ 8 dk 11 sn** (yazın 8 dk 27 sn).
+- Kaynaklar: https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/ (3 Ocak 2027, 02:33 UTC, 147.104.598 km) · https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html
+- Görsel metafor: Dünya'nın hafif basık yörüngesi (abartılmış elips değil, gerçek ölçekte neredeyse daire) ve üzerinde iki nokta; bir cetvel yakın ve uzak mesafeyi yan yana koyar. Mevsimleri belirleyen şey mesafe değil, 23,4°'lik eksen eğikliği.
+- Türkiye bağlantısı: "İstanbul'da kar yağarken Dünya Güneş'e en yakın" ironisi; Türkiye saatiyle 3 Ocak sabahı 05:33.
+- Neden şimdi / tarih: **3 Ocak 2027** (yayın 2–3 Ocak). Kış gündönümü bölümüyle (21 Aralık) çiftlenebilir.
+- Puan (1-10): 7 · Efsane kırıcı (mevsim mesafeden gelir); tarihli; ama yayında çok kişi biliyor olabilir.
+- Tuzaklar: Günberi anı kaynaklar arasında birkaç dakika sapabilir; yayından önce timeanddate ile teyit edilmeli. Güney yarım kürede aynı an yaz başıdır. Yörünge neredeyse dairedir (eksantriklik 0,0167).
+
+### 5 Aralık Dünya Toprak Günü: 1 santim toprağın oluşması yüzlerce yıl alır
+- Kanca: Bir santim toprağın oluşması kaç yıl sürer?
+- Sayılar: FAO'ya göre 2–3 cm üst toprağın oluşması **yaklaşık 1.000 yıl** alabilir; yani **1 cm ≈ 330–500 yıl**. 1 cm = 10 mm: 500 yıl ÷ 10 = **yılda ≈ 0,02 mm**. Türkiye'nin yaşındaki bir toprak çizgisi: Cumhuriyet'in 103 yılında oluşan toprak ≈ 103 × 0,02–0,03 mm = **2–3 mm** (varsayım).
+- Kaynaklar: https://www.fao.org/world-soil-day/en (Dünya Toprak Günü) · https://www.fao.org/newsroom/story/Only-a-handful-of-soil-3cm-in-1000-years/en (2–3 cm / 1.000 yıl ifadesi; **sayfa bu turda doğrulanamadı**, yayından önce kontrol edilmeli).
+- Görsel metafor: Bir toprak profili (yan kesit): üstten alta katmanlar; bir cetvel yanında "bin yıllık çizgi"; kırmızı kalem yalnızca ince üst katmanı işaretler.
+- Türkiye bağlantısı: Konya Ovası ve Çukurova'nın tarım toprağı; "Mısır ve buğday ekilen tarlanın üst 20 cm'si" için süre hesabı (≈ 7.000–10.000 yıl, varsayım).
+- Neden şimdi / tarih: **5 Aralık** (BM Dünya Toprak Günü). Yayın 4–5 Aralık.
+- Puan (1-10): 6 · Tarihli ve çarpıcı; ama görsellik ve viral potansiyel orta, sayı aralığı geniş.
+- Tuzaklar: Oluşum hızı iklim, taş cinsi ve bitki örtüsüne göre çok değişir (milimetre/yıl çok daha hızlı yerler de var); "1 cm = 500 yıl" bir ortalama kısaltmadır, birebir değildir. Kaynak sayfa teyitsiz olduğu için puan düşük tutuldu.
+
 ## 2026-11-26 turu
 
 **Tur notu:** Bu turda web erişimi sınırlıydı: Wikipedia, ICO gibi sayfalar oturumun ağ izni dışında kaldığı için açılamadı; Reddit, X, Ekşi Sözlük ve Google Trends'ten güvenilir bir "son haftanın en çok oy alanları" listesi de alınamadı (doğrulanamadı). Aşağıdaki sayıların tamamı bu turda Python ile yeniden hesaplandı; kaynak bağlantıları standart referans sayfalarıdır ve yayından önce açılıp teyit edilmelidir. Tarihli tek fırsat: James Webb'in fırlatılışının 5. yıldönümü (25 Aralık 2026). Mevcut havuzla ve 83 bölümle çakışma kontrol edildi.

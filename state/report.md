@@ -1,10 +1,10 @@
-# Performans raporu · 2026-12-01 15:53 UTC
+# Performans raporu · 2026-12-02 01:54 UTC
 
-Gönderi: 10 · izlenme: 12926 · paylaşım: 24 · takip: 0
+Gönderi: 10 · izlenme: 12927 · paylaşım: 24 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | [062 ucak-mi-ebabil-mi](https://www.instagram.com/reel/DgLEve9hbd3/) | ucus | 147 | 134 | 1.88 | 0 | 0 | 0 | 75.2 |
+| 1 | [062 ucak-mi-ebabil-mi](https://www.instagram.com/reel/DgLEve9hbd3/) | ucus | 148 | 135 | 1.87 | 0 | 0 | 0 | 74.7 |
 | 2 | [071 annenle-kac-gun-kaldi](https://www.instagram.com/reel/DgCDs4wFB1r/) | cizgi | 1666 | 1440 | 0.26 | 6.9 | 2.1 | 0 | 42.5 |
 | 3 | [068 bir-omur-kac-hafta](https://www.instagram.com/reel/DgJyGlTSqqd/) | cizgi | 1702 | 1528 | 0.32 | 3.3 | 1.3 | 0 | 28.5 |
 | 4 | [039 yalniz-george-ve-diego](https://www.instagram.com/reel/DgIgAWnG9OO/) | cizgi | 2187 | 1961 | 0.44 | 2 | 0.5 | 0 | 26.9 |
@@ -16,7 +16,7 @@ Gönderi: 10 · izlenme: 12926 · paylaşım: 24 · takip: 0
 | 10 | [072 bir-omurde-kac-kelime](https://www.instagram.com/reel/DgEohcqjlIE/) | cizgi | 261 | 231 | 0.21 | 0 | 0 | 0 | 8.4 |
 
 ## Şablona göre ortalama puan
-- ucus: 75.2 (1 gönderi)
+- ucus: 74.7 (1 gönderi)
 - cizgi: 22.8 (7 gönderi)
 - sun: 16.3 (1 gönderi)
 - depth: 15.1 (1 gönderi)

@@ -3,6 +3,112 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-03 turu
+
+**Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da güvenilir biçimde ulaşılamadı (arama yalnızca üçüncü taraf yansıları döndürdü); bu yüzden "şu an viral" iddiası yapılmadı. Öneriler, kalıcı olarak ilgi gören sayı ve ölçek kalıplarından ve aşağıdaki doğrulamalardan seçildi. Bu turda web aramasıyla doğrulananlar: Elhacham ve arkadaşlarının Nature makalesi (1,1 teraton biyokütle, 2020 ± 6 kesişimi, yayın 17 Aralık 2020), Dünya'nın yörünge hızı (29,78 km/sn) ve yıllık yol (≈ 940 milyon km), Lumière gösterimi (28 Aralık 1895, 16 kare/sn; film süresi kaynaklara göre 40–50 sn), PLATO'nun 26 kamerası ve fırlatma tarihinin Ocak 2027 başına kayması, Collatz'ın 27 örneği (111 adım, tepe 9.232; hesapla doğrulandı). Doğrulanmayanlar ilgili önerinin içinde açıkça "doğrulanamadı" diye işaretlendi. Önceki turlarla çakışmamak için mevcut başlıklar tarandı; yalnızca "Shannon sayısı" önerisi 015 (satranç-buğday) ile konu yakınlığı taşır ve öneride belirtildi. Tarihli fırsatlar: 6 Aralık (Aziz Nikolaos), 9 ve 17 Aralık (Nature makalesi yıl dönümü), 24 Aralık, 28 Aralık, 31 Aralık, Ocak 2027 başı (PLATO).
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### 27 sayısı 111 adımda 9.232'ye çıkıp 1'e iner: kuralı bir ilkokullu öğrenir ama kimse ispatlayamadı
+- Kanca: Bir sayıyı seç; tekse üçle çarpıp bir ekle, çiftse ikiye böl; her sayı sonunda 1'e iner mi?
+- Sayılar: Başlangıç 27. Kural: tek ise 3n + 1, çift ise n ÷ 2. 27 için **111 adım** gerekir ve yolda en yüksek değer **9.232**'dir (9.232 ÷ 27 = **≈ 342 kat** yükseliş). 27'den küçük her sayı en çok 23 adımda 1'e iner (örneğin 7: 16 adım); 27 ise bu "küçük" sayılar arasında aykırıdır. Bu turda 111 ve 9.232 değerleri hesapla doğrulandı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Collatz_conjecture (varsayım, 27 örneği) · https://terrytao.wordpress.com/2019/09/10/collatz-conjecture-almost-all-orbits-attain-almost-bounded-values/ (Tao, 2019: "neredeyse bütün" sayılar için sonuç). Hangi sayıya kadar bilgisayarla denendiği (2⁶⁸ civarı) **bu turda doğrulanamadı**; yayından önce Wikipedia'daki güncel tablo okunmalı.
+- Görsel metafor: Sıfır'ın yürüdüğü dolambaçlı bir dağ yolu. Tek adım "yamaç yukarı" (üçle çarp), çift adım "iniş" (ikiye böl); yol 27 rakımından 9.232'ye tırmanır, sayaç 111'e kadar sayar. Kırmızı kalem yalnızca zirve rakamını (9.232) işaretler. Çubuk grafik yok; konunun kendi nesnesi bir yol profili.
+- Türkiye bağlantısı: Zigana ya da Kop Dağı yolunun viraj ve rakım profili ("27 metre rakımdan 9.232 metreye": Everest'in 8.849 m'sini de aşar, bu karşılaştırma bir basamak olabilir). Erdős'ün "Matematik henüz böyle problemlere hazır değil" sözü (kaynağı doğrulanmalı).
+- Neden şimdi / tarih: Tarihsiz. Yılın son günlerinde "sayı oyunu" olarak iyi çalışır.
+- Puan (1-10): 8 · Kural 5 saniyede anlaşılır, izleyici kendi sayısını dener (yorum etkileşimi), 111 adım ve 9.232 çarpıcı; doğruluk güveni yüksek (hesap). Tırmanış merdiveni formatına çok uygun.
+- Tuzaklar: "Kanıtlandı" ya da "yanlış" denmez; varsayım açıktır. "Her sayıda denendi" denmez; bilgisayar taraması bir ispat değildir. Adım sayısı, "1'e inene kadar" olarak sayılır (başlangıç sayısı adım sayılmaz); bunu ekranda belirt.
+
+### Her biri en çok 150.000 saça sahip 15,7 milyon İstanbullu: en az 105 kişinin saç sayısı birebir aynı
+- Kanca: İstanbul'da, kafasında tıpatıp aynı sayıda saç teli olan en az kaç kişi var?
+- Sayılar: İstanbul nüfusu ≈ 15,7 milyon (TÜİK). Bir insanın kafa derisindeki saç sayısı en çok ≈ 150.000 varsayılırsa en fazla 150.000 farklı "kutu" vardır (0'dan 150.000'e). Güvercin yuvası ilkesi: 15.700.000 ÷ 150.000 = 104,7 → **en az 105 kişi** aynı sayıda saça sahiptir. Sınır 100.000 olsaydı: 15.700.000 ÷ 100.000 = 157 kişi.
+- Kaynaklar: https://mathworld.wolfram.com/PigeonholePrinciple.html (güvercin yuvası ilkesi) · https://www.tuik.gov.tr (İstanbul nüfusu). Saç sayısı üst sınırı için güvenilir dermatoloji kaynağı **bu turda bulunup doğrulanamadı**; yayından önce bir akademik/klinik kaynak (ör. American Academy of Dermatology) ile sınır teyit edilmeli. Sınır doğru kaldığı sürece sonuç kesindir, çünkü ilke bir sayma ispatıdır.
+- Görsel metafor: Kocaman bir posta güvercinliği duvarı: 150.000 küçük göz; her İstanbullu bir zarf gibi kendi gözüne atılır; gözler dolmaya başlayınca zarflar üst üste yığılır. Kırmızı kalem yalnızca ilk çift dolu göze (aynı saç sayısı) değil, "105" yığınına işaret eder. Sıfır, kendi gözünü bulmaya çalışır.
+- Türkiye bağlantısı: Tamamen İstanbul; "metrobüs durağında beklerken yanındaki biri seninle aynı sayıda saça sahip olabilir" yerelliği. Türkiye'nin 86,5 milyon nüfusuyla ≥ 577 kişi (86.502.286 ÷ 150.000 = 576,7).
+- Neden şimdi / tarih: Tarihsiz. Kuaför/saç kesimi yan konusu yılın her dönemi çalışır.
+- Puan (1-10): 8 · "Ölçmeden kanıt" aha'sı çok güçlü; kanca tek soru; doğruluk güveni orta-yüksek (ilke kesin, saç üst sınırı teyit bekliyor).
+- Tuzaklar: Kesin sayıyı bilmiyoruz, yalnızca "en az" biliyoruz. Saç sayısı farklı ırk ve kişilerde değişir; sınır cömert seçilmeli. Kel kişiler (0 saç) de bir "kutu"dur; sonucu bozmaz. Saç dökülmesiyle ya da sağlıkla ilgili yorum yapılmaz.
+
+### İnsan yapımı her şeyin kütlesi canlıların toplam kütlesini geçti: 17 Aralık 2020'de Nature'da yayınlandı
+- Kanca: Binalar, yollar ve makineler birlikte, Dünya'daki bütün canlılardan daha mı ağır?
+- Sayılar: Canlı biyokütle ≈ **1,1 teraton (1,1×10¹² ton, kuru ağırlık)**. İnsan yapımı kütle, 1900'de bunun yalnızca **%3'üydü**; son dönemde yaklaşık **her 20 yılda bir iki katına** çıkıyor; iki eğri **2020 ± 6** yılında kesişti. Hesap: %3'ten %100'e = 33 kat ≈ 2⁵ (5 katlama) ⇒ 5 × 20 = 100 yıl (1900 → 2000'ler başı; çalışmanın kesişim tahminiyle uyumlu). Kişi başı: 1,1×10¹² ton ÷ 7,8×10⁹ kişi (2020 nüfusu) = **≈ 141 ton/kişi**. (Atıkları da sayarsak kesişim ≈ 2013 ± 5.)
+- Kaynaklar: https://www.nature.com/articles/s41586-020-3010-5 (Elhacham, Ben-Uri, Grozovski, Bar-On, Milo; Nature 588, 17 Aralık 2020) · https://www.nationalgeographic.com/environment/2020/12/human-made-materials-now-equal-weight-of-all-life-on-earth/. Not: Smithsonian haberi 1,1 trilyon tonu insan yapımı kütle olarak yazmış; doğrusu 1,1 teraton biyokütledir (makale).
+- Görsel metafor: İki kefeli eski bir pazar terazisi: sol kefede yeşil bir orman-tarla, sağ kefede beton, çelik, asfalt ve plastik küpler. Yıllar ilerledikçe sağ kefe yükselir (1900'de kefe neredeyse boş), 2020'de terazi dengelenip döner. Kırmızı kalem yalnızca dengelendiği anı işaretler.
+- Türkiye bağlantısı: İstanbul'un gökdelenleri, yeni havalimanı ve köprüleri; "Türkiye'nin her yeni bina izni, teraziye bir küp". Türkiye'ye özgü rakam kullanılacaksa TÜİK yapı ruhsatı istatistiği ayrıca doğrulanmalı (bu turda doğrulanamadı).
+- Neden şimdi / tarih: 9 Aralık (çevrimiçi yayın, 2020) ve 17 Aralık (dergi, 2020): **6. yıl dönümü**. Çevre/iklim yan başlığı siyasete kaymadan, yalnızca sayı olarak anlatılmalı.
+- Puan (1-10): 8 · "Her şey" soruları çok yayılır; sayı birincil kaynaktan; görsel güçlü (terazi). Doğruluk güveni yüksek; kesişim tahmini belirsizlik içerir (± 6 yıl).
+- Tuzaklar: Kütle karşılaştırması **kuru ağırlıktır** (su dışarıda). "Tam 2020'de" denmez, "2020 civarında (± 6 yıl)" denir. Çalışma yalnızca kullanımdaki nesneleri sayar; atık hâlinde kesişim daha erkendir. Medyadaki 1,1 trilyon ton yanlışı tekrarlanmaz. Sonuç bir değer yargısı değildir; "iyi/kötü" denmez.
+
+### Sonsuz odalı otel: bütün odalar doluyken yeni bir misafir nasıl yer bulur?
+- Kanca: Sonsuz odalı bir otelin bütün odaları doluysa, yeni gelen misafire yine de oda çıkar mı?
+- Sayılar: Odalar 1, 2, 3, … diye gider. Yeni misafir için herkes bir yan odaya geçer: oda n → oda n + 1; böylece oda 1 boşalır. Sonsuz kişilik otobüs için: oda n → oda 2n (çift odalar dolar, bütün tek odalar boşalır). Her odanın yeri bellidir; hiç kimse otelden çıkmaz. Aritmetik: 1→2, 2→3, 3→4 … ; ikinci durumda 1→2, 2→4, 3→6 … Ayrıca sonsuz sayıda otobüs, her biri sonsuz yolcu: asal sayı kuvvetleriyle (2ⁿ × 3ᵐ) hâlâ yer bulunur; ayrıntısı ikinci videoya bırakılabilir.
+- Kaynaklar: https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel (paradoksun anlatımı, Hilbert'in 1924 derslerinden, Gamow'un 1947 popülerleştirmesi) · https://www.britannica.com/science/set-theory. **Bu turda iki sayfa da açılıp teyit edilmedi**; yayından önce Hilbert'in 1924 tarihi ve Gamow'un "One Two Three… Infinity" (1947) bilgisi kontrol edilmeli.
+- Görsel metafor: Çizim masasında uzayıp giden bir kervansaray koridoru; kapılar sonsuza uzanır. Her kapının önünde bir bavul vardır; yeni misafir gelince bütün bavullar bir kapı sağa kayar (tek hareketle dalga gibi). Kırmızı kalem yalnızca boşalan 1 numaralı kapıyı işaretler.
+- Türkiye bağlantısı: Sultanhanı ve kervansaraylar (Anadolu'da bir günlük yol aralığıyla dizilmiş han zinciri); "Selçuklu kervansarayında son konak". Han sayısı rakamı için Kültür ve Turizm Bakanlığı verisi gerekir, **bu turda doğrulanamadı**.
+- Neden şimdi / tarih: Tarihsiz. Yılbaşı konaklama ve tatil dönemi gündemiyle uyar.
+- Puan (1-10): 7 · Düşünce deneyi serisine tam oturur; "imkânsız görünen ama hesapla çözülen" kanca kalıbına uygun; sayı az, aha çok. Tek sorun: soyut olduğu için ilk 2 saniyede görsel çekim zor, kervansaray kapı dalgası bunu çözer.
+- Tuzaklar: "Sonsuz" bir sayı değildir; gerçek bir otel olmaz. "Sonsuz = sonsuz" denmez; yalnızca sayılabilir sonsuzluk (1, 2, 3, …) için doğrudur. Gerçek sayılar kadar misafirle (sayılamaz sonsuzluk) bu hile çalışmaz; yanlış bilinen budur ve "Cantor" devam videosuna bırakılabilir.
+
+### Yılbaşında Dünya, geri sayım sırasındaki 10 saniyede 298 km yol alır
+- Kanca: Yılbaşı geri sayımının 10 saniyesinde Dünya uzayda kaç kilometre gider?
+- Sayılar: Dünya'nın Güneş çevresindeki ortalama hızı **29,78 km/sn**. 10 sn × 29,78 = **297,8 km ≈ 298 km**. Bir yılda: 29,78 × 31.558.150 sn (yıldız yılı) = **939,8 milyon km ≈ 940 milyon km**. Ay'a gidiş: 940.000.000 ÷ 384.400 = **≈ 2.445 kez**; gidiş-dönüş ≈ 1.222 kez. Hız sabit değil: günberide (Ocak başı) 30,29, günötede 29,29 km/sn.
+- Kaynaklar: https://en.wikipedia.org/wiki/Orbit_of_Earth (hız ve yıllık yol) · https://www.britannica.com/place/Earth/Basic-planetary-data. İkisinde de 29,78 km/sn ve ≈ 940 milyon km yazar (bu turda arama sonuçlarıyla doğrulandı).
+- Görsel metafor: Büyük bir daire (Dünya'nın yörüngesi) üzerinde ilerleyen bir mini küre; yılbaşı saatinin akrebi yörünge çizgisinin üzerine çizilmiş; geri sayımın her saniyesinde Dünya bir ölçü çizgisi kadar kayar (29,78 km'lik çentikler). Kırmızı kalem yalnızca "298 km"yi işaretler.
+- Türkiye bağlantısı: 298 km ≈ İstanbul–Eskişehir arası kara yolu uzaklığına yakın (yaklaşık 330 km, harita servisiyle doğrulanmalı); "midyeci tezgâhından, havai fişeklerden, geri sayımdan o kadar gittin".
+- Neden şimdi / tarih: **31 Aralık** (yılbaşı). Bir önceki turdaki "Yeni yıl 26 saat sürer" ve "3 Ocak günberi" önerileriyle ayrı günlere yayılmalı (ör. 31 Aralık bu video).
+- Puan (1-10): 7 · Tarihli ve mevsimsel kanca, somut sayı; "Dünya hızı" konusu internette çok işlenmiş (yenilik katsayısı düşük); doğruluk güveni yüksek.
+- Tuzaklar: Bu, Güneş çevresindeki hızdır; Güneş'in Samanyolu'ndaki hızı ve Samanyolu'nun hızı ayrı ve çok daha büyüktür; "Dünya uzayda 29,78 km/sn gider" denmeli, "uzayda mutlak hız" denmez. Yıldız yılı ile Gregoryen yıl arasında ufak fark vardır (yaklaşık 20 dakika).
+
+### Kibrit çöpleri çizgili zemine atarak pi'yi bulabilirsin: 3.408 atış ve 3,1415929
+- Kanca: Yere kibrit çöpü atarak pi sayısını bulabilir misin?
+- Sayılar: Buffon'un iğnesi: iğne boyu = çizgi aralığı ise, çöpün bir çizgiye değme olasılığı **2 ÷ π ≈ 0,6366**. Dolayısıyla π ≈ 2 × (atış sayısı) ÷ (değme sayısı). Lazzarini'nin (1901) iddiası: boy/aralık = 5/6, 3.408 atış, 1.808 değme: π ≈ 2 × (5/6) × 3.408 ÷ 1.808 = **3,1415929 = 355/113** (gerçek π = 3,14159265…; hata 0,0000003). Tuzak: bu değer tam da 355/113 olacak şekilde "ayarlanmış" olabilir; birçok matematikçi iddiayı şüpheli sayar.
+- Kaynaklar: https://mathworld.wolfram.com/BuffonsNeedleProblem.html · https://en.wikipedia.org/wiki/Buffon%27s_needle_problem. **Bu turda iki sayfa da açılıp teyit edilmedi**; yayından önce 2/π formülü ve Lazzarini rakamları (3.408 / 1.808, 5/6) kontrol edilmeli. Hesap bu turda yerelde doğrulandı (3,1415929).
+- Görsel metafor: Çizim masası: paralel kurşun kalem çizgileri; yukarıdan düşen kibrit çöpleri; değenler kırmızı, değmeyenler mürekkep. Sayaç "değen/toplam" oranını gösterir ve 0,6366'ya yaklaşır. Kırmızı kalem yalnızca doruğu, yani π'yi işaretler.
+- Türkiye bağlantısı: Tahta parke ya da çini döşeme derzleri; "Anadolu'da kibrit çöpü ve parke tahtası".
+- Neden şimdi / tarih: 14 Mart Pi Günü yakın değil; tarihsiz. Önceki "Pi'nin kaç basamağı gerekir?" önerisiyle farklı: bu, pi'nin olasılıktan çıktığı sürpriz.
+- Puan (1-10): 7 · Sürprizli aha ("pi çember dışında da çıkıyor"), kendi başına denenebilir (yorum etkileşimi); fakat uygulama gerektirir ve önceki pi konusuna yakındır.
+- Tuzaklar: Kesin sonuç için çok atış gerekir (yüzlerce atışla pi'nin yalnızca ilk haneleri bulunur). Lazzarini örneğini "mükemmel deney" diye göstermek yanıltıcıdır; ya "şüpheli" denir ya da hiç kullanılmaz. İğne/çizgi oranı 1 değilse formül değişir.
+
+### Noel Baba 24 saatte 600 milyon eve gitmeye çalışsa saniyede 6.410 evde durmalı: ve Noel Baba aslında Demre'li
+- Kanca: Noel Baba bir gecede bütün evlere gidecekse, saniyede kaç eve uğramalı?
+- Sayılar (varsayımlı Fermi hesabı): Bir gecenin uzunluğu, saat dilimlerinin yayıldığı pencereyle ≈ **26 saat** (önceki turda doğrulanan yılbaşı penceresi) = 26 × 3.600 = 93.600 sn. Varsayım: ≈ 600 milyon çocuklu ev. 600.000.000 ÷ 93.600 = **≈ 6.410 ev/sn**. Her evde 1 sn bile geçirse 6.410 evde aynı anda olması gerek. (600 milyon varsayımı: ≈ 2 milyar çocuk ÷ ev başına ≈ 3,3 çocuk.)
+- Kaynaklar: https://www.noradsanta.org (NORAD Noel Baba takibi, 1955'ten beri) · https://www.un.org/development/desa/pd/ (çocuk nüfusu, 0–14 yaş). **Ev ve çocuk sayısı varsayımı bu turda doğrulanamadı**; "yaklaşık" olarak sunulmalı.
+- Görsel metafor: Sıfır, bir çatılar gökyüzü haritasında ilerleyen kızak; haritadaki her çatı bir tık sayacıyla yanıp söner; saniyede 6.410 çatı yanıp sönünce harita beyaz bir ışık dalgasına dönüşür ve Sıfır kızağı bırakıp kaçar. Kırmızı kalem yalnızca tek bir bacayı işaretler.
+- Türkiye bağlantısı: Noel Baba'nın aslı **Myra (bugünkü Demre, Antalya) piskoposu Aziz Nikolaos**; ölüm günü olarak anılan 6 Aralık. Tarihî rakamlar (4. yüzyıl) **bu turda doğrulanamadı**.
+- Neden şimdi / tarih: **6 Aralık** (Aziz Nikolaos günü) ve **24 Aralık**. Dini içerik tartışmasına girilmez; yalnızca halk kültürü ve Fermi hesabı.
+- Puan (1-10): 7 · Mevsimsel, aileyle paylaşılır, Türkiye bağlantısı (Demre) sürpriz; doğruluk güveni orta (varsayımlar).
+- Tuzaklar: Noel Baba kurgudur; "gerçek hız" iddiası yapılmaz, hesap bir düşünce deneyidir. Dini ve kültürel hassasiyet: "Noel Baba Türk'tür" gibi kesin hükümler kurulmaz; "tarihî Nikolaos Myra'da yaşamıştı" denir. Saat dilimi penceresi (26 saat) yaklaşık bir ölçüdür.
+
+### İlk sinema gösterimi 28 Aralık 1895'te yapıldı: filmler bir sosyal medya videosundan kısaydı
+- Kanca: İnsanlık tarihinin ilk ücretli sinema gösterisindeki filmler kaç saniyeydi?
+- Sayılar: Gösterim 28 Aralık 1895, Paris, Grand Café'nin Salon Indien'i. Sinematograf **16 kare/sn** ile çekip gösterdi. Filmler kaynağa göre **≈ 40–50 sn**. 50 sn × 16 = **800 kare**; 46 sn × 16 = **736 kare**. Yıl dönümü: 2026 − 1895 = **131 yıl**. Program ≈ 10 kısa filmden oluştu; izleyici sayısı kaynağa göre ≈ 30–40 kişi.
+- Kaynaklar: https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers · https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened. Film süresi ve izleyici sayısı kaynaklar arasında tutarsızdır (46 sn, 50 sn, "en çok 40 sn"); ekranda "yaklaşık 40–50 saniye" denmeli.
+- Görsel metafor: Bir film şeridi yatay uzanır; her kare birer pencere; kareler 16/sn hızla akar ve küçük bir perdede "fabrikadan çıkan işçiler" silueti yürür. Kırmızı kalem yalnızca 800. kareyi işaretler. (Çubuk grafik yok.)
+- Türkiye bağlantısı: İlk filmlerin İstanbul'a gelişi (Osmanlı'da ilk gösterimler 1896–97 arası anılır; tarih **bu turda doğrulanamadı**) ve Türkiye'nin ilk filmi (Ayastefanos'taki Rus Abidesi'nin yıkılışı, 1914; doğrulanmalı).
+- Neden şimdi / tarih: **28 Aralık** (131. yıl). Repo'da 041 "sinema" brief'i mevcut; çakışma varsa bu öneri yeniden çerçevelenmeli.
+- Puan (1-10): 7 · Tarihli, "ilk video bugünkü videodan kısaydı" kancası ve 800 kare somut sayı; yaygın bilgi olduğu için yenilik katsayısı orta.
+- Tuzaklar: Tarihçiler "ilk sinema" unvanını tartışır (Edison, Skladanowsky, Lumière'in Mart 1895 özel gösterimi). "İlk ücretli halka açık gösterim" denmeli, "ilk film" denmemeli. Süre ve izleyici sayısı kaynağa bağlı.
+
+### PLATO: 26 kameralı Avrupa teleskobu, Dünya'nın ikizini ararken yaklaşık 250.000 yıldıza bakacak
+- Kanca: Avrupa, Dünya'nın ikizi bir gezegeni bulmak için 26 gözlü bir uzay teleskobu fırlatıyor; bu kaç yıldıza bakar?
+- Sayılar: PLATO'nun **26 kamerası**: 24 normal (4 grup) + 2 hızlı kamera. Hedef ≈ **200.000–250.000 yıldız** (ESA 200 binin üzeri, DLR ≈ 250 bin der). Samanyolu'ndaki yıldız sayısı kaynağa göre 100–400 milyar; 2×10¹¹ alınırsa: 250.000 ÷ 2×10¹¹ = 1,25×10⁻⁶ ⇒ **milyonda ≈ 1 yıldız** (bu bir basit kıyas, kamera alanları üst üste biner). Fırlatma: Ariane 6, Güneş–Dünya L2 noktası; planlanan tarih Aralık 2026'dan **Ocak 2027 başına** kaymış görünüyor.
+- Kaynaklar: https://www.esa.int/Science_Exploration/Space_Science/Plato/Plato_s_cameras (26 kamera) · https://www.esa.int/Science_Exploration/Space_Science/Plato/Planet_hunter_Plato_to_fly_on_Ariane_6 · https://www.dlr.de/en/latest/news/2025/plato-mission-to-launch-in-late-2026-onboard-ariane-6. Kesin fırlatma tarihi ESA'dan yayından hemen önce teyit edilmeli (bu turda kaynaklar çelişkili: Aralık 2026 vs Ocak 2027).
+- Görsel metafor: Çok gözlü bir böcek gibi bir teleskop; 26 mercek aynı yıldız tarlasına çevrilir; her mercek yıldızları bir hasat gibi toplar. Kırmızı kalem yalnızca ikizi bulunan tek bir noktayı işaretler.
+- Türkiye bağlantısı: Türkiye'nin gözlemevleri (TÜBİTAK Ulusal Gözlemevi, Bakırlıtepe Antalya) ve yıldızlara bakan 26 "göz"; PLATO'ya Türkiye'nin doğrudan katkısı **doğrulanamadı**, iddia edilmemeli.
+- Neden şimdi / tarih: Fırlatma penceresi **Aralık 2026 sonu – Ocak 2027 başı**; tarih kayarsa içerik "yakında" çerçevesine çekilebilir. Bu yüzden dayanıklı yazılmalı.
+- Puan (1-10): 6 · Uzay merak ağı geniş, ama fırlatma tarihi belirsiz ve sayılar kaynakta tutarsız; Webb ve Europa Clipper önerileriyle bir arada ağır bir "uzay kutusu" oluşturabilir.
+- Tuzaklar: "Dünya'nın ikizi bulundu" denmez; hedef arayışıdır. Yıldız sayısı kaynağa göre 200–250 bin. Fırlatma ertelenebilir; bu yüzden yayın ancak fırlatmadan sonra ya da tarih netleşince yapılmalı.
+
+### Satranç oyunlarının sayısı (10¹²⁰), evrendeki atomlardan (10⁸⁰) 10⁴⁰ kat fazla
+- Kanca: Satrançta oynanabilecek farklı oyun sayısı, evrendeki bütün atomlardan fazla mı?
+- Sayılar: Shannon sayısı (1950) ≈ **10¹²⁰** olası oyun. Gözlenebilir evrendeki atomlar ≈ **10⁷⁸–10⁸²**, yaklaşık 10⁸⁰. Oran: 10¹²⁰ ÷ 10⁸⁰ = **10⁴⁰ kat**. Aralarındaki fark kendi başına, bütün atomların her biri için ayrı bir "evren" olsa bile (10⁸⁰ × 10⁸⁰ = 10¹⁶⁰) hesabın ikinci bir kez geçilebileceğini gösterir. Her oyun 1 sn sürse 10¹²⁰ sn ≈ 3,2×10¹¹² yıl (10¹²⁰ ÷ 3,156×10⁷).
+- Kaynaklar: https://en.wikipedia.org/wiki/Shannon_number · https://www.britannica.com/science/Shannon-number. **Bu turda açılıp teyit edilmedi**; Shannon'ın 1950 makalesi ("Programming a Computer for Playing Chess") ve evrendeki atom aralığı için NASA/ESA kaynağı yayından önce kontrol edilmeli.
+- Görsel metafor: Bir satranç tahtası; her hamlede kareler şahlanıp dallanan bir ağaç köküne dönüşür; ağacın dalları uzaya doğru çoğalır ve evrenin atomları küçük bir toz zerresi gibi kenarda kalır. Kırmızı kalem yalnızca "10⁴⁰ kat" sayısını işaretler.
+- Türkiye bağlantısı: Satranç Olimpiyatı 2000 İstanbul (tarih/sayılar **doğrulanamadı**) ve Türk satranç okulları; "okulda satranç dersi" yerelliği.
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 6 · Kanca güçlü, ama 015 (satranç-buğday) ve "Hanoi/Rubik/sudoku" gibi "büyük kombinasyon" öneriyle aynı kalıba çok yakın (tekrar riski yüksek); bu yüzden son sırada.
+- Tuzaklar: Shannon sayısı bir **alt tahmin** (yaklaşık, "oyun ağacı karmaşıklığı"); gerçek kuralla sınırlı oyun sayısı daha farklıdır. Evrendeki atom sayısı da bir büyüklük mertebesidir. "Satranç oyunları evrenden daha fazla" denmeli; "hepsi oynanır" denmez.
+
 ## 2026-11-30 turu
 
 **Tur notu:** Reddit, X ve Ekşi Sözlük'ün canlı sıralamalarına bu turda güvenilir biçimde ulaşılamadı (yalnızca üçüncü taraf yansıları göründü); bu yüzden viral eğilim iddiası yapılmadı. Öneriler, bilinen "sayı ve ölçek" kalıplarından ve doğrulanabilir bilimsel kaynaklardan seçildi. Web aramasıyla doğrulananlar: PRB 117 milyar tahmini, Rubik küpü konum sayısı, Egevang ve arkadaşlarının (PNAS 2010) göç ölçümü, Sender ve arkadaşlarının (PLOS Biology 2016) hücre sayımı, Dünya'nın 2027 günberi anı. Diğer değerler (İstanbul alanı, kar yoğunluğu, piramit kütlesi) yayından önce birincil kaynakla teyit edilmeli. Önceki turlarla çakışan konular (Webb, Sezar'ın nefesi, Ay'a yürüyüş, ağaç sayısı, DNA/DVD vb.) bilerek tekrarlanmadı.

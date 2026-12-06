@@ -1,6 +1,6 @@
-# Performans raporu · 2026-12-06 19:29 UTC
+# Performans raporu · 2026-12-06 23:13 UTC
 
-Gönderi: 10 · izlenme: 12927 · paylaşım: 24 · takip: 0
+Gönderi: 10 · izlenme: 12928 · paylaşım: 24 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Gönderi: 10 · izlenme: 12927 · paylaşım: 24 · takip: 0
 | 6 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1365 | 1053 | 0.36 | 0 | 0.9 | 0 | 16.3 |
 | 7 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1105 | 900 | 0.38 | 0 | 0 | 0 | 15.1 |
 | 8 | [078 seksen-uc-yasinda-selimiye](https://www.instagram.com/reel/DgF7IfEjnqY/) | cizgi | 1380 | 1250 | 0.32 | 0 | 0.8 | 0 | 14.4 |
-| 9 | [077 tek-bacakla-143-gun](https://www.instagram.com/reel/DgDWPvCCqYj/) | cizgi | 1708 | 1571 | 0.24 | 0 | 1.3 | 0 | 12.2 |
+| 9 | [077 tek-bacakla-143-gun](https://www.instagram.com/reel/DgDWPvCCqYj/) | cizgi | 1709 | 1573 | 0.24 | 0 | 1.3 | 0 | 12.2 |
 | 10 | [072 bir-omurde-kac-kelime](https://www.instagram.com/reel/DgEohcqjlIE/) | cizgi | 261 | 231 | 0.21 | 0 | 0 | 0 | 8.4 |
 
 ## Şablona göre ortalama puan

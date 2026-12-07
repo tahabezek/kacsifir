@@ -3,6 +3,112 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-07 turu
+
+**Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (arama yalnızca üçüncü taraf yansıları döndürdü); bu yüzden "şu an viral" iddiası yapılmadı. Öneriler, kalıcı ilgi gören kalıplardan seçildi; tüm aritmetik bu turda Python ile yeniden hesaplandı. Web aramasıyla doğrulananlar: 1729 ve 22 Aralık Ulusal Matematik Günü (Hindistan), NASA'nın günlük 48,5 ton meteorik madde tahmini (ve literatürdeki 0,4–110 ton aralığı), A18 Pro ≈ 20 milyar transistör, Roman Teleskobu'nun 30 Ağustos 2026'da fırlatıldığı bilgisi. Doğrulanamayanlar ilgili önerinin içinde "doğrulanamadı" diye işaretlendi (YouTube'a dakikada yüklenen video saati bu turda doğrulanamadığı için öneri olarak eklenmedi). Önceki turlarla çakışma taraması yapıldı: "atom = stadyumda bezelye" brief içinde sahne olarak geçtiği için bu turda önerilmedi. Tarihli fırsatlar: 10 Aralık (Nobel'in 130. ölüm yıldönümü), 22 Aralık (Ramanujan), 23 Aralık (transistör, 79. yıl), 31 Aralık–1 Ocak (takvim), Ocak başı.
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Satranç tahtasında kaç kare var? 64 değil, 204
+- Kanca: Bir satranç tahtasında kaç kare olduğunu sayabilir misin?
+- Sayılar: Her boyuttaki kareler sayılır. 1×1: 8² = 64; 2×2: 7² = 49; 3×3: 6² = 36; 4×4: 5² = 25; 5×5: 4² = 16; 6×6: 3² = 9; 7×7: 2² = 4; 8×8: 1² = 1. Toplam: 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = **204**. Dikdörtgenler (kareler dâhil): (9 seçim 2) × (9 seçim 2) = 36 × 36 = **1.296**. Hesap bu turda doğrulandı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Square_pyramidal_number (1² + 2² + … + n² formülü, n(n+1)(2n+1)/6 = 8·9·17/6 = 204) · https://oeis.org/A000330 (dizi: 1, 5, 14, 30, 55, 91, 140, 204). Bu iki sayfa bu turda açılıp okunmadı; formül ve sonuç hesapla doğrulandı.
+- Görsel metafor: Çizim masasında bir satranç tahtası; ölçü çizgisi kalemi her boyuttaki kareyi kırmızı olmayan ince mürekkeple çerçeveler (önce 64 küçük, sonra 49 iki-katlı, …). Sayaç her basamakta artar. Kırmızı kalem yalnızca son toplamı (204) işaretler. 015 satranç-buğday bölümüyle aynı nesne olduğu için tahta üç boyutlu yığın yerine düz, çerçeveleme sahnesi olarak çizilmeli.
+- Türkiye bağlantısı: Türk daması da 8×8 tahtada oynanır; "kahvehanede dama tahtası" sahnesi.
+- Neden şimdi / tarih: Tarihsiz; yorum etkileşimi için "Sen kaç saydın?" sorusu uygundur.
+- Puan (1-10): 8 · Çok bilinen ama çok yanlış cevaplanan bilmece (herkes 64 der); yorum ve paylaşım yüksek olur; doğruluk güveni çok yüksek.
+- Tuzaklar: "Kare" ile "dikdörtgen" ayrımı ekranda açık olmalı. 1.296 sayısında kareler de dikdörtgen sayılır. 015 ile görsel olarak benzemesin (tahta aynı nesne).
+
+### 22 Aralık: 1729 sayısı neden "sıkıcı değil"? İki farklı küp toplamıyla yazılabilen en küçük sayı
+- Kanca: Bir taksinin plakası, dünyanın en ünlü matematik anısına nasıl dönüştü?
+- Sayılar: 1729 = 1³ + 12³ = 1 + 1.728 ve 1729 = 9³ + 10³ = 729 + 1.000. İki küp toplamı olarak iki farklı biçimde yazılabilen **en küçük** pozitif sayıdır. Hesap bu turda doğrulandı. Bir sonraki: 4.104 = 2³ + 16³ = 9³ + 15³ (4.104 = 8 + 4.096 = 729 + 3.375; yayından önce hesapla yeniden teyit edilmeli).
+- Kaynaklar: https://en.wikipedia.org/wiki/1729_(number) (anekdot ve özellikler) · https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/dec/doc20221222146801.pdf (PIB: 22 Aralık Ulusal Matematik Günü). Arama sonuçları anekdotun (Hardy'nin hastane ziyareti ve taksi numarası) ayrıntılarında kaynakların birbirinden ayrıldığını belirtti; "geleneksel anlatım" olarak sunulmalı.
+- Görsel metafor: Bir sarı taksi plakası "1729"; plaka açılınca iki küp yığını yan yana: 1 ve 1.728 birimlik küp ile 729 ve 1.000 birimlik küp. Aynı 1.729 hacmine iki ayrı yoldan ulaşılır. Kırmızı kalem yalnızca iki eşitliğin ortak sonucunu işaretler.
+- Türkiye bağlantısı: İstanbul'un sarı taksileri ve plaka numaraları (34 ABC 1729). Türkiye'deki "matematik" yan başlığı: yok, doğal bir bağ aranmaz.
+- Neden şimdi / tarih: **22 Aralık 2026**: Srinivasa Ramanujan'ın doğum günü (1887) ve Hindistan'da Ulusal Matematik Günü. Ramanujan'ın doğum yılından hesapla 139. yıl.
+- Puan (1-10): 7 · Hikâyesi güçlü, hesabı iki satır; "ispatlayamadım ama kontrol edebilirim" hissi verir. Hindistan'a özgü gündem Türkiye'de zayıf; bu yüzden puan 7.
+- Tuzaklar: Anekdot kaynaklarda küçük farklarla anlatılır. "Hardy buna 'sıkıcı' demişti" ifadesi birebir alıntı olarak verilmemeli. Ramanujan'ın doğum tarihi ve Ulusal Matematik Günü'nün kuruluş yılı (2011 ya da 2012) tek kaynakta bile farklı geçiyor; yalnızca 22 Aralık tarihi söylenmeli.
+
+### Akrep ile yelkovan günde tam 22 kez çakışır: her 65 dakikada bir, tam saatte değil
+- Kanca: Akrep ile yelkovan bir günde kaç kez üst üste biner?
+- Sayılar: Yelkovan saatte 1 tur, akrep saatte 1/12 tur yapar; yelkovan akrepi saatte 11/12 tur kapatır. İki çakışma arası: 1 ÷ (11/12) = 12/11 saat = 65,45 dakika ≈ **65 dk 27 sn**. 12 saatte 11 çakışma, 24 saatte **22 çakışma**. İlk çakışma 12:00, ikincisi 1:05:27 civarı (tam saat değil). Bu turda hesaplandı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Clock_angle_problem (açı problemi) · https://mathworld.wolfram.com/ClockHands.html. İkisi bu turda açılıp okunmadı; çözüm kapalı biçimde hesapla doğrulandı.
+- Görsel metafor: Büyük bir analog saat kadranı; zaman hızlandırılırken iki ibre üst üste geldikçe kadranın kenarında küçük bir çentik belirir. 22 çentik 24 saatlik kadranı bir tespih gibi tamamlar. Kırmızı kalem yalnızca 22. çentiği değil, "tam saatte çakışmıyor" farkını (12:00 dışında) işaretler.
+- Türkiye bağlantısı: Dolmabahçe Sarayı'nın 9.05'te duran saati (Atatürk'ün vefat anı, 10 Kasım 1938); ibrelerin burada çakışmadığını göstermek mümkün. Kimlik ve duygu bakımından hassas bir sahne; saygılı biçimde yalnızca saat nesnesi kullanılmalı.
+- Neden şimdi / tarih: Tarihsiz. Yılbaşı gecesi 00:00'daki çakışma (22 çakışmadan biri) bağlantısı: 31 Aralık yayını.
+- Puan (1-10): 7 · Herkesin evinde bir saat var; "tahmin et" kancası güçlü; yanlış cevap (24 ya da 12) çok yaygın. Doğruluk güveni çok yüksek.
+- Tuzaklar: "Gün" 24 saat olarak sayılır; 00:00 ve 12:00 anları iki çakışmadır ve 24 saatlik sayımda 22 sayısına dâhildir (00:00'ı sonraki günün başlangıcı sayarak çift saymamak için aralık net söylenmeli). Saniye ibresi denklemde yoktur.
+
+### Gidiş 60, dönüş 120 km/saat: ortalama hız 90 değil, 80
+- Kanca: Gidişte saatte 60, dönüşte 120 kilometre gidersen ortalama hızın kaçtır?
+- Sayılar: Yol 120 km varsayılırsa: gidiş 120 ÷ 60 = 2 saat; dönüş 120 ÷ 120 = 1 saat; toplam yol 240 km, toplam süre 3 saat; ortalama hız 240 ÷ 3 = **80 km/saat** (90 değil). Genel kural: 2 ÷ (1/60 + 1/120) = 2 ÷ (3/120) = 80 (harmonik ortalama). Yol uzunluğu sonucu değiştirmez.
+- Kaynaklar: https://en.wikipedia.org/wiki/Harmonic_mean (ortalama hızlar için kullanımı) · https://mathworld.wolfram.com/HarmonicMean.html. İkisi bu turda açılmadı; sonuç hesapla doğrulandı.
+- Görsel metafor: Tek şeritli bir yol profili; üstte gidiş kamyonu 2 saat boyunca saat kadranında dolaşır, dönüşte aynı yolda 1 saat sürer. İki yolculuk zaman şeridinde yan yana çizilir: 2 saatlik uzun şerit ile 1 saatlik kısa şerit; ortalama çizgisi iki şeridin ağırlığı üzerinden 80'e oturur. Kırmızı kalem yalnızca 80'i işaretler.
+- Türkiye bağlantısı: İstanbul–Ankara otoyolu (≈ 450 km, harita servisinden teyit edilmeli) ya da bayram dönüşü yolculuğu: "gidiş rahat, dönüş trafikte" bağlamı. Türkiye'de uygulanan hız sınırları (otoyolda 120 km/saat) bu videoda "tavsiye" olarak kullanılmamalı.
+- Neden şimdi / tarih: Yılsonu tatil yolculukları; tarihsiz çalışır.
+- Puan (1-10): 7 · Sezgiye ters, bir cümleyle anlatılır, herkes yanlış cevap verir (90). Yenilik katsayısı orta (klasik soru). Doğruluk güveni çok yüksek.
+- Tuzaklar: Sürücülere hız tavsiyesi verilmez. "Ortalama" tanımı (toplam yol ÷ toplam süre) ekranda gösterilmeli. Aynı yol iki kez ayrı hızla gidildiği için zaman paylaşımı eşit değildir; bu yüzden aritmetik ortalama yanlıştır.
+
+### Dünya'ya her gün yaklaşık 48,5 ton uzay maddesi düşüyor: bir yılda neredeyse 2 Eyfel Kulesi
+- Kanca: Dünya'ya her gün gökten kaç ton uzay taşı yağıyor?
+- Sayılar: NASA bilim sayfası günde yaklaşık **48,5 ton (44 ton, 44.000 kg)** meteorik madde düştüğünü yazar; neredeyse tamamı atmosferde buharlaşır. Yıllık: 48,5 × 365 ≈ **17.700 ton**. Eyfel Kulesi (yaklaşık 10.100 ton, toplam ağırlık): 17.700 ÷ 10.100 ≈ **1,75 Eyfel**. **Belirsizlik büyüktür:** Goddard'ın bir çalışması ≈ 25 ton/gün, NOVA'da anılan sodyum yöntemi ≈ 60 ton/gün, mikrometeorit araştırması yere ulaşan ≈ 14 ton/gün, literatür aralığı 0,4–110 ton/gün. Eski bir NASA StarChild sayfası günde ≈ 3.000 ton yazar; güncel olmayan değerdir.
+- Kaynaklar: https://science.nasa.gov/solar-system/meteors-meteorites/facts/ (48,5 ton) · https://www.pbs.org/wgbh/nova/article/in-the-past-24-hours-60-tons-of-cosmic-dust-have-fallen-to-earth/ (60 ton). Eyfel Kulesi'nin 10.100 ton değeri bu turda doğrulanmadı; yayından önce Société d'Exploitation de la Tour Eiffel sayfasından teyit edilmeli.
+- Görsel metafor: Bir yağmur ölçer yerine dev bir "toz kovası"; gökten tek tek parlak tane düşer, kova doldukça gün sayacı ilerler; 365. günde kova bir Eyfel Kulesi maketi kadar yük taşıyan bir vagona dökülür. Kırmızı kalem yalnızca "48,5 ton" ile "tahmin aralığı" farkını (0,4–110) işaretler.
+- Türkiye bağlantısı: Türkiye'de düşen meteoritlerle bağ kurulacaksa Meteoritical Bulletin Database'den doğrulanmış bir vaka seçilmeli; bu turda vaka **doğrulanamadı**. Alternatif: Boğaz Köprüsü'nün çelik ağırlığıyla kıyas (ağırlık değeri doğrulanmalı).
+- Neden şimdi / tarih: **13–14 Aralık** Geminid yağmuru ve **3–4 Ocak 2027** Quadrantid yağmuru (tarih yayından önce astronomi kaynağından teyit edilmeli). Önceki turdaki Geminid önerisinin "ikinci katmanı" olarak yayınlanabilir; ayrı gün tercih edilir.
+- Puan (1-10): 6 · Görsellik iyi, kanca sağlam; fakat sayı belirsiz (0,4–110 aralığı) ve doğruluk güveni orta. Yalnızca "NASA'nın bir tahmini" diye anlatılırsa güvenli.
+- Tuzaklar: "Tam 48,5 ton" denmez; "yaklaşık, tahmin" denir. Büyük çoğunluk atmosferde yanar; "yere 48 ton çarpıyor" yanlıştır. Yere ulaşan miktar çok daha düşüktür.
+
+### 2027 takvimi, 2021 ile birebir aynı: 2026 takvimi de 2015 ve 2037 ile aynı
+- Kanca: Yeni yılın takvimini hangi eski yıldan bulup çıkarabilirsin?
+- Sayılar: Artık olmayan bir yılın takvimi, yılın ilk gününün haftanın günü aynıysa tekrar eder. 2026: 1 Ocak **Perşembe** → aynı takvim: 2009, **2015**, 2026, **2037**, 2043. 2027: 1 Ocak **Cuma** → aynı takvim: 2010, **2021**, 2027, **2038**. Aralıklar 6 ve 11 yıl aralıklarla döner (365 gün = 52 hafta + 1 gün; artık yıl +1 gün daha). Bu turda Python ile hesaplandı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Common_year_starting_on_Friday (2027 ve 2021 gibi yıllar) · https://www.timeanddate.com/calendar/repeating.html. İkisi bu turda açılıp okunmadı; yıllar hesapla doğrulandı. Bayram ve resmî tatil günleri her yıl farklı olduğu için "aynı takvim" yalnızca gün ve tarih eşleşmesi için geçerlidir.
+- Görsel metafor: Bir duvar takvimi yaprağı; yıllar sayfa çevirir gibi akar, 2027 sayfası geldiğinde ince bir iplikle 2021 ve 2038 sayfalarına bağlanır. Kırmızı kalem yalnızca 1 Ocak'ın düştüğü Cuma gününü işaretler.
+- Türkiye bağlantısı: Eski bir "yırtmalı takvim" (Türk evlerinin duvar takvimi); 2021'den kalma takvimi 2027'de kullanma fikri. Hicrî ve resmî tatil kaydı için ek doğrulama gerekir, kullanılmamalı.
+- Neden şimdi / tarih: **31 Aralık 2026 ya da 1 Ocak 2027**; takvim konusu yılbaşı öncesi doğal olarak ilgi görür.
+- Puan (1-10): 6 · Mevsimsel ve pratik ("eski takvimi çöpe atma"); aha anı hafif; görsel zayıf değil, ama büyük sayı yok. Doğruluk güveni çok yüksek.
+- Tuzaklar: Şubat 2027'nin 28 gün olduğu belirtilmeli (artık yıl 2028). Artık yıl aralıklarında 28 yıl kuralı (1901–2099 arasında geçerli, 2100 artık değil) dipnota alınmalı. Resmî tatil günleri aynı olmaz.
+
+### Bir telefonun işlemcisinde ≈ 20 milyar transistör var: ilk transistörün 23 Aralık 1947 gösterisinden 79 yıl sonra
+- Kanca: Cebindeki telefonda kaç tane transistör çalışıyor?
+- Sayılar: Apple A18 Pro yaklaşık **20 milyar transistör** (Wikipedia ve LowEndMac; bir kaynak 18,4 milyar yazıyor, bu nedenle "yaklaşık" denir). Dünya nüfusu ≈ 8,3 milyar: 20 ÷ 8,3 ≈ **2,4 transistör/kişi**; yani tek bir telefon yongasında dünyadaki her insan için yaklaşık iki buçuk transistör var. Bell Laboratuvarları'nda ilk nokta-temaslı transistörün gösterimi 23 Aralık 1947; 2026 − 1947 = **79 yıl**. Transistör tarihi bu turda web aramasıyla doğrulanamadı; yayından önce Wikipedia/Nobel kaynağı okunmalı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Apple_A18 (A18 Pro transistör sayısı) · https://www.nobelprize.org/prizes/physics/1956/summary/ (transistörün mucitlerine 1956 Nobel). Gösterim tarihi için https://en.wikipedia.org/wiki/History_of_the_transistor okunmalı (bu turda açılmadı).
+- Görsel metafor: Bir ampulün içindeki tek vakum tüpü yan yana: bir telefon yongası boyutunda alana 20 milyar vakum tüpü sığdırmak için binlerce kilometrekare lazım. Sahne, 1947'nin elle yapılmış tek transistörü ile yonga yüzeyinde ızgara gibi dizilen noktalar arasında geri çekilir. Kırmızı kalem yalnızca "20.000.000.000" sayısını işaretler.
+- Türkiye bağlantısı: Yonga bağlantısı için TÜBİTAK/ASELSAN'ın yerli işlemci duyuruları aranabilir ancak bu turda **doğrulanamadı**; yoksa yalnızca "cebindeki telefon" sahnesi kullanılır.
+- Neden şimdi / tarih: **23 Aralık 2026** (transistörün 79. yılı; yuvarlak yıldönümü yok, bu yüzden puan düşük).
+- Puan (1-10): 6 · Kanca güçlü, sayı şaşırtıcı; ama bu konu çok işlendi ve yuvarlak yıl değil. Doğruluk güveni orta-yüksek (A18 Pro sayısı Apple tarafından resmî açıklanmadı).
+- Tuzaklar: Apple resmî transistör sayısı açıklamıyor; değerler analiz şirketlerinden gelir. "Yonga" ile "telefon" ayrımı: transistör işlemcidedir, bellekte de milyarlarca vardır. 20 milyar rakamı için "yaklaşık" şart.
+
+### Graham sayısı: basamaklarını yazmak için evrende yeterli yer bile yok
+- Kanca: Bir sayı o kadar büyük olabilir mi ki rakamlarını evrene sığdıramazsın?
+- Sayılar: Graham sayısı, yukarı-ok gösterimiyle 3↑↑↑↑3 ile başlayan 64 basamaklı bir kuleyle tanımlanır. Gözlemlenebilir evrendeki atom sayısı ≈ 10⁸⁰ düzeyindedir (kabaca tahmin). Güvenli ifade: "basamak sayısı gözlemlenebilir evrendeki atom sayısından (≈ 10⁸⁰) çok daha büyüktür." Kesin hesap için Wikipedia'daki "Graham's number" maddesindeki sözlü ifade kaynak alınmalı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Graham%27s_number (tanım ve "evrene sığmama" ifadesi) · https://mathworld.wolfram.com/GrahamsNumber.html. İkisi bu turda açılıp okunmadı; yayından önce gerçek ifadeler okunmalı.
+- Görsel metafor: Bir "ok kulesi": 3'ün yanında tek ok, iki ok, üç ok, dört ok sütunu gittikçe uzar; kamera geri çekilir, kule tavanı deler. Her ok katmanı bir önceki katmanın sayısını "ok sayısı" olarak kullanır. Kırmızı kalem yalnızca "64 katman" ibaresini işaretler.
+- Türkiye bağlantısı: Yerel bağ yok; mevcut "Googol" önerisiyle (önceki turlar) ardışık yayınlanmamalı.
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 5 · Çok soyut; ilk 2 saniyede görsel çekim zor; fakat YouTube'da çok bilinen bir konu. Doğruluk güveni orta (ifade biçimine bağlı).
+- Tuzaklar: Graham sayısı bir kanıtın üst sınırıdır (Ramsey kuramı); bugün daha küçük üst sınırlar bilinir. "Evrenin tamamı rakamları yazmaya yetmez" ifadesini kaynaktaki biçimiyle vermek gerekir. Basamak sayısı sezgisi karışmasın diye "büyüklük" ile "basamak sayısı" ayrı söylenmeli.
+
+### Roman Uzay Teleskobu bir Hubble'ın 100 katı alanı tek karede görüyor: 30 Ağustos 2026'da fırlatıldığı bildirildi
+- Kanca: Hubble'ın gördüğü gökyüzü parçasının 100 katını tek karede gören teleskop kaç megapiksel?
+- Sayılar: NASA'ya göre Roman Teleskobu 30 Ağustos 2026'da Falcon Heavy ile fırlatıldı (arama sonucu; NASA sayfası yayından önce okunmalı). Hubble ile aynı boyutta 2,4 m ayna; geniş alan kamerasında 18 detektör × 16,8 megapiksel = **≈ 302 megapiksel** (18 × 16,8 = 302,4; detektör sayısı ve megapiksel değeri bu turda **doğrulanamadı**, NASA "9 things to know" sayfasından teyit edilmeli). Hedef konum: Dünya'dan yaklaşık 1,5 milyon km (L2), Webb ile aynı bölge.
+- Kaynaklar: https://science.nasa.gov/missions/roman-space-telescope/9-things-to-know-about-nasas-nancy-grace-roman-space-telescope/ · https://science.nasa.gov/mission/roman-space-telescope/roman-launch-countdown/. Fırlatma tarihi arama sonucundan alındı, **birincil kaynakla doğrulanmalı**.
+- Görsel metafor: Bir fotoğraf albümü sayfası: Hubble karesi bir küçük pul, Roman karesi tam sayfa; pulun yanına 100 pul yan yana dizilir. Kırmızı kalem yalnızca "100×" ifadesini işaretler.
+- Türkiye bağlantısı: Gökyüzünde İstanbul gece haritası ışık kirliliği; ya da Ay'ın dolunay alanı ile kıyas (Roman karesinin Ay'ın ne kadarını kapladığı hesaplanmalı).
+- Neden şimdi / tarih: Aralık–Ocak: ilk bilimsel görüntülerin yayımlanması bekleniyor olabilir (**doğrulanamadı**). Yayından önce NASA duyurusu kontrol edilmeli.
+- Puan (1-10): 5 · Gündemde ama birincil kaynak doğrulaması eksik; "100 kat" iddiası kaynakla netleşmeli.
+- Tuzaklar: "Hubble'ın 100 katı alan" ifadesi kaynaktaki karşılaştırmayla (kamera alan genişliği) birebir kullanılmalı. Fırlatma tarihi ve yörünge durumu için birincil kaynak şart; bu öneri doğrulanmadan yayınlanmamalı.
+
+### Her 12 ayda bir Ramazan yaklaşık 11 gün erken gelir: 33 yılda mevsimi baştan sona dolaşır
+- Kanca: Neden her yıl bayram yaklaşık 11 gün erken geliyor?
+- Sayılar: Güneş yılı ≈ 365,2422 gün; ay yılı (12 sinodik ay) ≈ 354,367 gün. Fark: 365,2422 − 354,367 ≈ **10,87 gün/yıl ≈ 11 gün**. Tam tur: 365,2422 ÷ 10,87 ≈ **33,6 yıl**; yani bir ay tabanlı tatil 33–34 yılda bütün mevsimleri dolaşır. Sinodik ay: 29,5306 gün; ×12 = 354,367 gün. Bu turda hesaplandı.
+- Kaynaklar: https://en.wikipedia.org/wiki/Islamic_calendar (354/355 gün, 30 yıllık döngü) · https://aa.usno.navy.mil/faq/moon_phases (sinodik ay 29,53 gün). İkisi bu turda açılmadı; sayılar hesapla doğrulandı. Resmî bayram tarihleri Diyanet'ten alınmalı (bu turda **doğrulanamadı**).
+- Görsel metafor: İki dişli çark: büyük çark Güneş yılı, küçük çark ay yılı; küçük çark her turda 11 diş geri kalır; 33 turda aynı dişlerle yeniden buluşur. Kırmızı kalem yalnızca 33. turu işaretler.
+- Türkiye bağlantısı: Bayram günleri, resmî tatil planı (yalnızca takvim aritmetiği; dinî yorum yok). Resmî tarih için Diyanet takvimi gerekir.
+- Neden şimdi / tarih: 2027 Ramazan'ı Şubat–Mart aylarında bekleniyor (tarih **doğrulanamadı**); yayın en erken Ocak.
+- Puan (1-10): 5 · Doğrusu ilginç ve merak edilir; ancak dinî içerikle yakın olduğu için dikkatli, yalnızca aritmetik olarak anlatılmalı. Yorum alanında tartışma çıkma riski var.
+- Tuzaklar: Dinî hüküm ya da görüş içermemeli. Hicrî takvim ay gözlemine göre değişebilir (±1 gün). 33 yıl yaklaşıktır (32,6–33,6 arası); tam sayı değildir.
+
 ## 2026-12-03 turu
 
 **Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da güvenilir biçimde ulaşılamadı (arama yalnızca üçüncü taraf yansıları döndürdü); bu yüzden "şu an viral" iddiası yapılmadı. Öneriler, kalıcı olarak ilgi gören sayı ve ölçek kalıplarından ve aşağıdaki doğrulamalardan seçildi. Bu turda web aramasıyla doğrulananlar: Elhacham ve arkadaşlarının Nature makalesi (1,1 teraton biyokütle, 2020 ± 6 kesişimi, yayın 17 Aralık 2020), Dünya'nın yörünge hızı (29,78 km/sn) ve yıllık yol (≈ 940 milyon km), Lumière gösterimi (28 Aralık 1895, 16 kare/sn; film süresi kaynaklara göre 40–50 sn), PLATO'nun 26 kamerası ve fırlatma tarihinin Ocak 2027 başına kayması, Collatz'ın 27 örneği (111 adım, tepe 9.232; hesapla doğrulandı). Doğrulanmayanlar ilgili önerinin içinde açıkça "doğrulanamadı" diye işaretlendi. Önceki turlarla çakışmamak için mevcut başlıklar tarandı; yalnızca "Shannon sayısı" önerisi 015 (satranç-buğday) ile konu yakınlığı taşır ve öneride belirtildi. Tarihli fırsatlar: 6 Aralık (Aziz Nikolaos), 9 ve 17 Aralık (Nature makalesi yıl dönümü), 24 Aralık, 28 Aralık, 31 Aralık, Ocak 2027 başı (PLATO).

@@ -1,4 +1,4 @@
-# Performans raporu · 2026-12-07 07:50 UTC
+# Performans raporu · 2026-12-07 18:57 UTC
 
 Gönderi: 10 · izlenme: 12928 · paylaşım: 24 · takip: 0
 
@@ -9,7 +9,7 @@ Gönderi: 10 · izlenme: 12928 · paylaşım: 24 · takip: 0
 | 3 | [068 bir-omur-kac-hafta](https://www.instagram.com/reel/DgJyGlTSqqd/) | cizgi | 1702 | 1528 | 0.32 | 3.3 | 1.3 | 0 | 28.5 |
 | 4 | [039 yalniz-george-ve-diego](https://www.instagram.com/reel/DgIgAWnG9OO/) | cizgi | 2187 | 1961 | 0.44 | 2 | 0.5 | 0 | 26.9 |
 | 5 | [073 bir-omurde-kac-dolunay](https://www.instagram.com/reel/DgHNaycAlDq/) | cizgi | 1405 | 1254 | 0.24 | 4 | 0.8 | 0 | 26.9 |
-| 6 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1365 | 1053 | 0.36 | 0 | 0.9 | 0 | 16.3 |
+| 6 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1365 | 1053 | 0.36 | 0 | 0.9 | 0 | 16.2 |
 | 7 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1105 | 900 | 0.38 | 0 | 0 | 0 | 15.1 |
 | 8 | [078 seksen-uc-yasinda-selimiye](https://www.instagram.com/reel/DgF7IfEjnqY/) | cizgi | 1380 | 1250 | 0.32 | 0 | 0.8 | 0 | 14.4 |
 | 9 | [077 tek-bacakla-143-gun](https://www.instagram.com/reel/DgDWPvCCqYj/) | cizgi | 1709 | 1573 | 0.24 | 0 | 1.3 | 0 | 12.2 |
@@ -18,7 +18,7 @@ Gönderi: 10 · izlenme: 12928 · paylaşım: 24 · takip: 0
 ## Şablona göre ortalama puan
 - ucus: 74.7 (1 gönderi)
 - cizgi: 22.8 (7 gönderi)
-- sun: 16.3 (1 gönderi)
+- sun: 16.2 (1 gönderi)
 - depth: 15.1 (1 gönderi)
 
 ## Okuma kuralları (PLAYBOOK §8)

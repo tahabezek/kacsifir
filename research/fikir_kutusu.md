@@ -3,6 +3,112 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-10 turu
+
+**Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (arama yalnızca üçüncü taraf yansıları döndürdü; r/theydidthemath yansılarında en çok oy alanlar vergi/kuvvet/deniz altı kablo soruları gibi güncel olmayan anlık görüntülerdi). Bu yüzden "şu an viral" iddiası yapılmadı; öneriler kalıcı ilgi gören kalıplardan ve doğrulanan verilerden seçildi. Web aramasıyla doğrulananlar: LEGO kulesi 375.000 tuğla (Open University), TÜİK 2025 ADNKS sonuçları (86.092.168 nüfus; Mehmet 1.271.896; İstanbul 15.754.053; Bayburt 82.836; Esenyurt 1.003.905), Kaprekar rutininin en çok 7 adım kuralı, Rømer'in 22 dakika bulgusu, Facebook'un 3,57 ara kişi sonucu. Tüm aritmetik Python ile yeniden hesaplandı (Kaprekar ve 1089 hilesi 640 üç basamaklı sayının tamamında sınandı). Önceki turlarla çakışma taraması yapıldı: Macaristan pengő'sü ve Zimbabve banknotu `new_topics.md` içinde olduğu için, Dunbar sayısı ise tek başına kaynağı zayıf olduğu için ayrı öneri olarak eklenmedi. Tarihli fırsatlar: 21 Aralık (Apollo 8 fırlatması, 58. yıl), 22 Aralık (gün uzunluğu en büyük), 7 Ocak 2027 (Galileo'nun Jüpiter gözlemi, 417. yıl).
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Her dört basamaklı sayı 6174'e çıkar: en çok 7 adımda
+- Kanca: Aklından dört basamaklı bir sayı tut, ben sana hangi sayıya varacağını söyleyeyim.
+- Sayılar: Kural: rakamları büyükten küçüğe diz, küçükten büyüğe dizilenle farkını al, sonucu tekrar aynı işleme sok. Örnek: 3524 → 5432 − 2345 = 3087 → 8730 − 0378 = 8352 → 8532 − 2358 = **6174** (3 adım). 6174 kendi kendine döner: 7641 − 1467 = 6174. Bütün rakamları aynı olmayan her dört basamaklı sayı en çok **7 adımda** 6174'e varır (en uzun örnek: 2005 → 5175 → 5994 → 5355 → 1998 → 8082 → 8532 → 6174). 1111 gibi sayılar 0000'a düşer. Başta sıfır olan sonuçlar dört basamağa tamamlanır (0378 gibi). Hesap bu turda 1'den 9999'a kadar tümüyle sınandı.
+- Kaynaklar: https://mathworld.wolfram.com/KaprekarsConstant.html · https://en.wikipedia.org/wiki/Kaprekar%27s_routine · https://arxiv.org/pdf/2010.11756 (en çok 7 adım).
+- Görsel metafor: Çizim masasında dört rakam kartı; kartlar büyükten küçüğe sıralanır, ikinci sıra ters çevrilir ve alt alta çıkarma yapılır. Her tur, sol kenarda bir adım çentiği bırakır; farklı başlangıçlardan gelen dört yol tek bir kapıya (6174) toplanır. Kırmızı kalem yalnızca 6174'ü işaretler.
+- Türkiye bağlantısı: İzleyiciden doğum yılını ya da araç plakasının rakamlarını yorumda denemesi istenir ("Sen kaç adımda vardın?"). Yerel bir nesne gerekmez.
+- Neden şimdi / tarih: Tarihsiz. Yılbaşı öncesi "2026 ve 2027 ile dene" çağrısı etkileşim getirir.
+- Puan (1-10): 8 · Anında denenebilen, sürpriz sonlu, yorum çağrısı doğal; doğruluk güveni çok yüksek. Matematik gösterimi 10 saniyede anlatılır.
+- Tuzaklar: Rakamların hepsi aynıysa (1111) çalışmaz; başta sıfırları saklamak şart (aksi hâlde 77 sayı 0'a düşer, MathWorld). "7 adım" sayımında başlangıç değeri sayılmaz, her çıkarma bir adımdır.
+
+### Bir LEGO kulesi ne kadar yükselirse alttaki tuğla ezilir? 375.000 tuğla, yaklaşık 3,5 km
+- Kanca: Üst üste dizilen kaç LEGO tuğlası, en alttakini ezer?
+- Sayılar: Open University'den Dr. Ian Johnston'ın hidrolik pres deneyi: bir 2×2 tuğla ortalama **4.240 N** kuvvete dayanır. Tuğla kütlesi 1,152 g (0,001152 kg). Bir tuğlanın ağırlığı 0,001152 × 9,81 N olduğundan: 4.240 ÷ (0,001152 × 9,81) ≈ **375.000 tuğla**. Kulenin yüksekliği kaynaklarda **≈ 3,5 km (2,17 mil)**. (Kaynakların 375.000 × 9,6 mm = 3.600 m vermesi beklenir; fark, tuğla yüksekliği ve çıkıntı ölçüsü yüzünden 3,5 km "yaklaşık" diye anlatılmalı.) Hesap bu turda yeniden yapıldı: 375.184 tuğla.
+- Kaynaklar: https://www.brothers-brick.com/2012/12/05/how-many-lego-bricks-stacked-vertically-would-crush-the-bottom-brick · https://gizmodo.com/how-tall-can-a-lego-tower-be-before-it-crushes-itself-5965451. Çamlıca Kulesi (369 m) için https://en.wikipedia.org/wiki/%C3%87aml%C4%B1ca_Tower (368 m ile 587 m deniz seviyesi arasındaki ayrım yayından önce teyit edilmeli).
+- Görsel metafor: Tek bir ince çizgili LEGO tuğlası; yanına 2×2 tuğlalar kule olarak dizilir ve ölçü çizgisi her merdiven basamağında yeni bir tanıdık yapıyı geçer: Çamlıca Kulesi (369 m) → Burj Halife (829,8 m, teyit edilmeli) → uçak irtifası. Dibe inen mercek kırmızı kalemle yalnızca "ezilme anı"nı (375.000. tuğla) işaretler.
+- Türkiye bağlantısı: Kule Çamlıca'nın yanında başlar; İstanbul silüetinde 3,5 km'lik kulenin Boğaz'ı nasıl aştığı gösterilir. İstanbul'daki tarihî yapılara karşı ölçü merdiveni (Galata Kulesi ≈ 67 m, teyit edilmeli).
+- Neden şimdi / tarih: Yılbaşı hediyesi mevsimi; tarihsiz çalışır. Soru, 2011'de Reddit'te sorulmuş ve 2012'de yanıtlanmıştır (kaynakta sorunun orijini).
+- Puan (1-10): 8 · Çocuk ve yetişkin ortak ilgisi, "kaç tuğla?" tahmin kancası, kulenin merdiven kurgusu; doğruluk güveni yüksek (tek deney ama saygın üniversite).
+- Tuzaklar: Gerçekte kule 375.000 tuğladan çok önce devrilir (burkulma): Johnston "gerçekte yapamazsın" der. 2×4 tuğla daha erken, 1×2 tuğla daha geç yenilir; yalnızca 2×2 için doğrudur. Tek bir deneyin ortalaması; "kesin" denmemeli.
+
+### Türkiye'de 1.271.896 Mehmet var: Esenyurt'un tamamından kalabalık
+- Kanca: Türkiye'deki bütün Mehmetler bir araya gelse hangi ilçeyi geçer?
+- Sayılar: TÜİK'in 2025 ADNKS verisine göre en yaygın erkek adı **Mehmet: 1.271.896**; Mustafa 1.057.634, Ahmet 857.105, Ali 736.478. Türkiye nüfusu 86.092.168. Mehmetler: 1.271.896 ÷ 86.092.168 ≈ **%1,48**. Dört ad toplamı: 1.271.896 + 1.057.634 + 857.105 + 736.478 = **3.923.113 ≈ %4,56**. Türkiye'nin ilk milyonu geçen ilçesi **Esenyurt: 1.003.905**; Mehmetler Esenyurt'tan 1.271.896 ÷ 1.003.905 ≈ **1,27 kat** fazla. Kadınlarda Fatma 1.152.158; soyadında Yılmaz 1.177.896. Mehmet sayısı 2018'de 1.361.958'di (azalıyor).
+- Kaynaklar: https://www.dailysabah.com/turkiye/mehmet-fatma-remain-turkiyes-most-common-names-in-2025/news · https://www.haberturk.com/turkiyede-en-cok-kullanilan-isim-ve-soyadlari-aciklandi-mehmet-ve-fatma-zirveyi-birakmadi-3883810 · TÜİK bülteni (nüfus) için https://data.tuik.gov.tr (bülten sayfası bu turda açılmadı; haberlerdeki tüm rakamlar çapraz teyitli).
+- Görsel metafor: Büyük bir "nüfus cüzdanı" kartı; kartın üstündeki ad satırında MEHMET yazar. Kart yinelenerek kalabalık bir stadyum tribününe, sonra Esenyurt haritasının ana hatlarına dönüşür; Mehmetler haritanın sınırından taşar. Kırmızı kalem yalnızca "1,27 kat" farkını işaretler.
+- Türkiye bağlantısı: Tümüyle yerel: isimler, Esenyurt, kimlik kartı. Yorum çağrısı: "Senin adından kaç kişi var?"
+- Neden şimdi / tarih: Tarihsiz; veriler 9 Şubat 2026'da (nüfus) ve Mayıs 2026'da (isimler) yayımlandı. Yeni TÜİK verisi gelince güncel kalır.
+- Puan (1-10): 8 · Yerel kimlik, yorum etkileşimi çok yüksek (herkes kendi adını arar); veriler resmî. Sürpriz "sayı"dan çok "kıyas" olduğu için 8.
+- Tuzaklar: Veri "ilk ad" ya da "ad" üzerinden mi hesaplanıyor (örn. Ahmet Mehmet gibi çift adlar) haberlerde açık değil; "Mehmet adlı" yerine "kayıtlarda Mehmet adı geçen kişi" ya da kaynağın ifadesi kullanılmalı. Esenyurt ile karşılaştırma bir kıyastır; Mehmetlerin Esenyurt'ta yaşadığı anlamına gelmez. Siyasi çağrışım taşıyan ad karşılaştırmalarından kaçınılır.
+
+### İstanbul 190 Bayburt eder: Esenyurt tek başına 12 Bayburt
+- Kanca: Türkiye'nin en kalabalık ili, en küçük ilinden kaç kat büyüktür?
+- Sayılar: TÜİK 2025: İstanbul **15.754.053**; en az nüfuslu il Bayburt **82.836**. Oran: 15.754.053 ÷ 82.836 ≈ **190,2**. Esenyurt ilçesi 1.003.905; 1.003.905 ÷ 82.836 ≈ **12,1 Bayburt**. 2025'te nüfusu azalan il sayısı 33 (2024'te 40).
+- Kaynaklar: https://data.tuik.gov.tr (Adrese Dayalı Nüfus Kayıt Sistemi 2025 sonuçları, 9 Şubat 2026; sayfa bu turda açılmadı) · https://www.dha.com.tr/gundem/tuik-turkiye-nufusu-86-milyon-92-bin-168-kisi-oldu-2815103 · https://medyascope.tv/2026/02/09/turkiye-nufusu-belli-oldu-turkiyenin-nufusu-86-milyonu-asti/
+- Görsel metafor: Bir kentin planı gibi; Bayburt'un sınır çizgisi bir kibrit kutusu kadar küçük bir daireye indirilir; bu daireler İstanbul'un haritasına kareli kâğıt gibi döşenir. 190 daire dolunca harita tamamlanır. Kırmızı kalem yalnızca 190. daireyi işaretler.
+- Türkiye bağlantısı: Tümüyle yerel. Yalnızca nüfus verilir; siyasi ya da kıyaslayıcı bir yorum yapılmaz.
+- Neden şimdi / tarih: Tarihsiz. Yeni yıl nüfus gündemi (Şubat'ta yeni TÜİK verisi) için hazır tutulabilir.
+- Puan (1-10): 7 · Basit ve yerel; kıyas çarpıcı ama tahmin kancası zayıf. Güven çok yüksek.
+- Tuzaklar: Nüfus yoğunluğu ile karıştırılmamalı: yüzölçümü değil nüfus kıyaslanır. "Bayburt en küçük il" yalnızca nüfus için doğrudur.
+
+### 1089 hilesi: üç basamaklı bir sayı seç, ben sonucu bilirim
+- Kanca: Üç basamaklı bir sayı seç; hangi sayıya varacağını önceden söyleyebilirim.
+- Sayılar: Kural: rakamları farklı ve baştaki ile sondaki rakam en az 2 farklı olan sayı seç; ters çevir; büyükten küçüğü çıkar; sonucu ters çevirip ona ekle. Örnek: 532 − 235 = 297; 297 + 792 = **1089**. Başka örnek: 841 − 148 = 693; 693 + 396 = 1.089. Bu turda 640 uygun sayının hepsi sınandı: 640 sayıdan 640'ı da 1089 verdi. Cebirsel neden: fark her zaman 99 × (a − c) biçiminde olduğundan ortadaki rakam 9 olur, yüzler ve birler toplamı 9 yapar.
+- Kaynaklar: https://en.wikipedia.org/wiki/1089_(number) · https://mathworld.wolfram.com/1089.html. İkisi bu turda açılıp okunmadı; kural Python ile 640 sayının tümünde doğrulandı.
+- Görsel metafor: Üç kartlı bir "sihirbaz masası"; her adımda kartlar ters çevrilir ve alt alta çıkarılır. Kırmızı kalem yalnızca 1089'u işaretler ve ardından ekrana 99 × 11 hâlindeki cebirsel ifade gelir.
+- Türkiye bağlantısı: İzleyicinin doğum yılının son üç hanesi ya da plakası yorumda denenir.
+- Neden şimdi / tarih: Tarihsiz. Kaprekar önerisiyle aynı hafta yayımlanmamalı (aynı "tahmin et, sonuç hep aynı" kalıbı).
+- Puan (1-10): 7 · Sihir hissi güçlü; fakat Kaprekar'a göre daha çok bilinen bir hile. Doğruluk çok yüksek.
+- Tuzaklar: Başta ve sonda aynı ya da bir fark olan rakamlarda (örneğin 121 ya da 100) çıkarma sonucu iki basamaklı olur ve baş sıfır eklenmelidir; kural açıkça "en az 2 fark" demeli.
+
+### Bir gün tam 24 saat değil: Dünya 23 saat 56 dakikada bir tur döner
+- Kanca: Dünya kendi çevresinde bir turu kaç saatte döner?
+- Sayılar: Yıldızlara göre bir tur (yıldız günü): **23 s 56 dk 4 sn = 86.164 sn**. Güneş günü: 86.400 sn. Fark: 86.400 − 86.164 = **236 sn ≈ 3 dk 56 sn**. Bu fark her gün birikir: bir yılda **365,2422 güneş günü** içinde Dünya **366,2422 tur** atar (bir fazladan tur). Kış gündönümü civarı (22 Aralık) görünür güneş günü 24 saat + yaklaşık **29,9 sn** ile yılın en uzun günlerinden biridir (Wikipedia'nın zaman denklemi tablosu).
+- Kaynaklar: https://en.wikipedia.org/wiki/Equation_of_time · https://physicstoday.aip.org/opinion/column-lighten-the-dark (yıldız günü 23 s 56 dk 4 sn). Hesap bu turda yapıldı; 22 Aralık değeri tek kaynaktır, yayından önce timeanddate.com ile teyit edilmeli.
+- Görsel metafor: Bir saat kadranı yerine Dünya'nın üstünden görünen bir iğne; Dünya bir tur dönerken gökte sabit bir yıldıza işaret eden bir çizgi tur tamamlar, Güneş'e işaret eden çizgi ise 3 dk 56 sn geride kalır. Bu geri kalma yıl boyunca bir ölçü çizgisi gibi büyür. Kırmızı kalem yalnızca "366. tur"u işaretler.
+- Türkiye bağlantısı: İstanbul'da 22 Aralık'ta gün doğumu ve batımı saatleri; "güneş öğle vakti" saati her gün değişir (Türkiye'nin tek saat dilimi nedeniyle).
+- Neden şimdi / tarih: **21–22 Aralık**: kış gündönümü ve gün uzunluğunun en büyük olduğu tarih. Kış gündönümü önerisiyle aynı gün yayımlanmamalı (öneri başka açıyı işler).
+- Puan (1-10): 7 · "Aha" çok güçlü (herkes 24 saat bilir), tek bir resim ile anlaşılır; fakat güneş günü ve yıldız günü ayrımı karışık olduğundan anlatım zor.
+- Tuzaklar: "24 saat yanlış" denmemeli: gün, güneş gününe göre 24 saattir; Dünya'nın dönme süresi yıldız gününe göre 23 s 56 dk 4 sn'dir. Yaklaşık 4 dakikalık fark ortalamadır; mevsimlere göre ±30 sn oynar. Zaman denklemi ile karıştırılmamalı.
+
+### Galileo 7 Ocak 1610'da Jüpiter'in yanında 3 küçük nokta gördü: ışığın hızı ilk kez bu uydularla ölçülmeye yaklaşıldı
+- Kanca: Jüpiter'in yanındaki bir uydu, ışığın hızını ilk kez nasıl ele verdi?
+- Sayılar: Galileo, **7 Ocak 1610**'da Jüpiter'in yanında üç küçük "yıldız" gördü; gecelerce konumları değişti (dört uydu sonradan kesinleşti). Bu 2027 Ocak'ında **417. yıl**. 1676'da Ole Rømer, Io'nun tutulma zamanlarının Dünya Jüpiter'den uzaklaştıkça geciktiğini gördü ve ışığın Dünya yörüngesinin çapını geçmesi için yaklaşık **22 dakika** gerektiğini söyledi. Doğru değer yaklaşık **16–17 dakika** (Halley 1694'te 17 dk buldu). Huygens'in Rømer'in verisinden hesapladığı hız ≈ **212.400 km/sn** (gerçek 299.792 km/sn'den ≈ %29 düşük: 299.792 − 212.400 = 87.392; 87.392 ÷ 299.792 ≈ %29,2). Hesap bu turda yapıldı.
+- Kaynaklar: https://en.wikipedia.org/wiki/R%C3%B8mer%27s_determination_of_the_speed_of_light · https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/ole-roemer-speed-of-light · https://www.nasa.gov/history/410-years-ago-galileo-discovers-jupiters-moons. Physics Today'de Rømer'in kendisinin bir hız yayımlamadığı tartışması var; "Rømer ışığın hızı sonlu olduğunu gösterdi, hızı Huygens hesapladı" diye söylenmeli.
+- Görsel metafor: Bir gece defteri sayfası; Jüpiter'in dairesi ve yanında üç nokta, her gece noktaların yeri çizilir. Sonra sayfa çevrilir: bir yıllık takvim üstünde Io'nun tutulma saatleri yavaş yavaş kayar. Kırmızı kalem yalnızca biriken "22 dakika" gecikmesini işaretler.
+- Türkiye bağlantısı: Galileo'nun teleskopu ile Taqi al-Din (Takiyüddin) rasathanesi (İstanbul, 1577) yan yana kıyaslanabilir; ancak tarih ve rakamlar bu turda doğrulanmadı. Alternatif: yerel bir gözlemevi (Kandilli ya da TÜBİTAK Ulusal Gözlemevi) için ayrıca kaynak aranmalı.
+- Neden şimdi / tarih: **7 Ocak 2027** (417. yıl). Kaynaklarda 7 Ocak ve dördüncü uydunun 13 Ocak'ta gözlenmesi farklı anlatılır; ayrıca Simon Marius'un daha önce, 1609 Kasım'ında gördüğü iddiası vardır.
+- Puan (1-10): 6 · Tarihsel hikâye güçlü ve "ışığın hızı gökten ölçüldü" aha'sı iyi; fakat anlatım çok adımlı ve 007 ışık-ses bölümüyle yakın.
+- Tuzaklar: Rømer'in hesabı ile sonucu karıştırılmamalı: 22 dk değeri ölçümdür, doğru değil. Kaynaklar Rømer'in hız yayımlayıp yayımlamadığında ayrışıyor. Galileo'nun ilk gece sayısı kaynaklarda üç/dört diye farklı.
+
+### Saturn V'in birinci kademesi saniyede ≈ 12,9 ton yakıt yaktı: bir olimpik havuz 3 dakikada boşalırdı
+- Kanca: Ay roketi her saniye kaç ton yakıt yakıyordu?
+- Sayılar: Saturn V'in S-IC kademesindeki beş F-1 motoru toplamda saniyede yaklaşık **12.890 kg (28.415 lb)** itici madde (kerosen + sıvı oksijen) tüketir; her motor ≈ **2.600 kg/sn**. Olimpik havuz en az 50 × 25 × 2 = **2.500 m³** su (≈ 2.500.000 kg). İtici madde karışımının yoğunluğu ≈ 1,0 g/cm³ alındığında havuz 2.500.000 ÷ 12.890 ≈ **194 sn** (yaklaşık 3 dakika 14 sn) sürede boşalırdı; kademenin yanma süresi ≈ 150–170 sn civarındadır (kaynaklar 150–180 diyor; teyit gerekli). Hesap bu turda yapıldı.
+- Kaynaklar: https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-23b_Launch_Vehicle_Propellant_Use.htm (NASA, itici madde kullanım tabloları) · https://enginehistory.org/Rockets/RPE08.11/OneSecond.shtml (F-1 motorunda bir saniye). Bu iki sayfa yayından önce açılıp tek tek okunmalı; rakamlar yalnızca arama özetinden alındı.
+- Görsel metafor: Bir olimpik havuzun kesit çizimi; sağ kenarda bir musluk saniye başına ton akıtır, ölçü çizgisi su seviyesini 194 saniyede sıfıra indirir. Üstte kademenin ateşleme çizgisi ölçekte durur. Kırmızı kalem yalnızca "saniyede 12,9 ton"u işaretler.
+- Türkiye bağlantısı: Bir akaryakıt tankerinin (yaklaşık 30 ton, teyit edilmeli) her 2–3 saniyede bir boşalması; ya da Boğaz'dan geçen bir tankerin yükü ile kıyas. Tümüyle yerel bir veri bu turda bulunmadı.
+- Neden şimdi / tarih: **21 Aralık 2026**: Apollo 8'in Saturn V ile fırlatılışının 58. yıl dönümü (tarih arama sonuçlarında doğrulandı). Apollo 8 ve Artemis II sahneleriyle çakışmaması için "roketin yakıtı" açısı kullanılmalı.
+- Puan (1-10): 6 · Çarpıcı ölçek ve güçlü bir tarihli bağ; fakat tek kaynakta üç ayrı rakam var ve doğruluk güveni orta.
+- Tuzaklar: "Yakıt" ile "itici madde" (yakıt + oksitleyici) ayrımı: 12,9 ton/sn her ikisinin toplamıdır, yalnızca kerosen değildir. Yanma süresi ve kütle akışı Apollo görevine göre değişir. 049 bölümündeki Saturn V sahnesiyle görsel olarak çakışmamalı.
+
+### 142857'yi 2, 3, 4, 5, 6 ile çarp: rakamlar yer değiştirir; 7 ile çarpınca 999999 çıkar
+- Kanca: Bir sayıyı altı kez çarp, rakamları aynı kalsın ama sırası kaysın: Bunu yapabilen sayıyı bulabilir misin?
+- Sayılar: 142.857 × 1 = 142.857; × 2 = **285.714**; × 3 = **428.571**; × 4 = **571.428**; × 5 = **714.285**; × 6 = **857.142**; × 7 = **999.999**. Nedeni: 1 ÷ 7 = 0,142857 142857… tekrar eder; 999.999 ÷ 7 = 142.857. Hesap bu turda yapıldı.
+- Kaynaklar: https://en.wikipedia.org/wiki/142,857 · https://mathworld.wolfram.com/142857.html. İkisi bu turda açılmadı; çarpımlar Python ile doğrulandı.
+- Görsel metafor: Altı rakamlık bir dairesel kadran (saat gibi); 142857 rakamları çemberin kenarında durur ve her çarpımda çember bir yere kayar ama dizilişi bozulmaz. Kırmızı kalem yalnızca 7 ile çarpımın sonucu olan 999.999'u işaretler.
+- Türkiye bağlantısı: Yerel bir bağ aranmaz; "haftanın 7 günü" ile kıyas doğal bir açılış olabilir.
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 6 · Görsellik iyi (dönen halka); ancak yenilik katsayısı orta, çok bilinen bir hile.
+- Tuzaklar: Her sayı için "sabit rakamlı dönüşüm" geçerli değildir; 142857 özel bir "döngüsel sayı"dır (1/7'nin periyodu). 8 ile çarpınca (1.142.856) kuralın bozulduğu söylenmeli.
+
+### Dünyada herkes birbirine ortalama 4,57 adım uzaklıkta: "altı derece ayrılık" 3,57'ye indi
+- Kanca: Seninle dünyadaki herhangi biri arasında kaç kişi var?
+- Sayılar: Facebook'un 2016 ölçümü: 1,59 milyar kullanıcının grafiğinde ortalama uzaklık **4,57**, yani araya giren ortalama **3,57** kişi. 2011'de (721 milyon kullanıcı) bu 4,74 / **3,74** idi. Klasik "altı derece" 1967 Milgram deneyinden gelir. Dünya nüfusu ile ilişki: kullanıcı sayısı arttıkça ortalama uzaklık azalıyor.
+- Kaynaklar: https://research.fb.com/blog/2016/02/three-and-a-half-degrees-of-separation/ · https://arxiv.org/abs/1111.4570v1 (2011 çalışması, 3,74). Milgram'ın 1967 deneyi bu turda doğrulanmadı.
+- Görsel metafor: Bir yün ipliği ağı; iki ucu çekilen düğümler arasında bir çizgi oluşur ve her adım bir düğüm bırakır. Ağın çapı ölçü çizgisiyle her yeni "kuşak" için büyür. Kırmızı kalem yalnızca "3,57" sayısını işaretler.
+- Türkiye bağlantısı: Yorum çağrısı: "Tanıdığın en ünlü kişiye kaç adım?" Türkiye'ye özel ölçüm bu turda bulunamadı: **doğrulanamadı**.
+- Neden şimdi / tarih: Tarihsiz. Yılbaşında akraba/arkadaş buluşmaları bağlamı iyi.
+- Puan (1-10): 6 · Yorum etkileşimi yüksek ve evrensel; veri Facebook'a ait ve 2016 (güncel değil).
+- Tuzaklar: "Mesafe" ile "araya giren kişi" ayrımı (4,57 mesafe = 3,57 ara kişi). Yalnızca Facebook kullanıcılarını kapsar; "dünyadaki herkes" demek aşırı genelleme. Dunbar sayısı (≈150) ayrı bir iddiadır ve eleştirilidir; bu videoya karıştırılmamalı.
+
 ## 2026-12-07 turu
 
 **Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (arama yalnızca üçüncü taraf yansıları döndürdü); bu yüzden "şu an viral" iddiası yapılmadı. Öneriler, kalıcı ilgi gören kalıplardan seçildi; tüm aritmetik bu turda Python ile yeniden hesaplandı. Web aramasıyla doğrulananlar: 1729 ve 22 Aralık Ulusal Matematik Günü (Hindistan), NASA'nın günlük 48,5 ton meteorik madde tahmini (ve literatürdeki 0,4–110 ton aralığı), A18 Pro ≈ 20 milyar transistör, Roman Teleskobu'nun 30 Ağustos 2026'da fırlatıldığı bilgisi. Doğrulanamayanlar ilgili önerinin içinde "doğrulanamadı" diye işaretlendi (YouTube'a dakikada yüklenen video saati bu turda doğrulanamadığı için öneri olarak eklenmedi). Önceki turlarla çakışma taraması yapıldı: "atom = stadyumda bezelye" brief içinde sahne olarak geçtiği için bu turda önerilmedi. Tarihli fırsatlar: 10 Aralık (Nobel'in 130. ölüm yıldönümü), 22 Aralık (Ramanujan), 23 Aralık (transistör, 79. yıl), 31 Aralık–1 Ocak (takvim), Ocak başı.

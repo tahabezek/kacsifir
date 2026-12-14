@@ -3,6 +3,112 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-14 turu
+
+**Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (aramada yalnızca tarihi belirsiz üçüncü taraf yansıları çıktı; r/theydidthemath yansılarındaki en çok oy alanlar vergi/kuvvet/deniz altı kablo soruları gibi eski anlık görüntülerdi). Bu yüzden "şu an viral" iddiası yapılmadı; öneriler kalıcı ilgi gören kalıplardan ve doğrulanan verilerden seçildi. Web aramasıyla doğrulananlar: GPS uydu saatlerinin günde +38 µs farkı (Ashby, Living Reviews 2003), Benford yasasının log₁₀(1+1/d) formülü, NIST'in 33 cm yükseklik deneyi (Chou vd., Science 2010), Ceres'in 1 Ocak 1801 keşfi ve ~1/3 kütle payı, tsunami hızı için NOAA'nın ~800 km/sa değeri, Apollo 8 Earthrise tarihi (24 Aralık 1968), iPhone'un 9 Ocak 2007 tanıtımı ve 128 MB RAM'i. Tüm aritmetik Python ile yeniden hesaplandı. Önceki turlarla çakışma taraması yapıldı: Quadrantid yağmuru (3–4 Ocak 2027, tepe saati kaynaklarda 03:25–05:47 UTC arası değişiyor) ve Apollo 8 önceki turlarda tarihli fırsat olarak geçtiği için Earthrise önerisi yeni bir açıdan (Dünya'nın Ay'dan görünen boyu) kuruldu. Jüpiter karşıtlığı 10–11 Şubat 2027'ye düştüğü için (Live Science'ın 6 Şubat değeri diğer kaynaklarla çelişiyor) bu turun 2–4 haftalık penceresine girmiyor; sonraki turda ele alınabilir. Aralık 2026 sonu/Ocak 2027 fırlatmaları (PLATO, Starliner-1, New Glenn, Axiom-5) kaynaklarda hâlâ "TBD/2027 başı" görünüyor: kesin tarih çıkmadan öneri yapılmadı. Tarihli fırsatlar: 24 Aralık (Earthrise, 58. yıl), 26 Aralık (2004 Hint Okyanusu depremi, 22. yıl; saygılı dille), 1 Ocak 2027 (Ceres'in keşfi, 226. yıl), 7 Ocak (Ceres karşıtlığı), 9 Ocak 2027 (iPhone'un tanıtımı, 20. yıl).
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### GPS uydularının saati günde 38 mikrosaniye şaşıyor: düzeltilmezse konum 11 km kayar
+- Kanca: Telefonundaki harita, Einstein olmasa her gün 11 kilometre şaşardı.
+- Sayılar: GPS uydularının saati yerdeki saate göre iki etkiyle farklı işler: hızdan dolayı (özel görelilik) günde ≈ **−7 µs**, daha zayıf yerçekiminden dolayı (genel görelilik) günde ≈ **+45 µs**. Net fark ≈ **+38 µs/gün**. Işık hızı 299.792.458 m/s olduğundan: 38 × 10⁻⁶ s × 299.792.458 m/s ≈ **11.392 m ≈ 11,4 km** (her gün biriken konum hatası). Hesap bu turda yeniden yapıldı.
+- Kaynaklar: https://www.maths.tcd.ie/EMIS/journals/LRG/Articles/lrr-2003-1/ (Ashby, Living Reviews in Relativity, 2003) · https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system (Ashby, Physics Today: "bir günde 11 km'den fazla hata"). Rakamlar bazı sitelerde 38,3 µs gibi küçük farklarla geçiyor; "yaklaşık 38" denmeli.
+- Görsel metafor: Çizim masasında iki saat kadranı: yerdeki ve yörüngedeki. Yörünge saatinin ibresi her tur biraz öne geçer; ölçü çizgisi saniyenin milyonda biri kadar kıpırdar. Sonra bir yol haritasında mavi nokta (telefon) gün gün 1 km, 2 km, … 11 km kayar; kırmızı kalem yalnızca 11,4 km'yi işaretler.
+- Türkiye bağlantısı: Kayma, Kadıköy'deki mavi noktayı bir gün sonra Gebze'nin ötesine (yaklaşık 11 km) taşır; İstanbul'da Boğaz köprüleri arası ≈ 11–12 km gibi tanıdık bir mesafeyle kıyaslanır (mesafe yayından önce haritadan teyit edilmeli).
+- Neden şimdi / tarih: Tarihsiz. Yılbaşı öncesi "yeni yıl navigasyonu" çağrışımı; Einstein'ın "özel görelilik" yıl dönümleri için de kullanılabilir.
+- Puan (1-10): 9 · Kanca güçlü ve paylaşılır ("telefonum Einstein'a ihtiyaç duyuyor"), tek sayı (11 km) görselleşir, doğruluk güveni yüksek (hakemli kaynak).
+- Tuzaklar: 38 µs, iki etkinin farkıdır; tek başına "zaman yavaşlıyor" denmemeli (uydu saati yerdekine göre hızlanır). Gerçek GPS saatleri önceden fabrikada yavaşlatılarak ayarlanır; "hata günde 11 km olurdu" koşullu bir anlatımdır. Kullanıcı konumundaki gerçek hata başka kaynaklardan da gelir.
+
+### Benford yasası: sayıların %30'u "1" ile başlar, %4,6'sı "9" ile
+- Kanca: Rastgele bir sayının ilk rakamı 1 olma ihtimali dokuzda bir değildir.
+- Sayılar: İlk rakam d olma olasılığı P(d) = log₁₀(1 + 1/d). Değerler: 1 → **%30,1**, 2 → %17,6, 3 → %12,5, 4 → %9,7, 5 → %7,9, 6 → %6,7, 7 → %5,8, 8 → %5,1, 9 → **%4,6**. Eşit dağılım olsaydı her rakam 100 ÷ 9 = **%11,1** olurdu. Toplam: 30,1 + 17,6 + 12,5 + 9,7 + 7,9 + 6,7 + 5,8 + 5,1 + 4,6 = 100,0.
+- Kaynaklar: https://mathworld.wolfram.com/BenfordsLaw.html · https://en.wikipedia.org/wiki/Benford%27s_law · Hill (1995) açıklaması: https://arxiv.org/pdf/math/0612627. Türkiye verisine uyup uymadığı doğrulanamadı: yayından önce 81 ilin TÜİK nüfusuyla gerçekten sınanmalı (Python ile 5 dakikalık iş), sonuç çıkmadan "uyuyor" denmemeli.
+- Görsel metafor: Kayan bir logaritmik cetvel; 1'den 10'a uzanan çubukta 1–2 aralığı cetvelin üçte biri kadar yer kaplar. Üstüne 81 ilin nüfusu "ilk rakamı" kutularına tek tek düşer; kırmızı kalem yalnızca 1 kutusunun yüksekliğini işaretler.
+- Türkiye bağlantısı: 81 ilin nüfusu, dolar kuru ya da fatura tutarlarının ilk rakamı izleyiciyle birlikte sayılır ("Kendi faturalarının ilk rakamlarına bak").
+- Neden şimdi / tarih: Tarihsiz; yılbaşı (2027) öncesi "yeni yılın ilk rakamı" çağrışımı etkileşim getirir.
+- Puan (1-10): 8 · Sezgiye ters, hemen denenebilir, "10 saniyede ispat" serisine çok uygun; Türkiye verisiyle doğrulanırsa 9.
+- Tuzaklar: Yasa her veri kümesine uymaz (boy, telefon numarası, aralığı dar veriler uymaz); "hile yakalamada kanıt değil, ipucudur". Neden böyle olduğuna dair tek ve kesin bir açıklama yok; "ölçek değişmezliği" ve "logaritmik dağılım" açıklamaları ayrı ayrı anlatılmalı.
+
+### Simpson paradoksu: bir oyuncu her yılın ortalamasında önde, toplamda geride
+- Kanca: Bir futbolcu iki sezonun ikisinde de rakibinden iyi, ama toplamda kötü olabilir mi?
+- Sayılar (beyzbol örneği, yayından önce Baseball-Reference'tan teyit edilmeli): 1995'te Jeter 12/48 = **%25,0**, Justice 104/411 = **%25,3**. 1996'da Jeter 183/582 = **%31,4**, Justice 45/140 = **%32,1**. İki yılın toplamında Jeter 195/630 = **%31,0**, Justice 149/551 = **%27,0**. Justice iki yılda da önde, toplamda Jeter önde. Sebep: Jeter vuruşlarının çoğunu iyi geçen yıla (582), Justice ise kötü geçen yıla (411) yığmış (ağırlık farkı).
+- Kaynaklar: https://en.wikipedia.org/wiki/Simpson%27s_paradox (Jeter–Justice örneği burada geçer; sayılar yayından önce birincil istatistik sitesinden doğrulanmalı) · Bickel, Hammel, O'Connell (1975), Science, Berkeley kabul verileri: https://www.science.org/doi/10.1126/science.187.4175.398. Şimdilik "doğrulanamadı": yalnızca aritmetik doğrulandı, vuruş sayıları değil. Güvenli alternatif: bütünüyle kurgusal, açıkça "örnek" denen iki penaltı atıcısı.
+- Görsel metafor: İki kefeli terazi yerine iki "kutu": küçük kutular (yıllar) ve büyük kutu (toplam). Her kutuda iki renkli oran şeridi; Jeter şeridinin büyük kutuda dolması, küçük kutularda boş kalan alanlar yüzünden yer değiştirir. Kırmızı kalem yalnızca ters dönen büyük kutu oranını işaretler.
+- Türkiye bağlantısı: Anlatım, penaltı atışı ya da iki forvetin iki sezonluk gol/şut oranı gibi Türk izleyicinin bildiği bir örneğe uyarlanır (gerçek oyuncu adı yalnızca verisi doğrulanırsa kullanılır; yoksa kurgusal "A ve B oyuncusu").
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 8 · Güçlü "bu nasıl olur?" anı, tahmin sorusu doğal ("Sence kim önde?"), 20 saniyeye sığar; veri teyidine bağlı doğruluk güveni orta-yüksek.
+- Tuzaklar: Sağlık/ilaç örnekleri (böbrek taşı tedavisi) kullanılmaz. Paradoks, "toplam yanlış, yıllık doğru" demek değildir; hangisinin doğru olduğu bağlama (karıştırıcı değişken) bağlıdır. Berkeley örneğinde "ayrımcılık yok" yorumu tartışmalıdır; ele alınacaksa dikkatli çerçevelenmeli.
+
+### 33 santimetre yükseklik, zamanı değiştirir: NIST iki saati bir sehpada ölçtü
+- Kanca: Bir merdiven basamağı kadar yukarıda yaşayan kişinin saati, aşağıdakinden farklı işler.
+- Sayılar: NIST'in iki alüminyum iyon optik saati arasında 33 cm yükseklik farkı ölçülebilir fark yarattı (Chou vd., 2010). Formül: Δf/f = g·h/c² = 9,81 × 0,33 ÷ (299.792.458)² ≈ **3,6 × 10⁻¹⁷**. 79 yıl = 2,49 × 10⁹ s ile çarpınca ≈ **9 × 10⁻⁸ s ≈ 90 nanosaniye** (NIST'in "79 yılda yaklaşık 90 milyarda bir saniye" anlatımıyla uyumlu). Ağrı Dağı'nın tepesi için (5.137 m, deniz seviyesine göre): 9,81 × 5.137 ÷ c² ≈ 5,6 × 10⁻¹³ → 80 yılda ≈ **1,4 milisaniye**.
+- Kaynaklar: https://tf.nist.gov/general/pdf/2447.pdf (NIST) · https://physicstoday.aip.org/news/relativistic-effects-seen-at-everyday-distances-and-speeds · Chou vd., Science 329, 1630 (2010), doi:10.1126/science.1192720. Ağrı Dağı yüksekliği için resmî kaynak yayından önce teyit edilmeli.
+- Görsel metafor: Bir sehpa üzerinde iki atom saati ve kenarda cetvel; yüksekteki saatin ibresi milyarda bir oranda öne geçer. Sonra çizim büyür: bina → Ağrı Dağı; her ölçekte "80 yılda ne kadar fark?" şeridi.
+- Türkiye bağlantısı: Ağrı Dağı'nın tepesindeki biri ile Karadeniz sahilindeki biri: 80 yılda ≈ 1,4 ms fark.
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 8 · Çok küçük sayı ama anlatımı güçlü ("zaman tepede daha hızlı akar"); görselleştirmesi zor, oran dilinin sadeleştirilmesi gerek.
+- Tuzaklar: Yüksekteki saat daha hızlı işler (kaynaklarda anlatım karışabiliyor); fark gündelik hayatta algılanmaz, "daha genç kalırsın" gibi iddialar abartıdır. İlk deney (ağırlık farkı) 2010; 2022'de JILA daha küçük (milimetre) ölçeğe indi, o iddia ayrıca doğrulanmalı.
+
+### Ceres: 1 Ocak 1801'de "yeni gezegen" diye duyuruldu, bugün Türkiye'nin 3,5 katı yüzölçümlü cüce gezegen
+- Kanca: 1801'in ilk gününde bulunan bir gökcismi, kendi kuşağının üçte birini tek başına taşıyor.
+- Sayılar: Giuseppe Piazzi, Palermo'dan 1 Ocak 1801'de Ceres'i buldu → 2027'de **226. yıl**. Ortalama çap ≈ **939 km** (yarıçap 469,7 km). Yüzölçümü = 4π × 469,7² ≈ **2,77 milyon km²**; Türkiye 783.562 km² olduğundan oran ≈ **3,5 Türkiye**. Kütle ≈ 9,38 × 10²⁰ kg; Ay'ın kütlesine (7,342 × 10²² kg) oranı ≈ **%1,3**; asteroit kuşağının kütlesinin yaklaşık **üçte biri** (kaynaklarda %33–40 arası; daha çok desteklenen değer üçte bir). Ceres'in karşıtlığı **7 Ocak 2027**.
+- Kaynaklar: https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/ · https://esa.int/About_Us/ESA_history/Asteroids_The_discovery_of_asteroids · https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/ceres.html. Kütle ve çap değerleri yayından önce NASA Dawn sayfasından teyit edilmeli.
+- Görsel metafor: Türkiye haritasının üzerine 3,5 "Ceres diski" dizilir (kopyaların basıldığı "tiles" sahnesi gibi değil; tek bir ince çizgili küre, haritanın yanında dönerken yüzölçümü katlanır). Alt kenarda 1801 tarihli el yazısı gözlem defteri: 24 gözlem, hepsi kısa çizgi.
+- Türkiye bağlantısı: Yüzölçümü Türkiye'nin 3,5 katı; Türkiye'nin doğu-batı uzunluğu (~1.600 km) Ceres'in çapının (939 km) 1,7 katı.
+- Neden şimdi / tarih: **1 Ocak 2027** (226. yıl, "yılın ilk günü, yılın ilk keşfi") ve **7 Ocak 2027** (karşıtlık; dürbünle bile zor görünür, 7 kadir civarı, değer teyit edilmeli).
+- Puan (1-10): 7 · Tarihli, tanıdık ölçekle (Türkiye) kıyas, "kuşağın üçte biri" cümlesi güçlü; viral potansiyel orta.
+- Tuzaklar: "Ceres gezegendir" denmez; 2006'dan beri cüce gezegen. İlk keşfedildiğinde gezegen sayılması ve sonra asteroit ilan edilmesi tarihî olarak doğru; "kuşağın %33" iddiası yaklaşık değerdir.
+
+### Mükemmel sayılar: 6, 28, 496, 8.128: bölenleri toplanınca kendini verir
+- Kanca: Bir sayının bölenlerini topladığında yine kendisini veren sayılar var, ve çok azı biliniyor.
+- Sayılar: 6 = 1 + 2 + 3. 28 = 1 + 2 + 4 + 7 + 14. 496 = 1 + 2 + 4 + 8 + 16 + 31 + 62 + 124 + 248. 8.128 de aynı özelliği taşır (kodla sınandı). Beşincisi **33.550.336**. Euclid–Euler formülü: 2^(p−1) × (2^p − 1) (burada 2^p − 1 asal olmalı): p = 2 → 6; 3 → 28; 5 → 496; 7 → 8.128; 13 → 33.550.336. Her yeni mükemmel sayı, bir Mersenne asalına bağlıdır.
+- Kaynaklar: https://mathworld.wolfram.com/PerfectNumber.html · https://www.mersenne.org (GIMPS). Bilinen mükemmel sayı adedi yayından önce GIMPS sayfasından güncel teyit edilmeli (bu turda adet doğrulanamadı, bu yüzden metne yazılmadı).
+- Görsel metafor: Çizim masasında bir sayının bölenleri küçük dikdörtgenler olarak kesilip bir kenara dizilir; 6 için 1, 2, 3 çubukları üst üste 6 birim yapar. 28 için 14 + 7 + 4 + 2 + 1 çubukları 28'e tamamlanır; kırmızı kalem yalnızca çubukların toplamının sayıya eşit olduğu çizgiyi işaretler.
+- Türkiye bağlantısı: "Bir haftada 7 gün, bir ayda 28 gün": takvimdeki 28 ve altı günlük şubat mükemmel sayı örneğidir; izleyiciye "bir sonraki mükemmel sayı 496" sorulur.
+- Neden şimdi / tarih: Tarihsiz. Yılbaşında "2027 mükemmel sayı mı?" sorusu (hayır) etkileşim getirir.
+- Puan (1-10): 7 · "10 saniyede ispat" serisine uygun, anlaşılır; fakat viral potansiyeli orta.
+- Tuzaklar: Tek mükemmel sayı bulunup bulunmadığı bilinmiyor (açık problem); "bütün mükemmel sayılar çifttir" denmemeli. Euclid–Euler teoremi çift olanlar için geçerlidir.
+
+### 2004 tsunamisi okyanusta bir yolcu uçağı kadar hızlıydı: İstanbul–Ankara'yı yarım saatte aşardı
+- Kanca: Okyanusun ortasında bir dalga, yolcu uçağı hızıyla ilerleyebilir ve kimse fark etmez.
+- Sayılar: Derin okyanusta tsunami hızı ≈ √(g·d). 4.000 m derinlikte: √(9,81 × 4.000) ≈ 198 m/s ≈ **713 km/sa**. Kaynaklarda ≈ 640–1.000 km/sa (NOAA ≈ 800 km/sa). Hızla 350 km (İstanbul–Ankara kuş uçuşu, değer teyit edilmeli) ≈ **29 dakika**. Dalga boyu yüzlerce km; açık denizde yüksekliği 1 m'den az (kaynak teyidi gerekli).
+- Kaynaklar: https://sos.noaa.gov/Datasets/dataset.php?id=642 · https://nesdis.noaa.gov/news/the-2004-indonesian-tsunami · https://www.jpl.nasa.gov/images/pia04372-breaking-tsunami-waves-along-indias-eastern-coast/ (JPL ≈ 640 km/sa). Can kaybı sayıları kaynaklarda farklı; metne yazılmaz.
+- Görsel metafor: Yan kesitte okyanus tabanı; derinlik arttıkça dalga hızlanır, kıyıya yaklaşırken sığlaşıp yükselir. Üstte bir yolcu uçağı silüeti aynı hızda yan yana uçar; kırmızı kalem yalnızca "açık denizde dalga 1 m'den alçak" çizgisini işaretler.
+- Türkiye bağlantısı: Ege ve Akdeniz'de de tarihî tsunami kayıtları var (365 Girit depremi, 1956 Amorgos); yerel örnek kaynaklarla doğrulanmadan eklenmez.
+- Neden şimdi / tarih: **26 Aralık 2026** (22. yıl). Saygılı dille, "anma" tonunda; felaket görüntüsü ya da ölü sayısı vurgusu yok.
+- Puan (1-10): 7 · Güçlü bilimsel "aha" (hız ve alçak yükseklik), ancak konu ağır; hassasiyet nedeniyle viral kancadan çok bilgilendirici ton.
+- Tuzaklar: Hız derinliğe bağlıdır; "tsunami 800 km/sa'dır" her yerde doğru değildir. Kıyıya yaklaşınca yavaşlar. Felaket konusu: sansasyonel anlatım ve kişisel hikâye uydurma yok.
+
+### Dünya, Ay'dan bakınca Ay'ın göğümüzdeki hâlinden 3,7 kat büyük görünür
+- Kanca: Apollo 8 mürettebatı Ay'dan Dünya'ya baktığında, o Dünya bizim Ay'ımızdan neredeyse dört kat büyüktü.
+- Sayılar: Dünya'nın çapı 12.742 km, Ay'ın çapı 3.474,8 km; ortalama uzaklık 384.400 km. Açısal çap: Dünya ≈ 2 × arctan(6.371 ÷ 384.400) ≈ **1,90°**; Ay ≈ 2 × arctan(1.737,4 ÷ 384.400) ≈ **0,52°**. Oran: 1,90 ÷ 0,52 ≈ **3,67** (≈ 12.742 ÷ 3.474,8 = 3,67). Apollo 8'in Ay yörüngesi ≈ 100–110 km yükseklikte; Earthrise fotoğrafı 24 Aralık 1968 sabahı çekildi.
+- Kaynaklar: https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/ · https://science.nasa.gov/svs/earthrise/. Uzaklık ve çap değerleri yayından önce NASA gezegen veri sayfasından teyit edilmeli.
+- Görsel metafor: İki çember aynı gökyüzü ufkunda: küçük olan Ay (0,52°), büyük olan Dünya (1,90°); ufuk çizgisi Ay yüzeyi gibi çizilir, Dünya ufuktan yükselir (Earthrise'ın 5° yükseklik anı). Kırmızı kalem yalnızca Dünya diskini işaretler.
+- Türkiye bağlantısı: "Gökyüzünde Ay'a bir parmak boyu uzanan iki üç parmak daha Dünya'ya": kolun ucundaki başparmak ≈ 2°, yani Dünya bir başparmaktan küçük (kaba kural; sınanmalı).
+- Neden şimdi / tarih: **24 Aralık 2026** (Earthrise, 58. yıl). Önceki turlardaki Apollo 8 önerisiyle tamamlayıcıdır; ikisi aynı hafta yayımlanmamalı.
+- Puan (1-10): 7 · Basit, görsel ve tarihli; fakat Apollo 8 konusu daha önce işlendi.
+- Tuzaklar: Ay'ın ufkundan Dünya "yükselmez" (Ay kendine hep aynı yüzünü döndürür; Earthrise yalnızca yörüngedeki gözlemciye görünür). Bu, sık yapılan bir yanlış bilgidir; anlatımda yörüngeden bakıldığı belirtilmeli.
+
+### Her insana ortalama 18.000 m² kara düşüyor: yaklaşık 2,5 futbol sahası, ama Antarktika hariç ve yaşanabilir kara çok daha az
+- Kanca: Dünya'nın karasını herkese eşit bölsek, herkese kaç futbol sahası düşer?
+- Sayılar: Kara yüzölçümü ≈ 148,94 milyon km² (Antarktika dâhil, yayından önce resmî kaynaktan teyit edilmeli). Nüfus ≈ 8,2 milyar. 148,94 × 10¹² m² ÷ 8,2 × 10⁹ ≈ **18.163 m²** ≈ **2,5 futbol sahası** (7.140 m²). Antarktika (≈ 14,2 milyon km²) çıkarılınca ≈ 16.400 m². Tarım arazisi ise kara alanının yaklaşık üçte biri, kişi başına yaklaşık 0,6 hektar (OWID yaklaşık değer; teyit edilmeli).
+- Kaynaklar: https://ourworldindata.org/grapher/total-agricultural-land-use-per-person · https://population.un.org/wpp/. Toplam kara yüzölçümü için tek bir resmî rakama bu turda ulaşılamadı: doğrulanamadı, yayından önce CIA Factbook ya da FAO'dan alınmalı.
+- Görsel metafor: Bir futbol sahası çizimi, tepeden bakışta ince çizgili; sahanın içine 2,5 saha kadar bir "arsa" çizilir. Sonra bu arsa buzullar, çöller, dağlar olarak lekelenir; geriye "yaşanabilir kısım" küçük bir parseldir. Kırmızı kalem yalnızca son parseli boyar.
+- Türkiye bağlantısı: Türkiye'de kişi başına düşen kara ≈ 783.562 km² ÷ 86,09 milyon ≈ 9.100 m² (TÜİK 2025 nüfusu; yaklaşık 1,3 futbol sahası). Dünya ortalamasından yaklaşık yarısı.
+- Neden şimdi / tarih: Tarihsiz. Yeni yıl için "2027 nüfus tahmini" bağlantısı yapılabilir.
+- Puan (1-10): 6 · Kolay anlaşılır ve tartışma getirir; ama "ortalama" kancası zayıf, görsel yeni değil.
+- Tuzaklar: Ortalama; çöl ve buzul dâhil. Siyasi sınır ya da mülkiyet tartışması yok. "Yaşanabilir kara" için net bir kaynak olmadığı için yüzde verilmez.
+
+### 2007'deki ilk iPhone'un 128 MB belleği vardı: bugünkü 12 GB'lık bir telefonda 96 tane
+- Kanca: Cebindeki telefon, 2007'deki ilk iPhone'un 96 katı belleğe sahip olabilir.
+- Sayılar: İlk iPhone: **128 MB RAM**, 412 MHz ARM11 işlemci, tanıtım 9 Ocak 2007 (Macworld), satış 29 Haziran 2007; depolama 4 GB ve 8 GB. 12 GB = 12 × 1.024 = 12.288 MB; 12.288 ÷ 128 = **96**. 9 Ocak 2027 → **20. yıl**.
+- Kaynaklar: https://en.wikipedia.org/wiki/IPhone_(1st_generation) · https://everymac.com/systems/apple/iphone/specs/apple-iphone-specs.html. Güncel telefon belleği modele göre değişir; "12 GB" varsayımdır.
+- Görsel metafor: Cetvel yerine bir "bellek rafı": 128 MB bir tek çekmece, 12 GB ise 96 çekmeceli bir dolap. Çekmeceler tek tek açılır; kırmızı kalem yalnızca ilk çekmeceyi işaretler.
+- Türkiye bağlantısı: Türkiye'de ilk iPhone'un resmî satış tarihi ve fiyatı doğrulanamadı; eklenirse kaynakla.
+- Neden şimdi / tarih: **9 Ocak 2027** (20. yıl).
+- Puan (1-10): 6 · Tarihli ve tanıdık, ama sayısal sürpriz küçük; Apollo bilgisayarı bölümüyle benzer çizgide.
+- Tuzaklar: RAM ile depolama karıştırılmamalı. İlk iPhone'un "4 GB" tek modeli yoktu (4 ve 8 GB). Marka kimliği: logoya yer verilmez, sade "telefon" çizilir.
+
 ## 2026-12-10 turu
 
 **Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (arama yalnızca üçüncü taraf yansıları döndürdü; r/theydidthemath yansılarında en çok oy alanlar vergi/kuvvet/deniz altı kablo soruları gibi güncel olmayan anlık görüntülerdi). Bu yüzden "şu an viral" iddiası yapılmadı; öneriler kalıcı ilgi gören kalıplardan ve doğrulanan verilerden seçildi. Web aramasıyla doğrulananlar: LEGO kulesi 375.000 tuğla (Open University), TÜİK 2025 ADNKS sonuçları (86.092.168 nüfus; Mehmet 1.271.896; İstanbul 15.754.053; Bayburt 82.836; Esenyurt 1.003.905), Kaprekar rutininin en çok 7 adım kuralı, Rømer'in 22 dakika bulgusu, Facebook'un 3,57 ara kişi sonucu. Tüm aritmetik Python ile yeniden hesaplandı (Kaprekar ve 1089 hilesi 640 üç basamaklı sayının tamamında sınandı). Önceki turlarla çakışma taraması yapıldı: Macaristan pengő'sü ve Zimbabve banknotu `new_topics.md` içinde olduğu için, Dunbar sayısı ise tek başına kaynağı zayıf olduğu için ayrı öneri olarak eklenmedi. Tarihli fırsatlar: 21 Aralık (Apollo 8 fırlatması, 58. yıl), 22 Aralık (gün uzunluğu en büyük), 7 Ocak 2027 (Galileo'nun Jüpiter gözlemi, 417. yıl).

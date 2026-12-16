@@ -1,12 +1,12 @@
-# Performans raporu · 2026-12-16 07:58 UTC
+# Performans raporu · 2026-12-16 11:41 UTC
 
-Gönderi: 10 · izlenme: 12946 · paylaşım: 24 · takip: 0
+Gönderi: 10 · izlenme: 12947 · paylaşım: 24 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | [062 ucak-mi-ebabil-mi](https://www.instagram.com/reel/DgLEve9hbd3/) | ucus | 152 | 137 | 1.82 | 0 | 0 | 0 | 72.7 |
 | 2 | [071 annenle-kac-gun-kaldi](https://www.instagram.com/reel/DgCDs4wFB1r/) | cizgi | 1667 | 1442 | 0.26 | 6.9 | 2.1 | 0 | 42.4 |
-| 3 | [068 bir-omur-kac-hafta](https://www.instagram.com/reel/DgJyGlTSqqd/) | cizgi | 1703 | 1531 | 0.32 | 3.3 | 1.3 | 0 | 28.5 |
+| 3 | [068 bir-omur-kac-hafta](https://www.instagram.com/reel/DgJyGlTSqqd/) | cizgi | 1704 | 1531 | 0.32 | 3.3 | 1.3 | 0 | 28.5 |
 | 4 | [039 yalniz-george-ve-diego](https://www.instagram.com/reel/DgIgAWnG9OO/) | cizgi | 2188 | 1962 | 0.44 | 2 | 0.5 | 0 | 26.9 |
 | 5 | [073 bir-omurde-kac-dolunay](https://www.instagram.com/reel/DgHNaycAlDq/) | cizgi | 1406 | 1254 | 0.24 | 4 | 0.8 | 0 | 26.9 |
 | 6 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1369 | 1054 | 0.36 | 0 | 0.9 | 0 | 16.2 |

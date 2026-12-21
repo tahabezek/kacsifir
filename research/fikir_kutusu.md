@@ -3,6 +3,112 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-21 turu
+
+**Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (r/theydidthemath araması yalnızca üçüncü taraf ayna sayfaları döndürdü, haftalık sıralama doğrulanamadı); "şu an viral" iddiası yapılmadı. Öneriler, önceki turlarda hiç geçmeyen kalıcı ilgi konularından ve tarihli fırsatlardan seçildi (çakışma taraması: hiperenflasyon, sıfırın tarihi, antimadde, uzay çöpü, tutulma tesadüfü, desibel, Baykal, Project Diana, yağmur hacmi ve dil sayısı daha önce önerilmedi). Web aramasıyla doğrulananlar: Hanke–Krus hiperenflasyon tablosu (Macaristan 207 %/gün, 15,0 saat; Zimbabve 98 %/gün, 24,7 saat), 2 Ağustos 2027 tutulmasının 6 dk 23 sn süresi, Bakhshali el yazması karbon tarihlemesi (224–383) ve Gwalior yazıtı (876), ESA 2025 raporundaki 1,2 milyon / 50.000+ enkaz sayıları. Tüm aritmetik Python ile yeniden hesaplandı. Atlanan fikir: 2027 Ocak ayına özgü yeni bir uzay görevi tarihi bulunamadı (PLATO fırsatı 17 Aralık turunda zaten işlendi, tarihi hâlâ kesin değil). Tarihli fırsatlar: 10 Ocak 2027 (Project Diana, 81. yıl), 2 Ağustos 2027 (tutulma; erken hazırlık konusu).
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Macaristan 1946: fiyatlar her 15 saatte iki katına çıkıyordu
+- Kanca: Bir ülkede ekmeğin fiyatı sabah ile ertesi sabah arasında üç katına çıkabilir mi?
+- Sayılar: Hanke–Krus tablosu, Macaristan (Temmuz 1946 zirvesi): günlük enflasyon **%207** → günlük çarpan 1 + 2,07 = **3,07**; fiyat ikiye katlanma süresi **15,0 saat** (kaynak değeri; kontrol: ln 2 ÷ ln 3,07 × 24 ≈ 14,8 saat). Aylık oran ≈ 4,19 × 10¹⁶ %. Karşılaştırma, Zimbabve (Kasım 2008 zirvesi): günlük **%98** → çarpan 1,98, ikiye katlanma **24,7 saat** (kontrol: ln 2 ÷ ln 1,98 × 24 ≈ 24,4 saat). Bir günde fiyat: 3,07 × 3,07 ≈ 9,4 kat iki günde. Zimbabve'de basılan en büyük banknot **100 trilyon** dolar (10¹⁴); Macaristan'da en büyük basılan banknot 10²⁰ pengő (yayından önce teyit).
+- Kaynaklar: https://www.cato.org/working-paper/world-hyperinflations (Hanke ve Krus, Cato Working Paper no. 8, 2012; tablo ve günlük oranlar) · https://en.wikipedia.org/wiki/Hungarian_pengő (banknot değerleri; yayından önce birincil kaynakla teyit) · https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe. Hanke–Krus tablosu "15,0 saat" veriyor; bazı ikincil kaynaklarda 15,6 geçiyor, 15,0'ı kullan.
+- Görsel metafor: **Bir ekmek fişi ve fiyat etiketi**: etiket her 15 saniyede (zaman sıkıştırılmış) üzerine yeni bir sıfır yazılarak büyür; etiket kâğıt şeridi olarak sahneden taşar. Yanında ölçü çizgisiyle "15 saat" saati. Kırmızı kalem yalnızca "iki katı" işaretini boyar.
+- Türkiye bağlantısı: Kanalın adı "Kaç Sıfır?" ve Türk lirasından 6 sıfır atılması (2005) bölüm olarak mevcut; bu konu "sıfırların nereye kadar gidebildiği" ile doğrudan bağlanır: "Bir ülkede ekmek etiketi 100 trilyon yazabilir, bizde 6 sıfır atıldı".
+- Neden şimdi / tarih: Yıl sonu ve yeni fiyat dönemi (1 Ocak) öncesi ekonomi merakı yüksek; tarihsiz ama mevsimlik.
+- Puan (1-10): 9 · Kanalın adıyla örtüşüyor; "15 saatte iki katı" tek sayı ve çok görsel; doğruluk güveni yüksek (tek akademik tablo, çapraz kontrol edildi). Siyasî yorum yapılmaz, yalnızca tarihî veri.
+- Tuzaklar: Politika ya da güncel enflasyon yorumu yapma (kural: siyaset yok). Günlük %207 "kümülatif %207" değil, her gün önceki günün 3,07 katıdır; bu en sık yanlış anlaşılan kısım. Zimbabve'de resmî veriler 2008'de durdu, değerler tahmindir; sunumda "tahmini" de.
+
+### Güneş, Ay'dan 400 kat büyük ve 400 kat uzak: tutulma bir tesadüf
+- Kanca: Güneş Ay'dan tam 400 kat büyük ve tam 400 kat uzak, bu yüzden Ay Güneş'i kapatabiliyor.
+- Sayılar: Güneş çapı **1.391.400 km**, Ay çapı **3.474,8 km** → 1.391.400 ÷ 3.474,8 ≈ **400,4**. Güneş'e ortalama uzaklık **149,6 milyon km**, Ay'a **384.400 km** → 149.600.000 ÷ 384.400 ≈ **389,2**. İki oran birbirine yakın olduğundan ikisinin gökyüzündeki görünür çapı ≈ 0,5°. Ay yılda ≈ 3,8 cm uzaklaşıyor; ileride tam tutulma biter (milyarlarca yıl). Tarihli: **2 Ağustos 2027** tutulması en uzun noktasında **6 dk 23 sn** (Mısır, Luksor yakını); Tanca'da yaklaşık 4 dk 49 sn, Cádiz'de 2 dk 46 sn.
+- Kaynaklar: https://science.nasa.gov/sun/facts/ (Güneş çapı ve uzaklığı) · https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html (Ay çapı ve mesafesi) · https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027 (6 dk 23,2 sn; kaynaklar yer yer 6:20–6:22 veriyor) · https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html.
+- Görsel metafor: **Çizim masasında iki daire ve iki ip**: büyük Güneş dairesi uzak ucundaki ipin ucunda, küçük Ay dairesi 400 kat yakında; iki dairenin uçlarından çıkan çizgiler gözde aynı üçgende birleşir ve küçük daire büyüğünü tam kapatır. Kırmızı kalem yalnızca ortak açıyı (0,5°) işaretler.
+- Türkiye bağlantısı: 2027 tutulmasında Türkiye tam tutulma yolunda değil; ancak Akdeniz'in karşı yakasından geçeceği için güney kıyılarında kısmî tutulma görülebilir (yayından önce Türkiye'deki oranı için NASA/Eclipsewise haritasından teyit). 29 Mart 2006 tam tutulması Antalya, Manavgat üzerinden geçmişti: "Türkiye bu tutulmayı yaşadı, sıradaki 2027" bağı kurulabilir (tarih için kaynak teyidi gerekli).
+- Neden şimdi / tarih: **2 Ağustos 2027** (yaklaşık 7 ay sonra); erken hazırlık konusu. Ocak–Haziran 2027 geri sayım serisi olarak da kullanılabilir.
+- Puan (1-10): 8 · "Tam 400 kat ve 400 kat" kancası güçlü ve görsel; tarihli büyük olay bağı; doğruluk güveni yüksek (oranlar 400 ve 389: "yaklaşık" de).
+- Tuzaklar: İki oran tam eşit değil (400,4 ve 389,2); "aynı" demek yerine "neredeyse aynı" de. Ay'ın yörüngesi eliptik, bu yüzden bazı tutulmalar halkalı olur. 2027 "yüzyılın en uzun tutulması" değil: 22 Temmuz 2009 tutulması 6 dk 39 sn sürdü; doğru iddia "karadan görülen en uzun, 2114'e kadar". Güvenli izleme (gözlük) uyarısı sağlık tavsiyesi sayılmaz ama kısa dipnotla geç.
+
+### Bir gram antimadde ile bir gram madde çarpışsa Hiroşima'nın 3 katı enerji çıkar
+- Kanca: Sadece iki gram, yani bir gram madde ile bir gram antimadde, bir nükleer bomba kadar enerji verir.
+- Sayılar: Toplam kütle m = 2 g = 0,002 kg; E = m·c² = 0,002 × (2,998 × 10⁸)² ≈ **1,8 × 10¹⁴ J**. 1 kiloton TNT = 4,184 × 10¹² J → 1,8 × 10¹⁴ ÷ 4,184 × 10¹² ≈ **43 kiloton**. Hiroşima ≈ **15 kiloton** → 43 ÷ 15 ≈ **2,9 kat**. Karşılaştırma: tek gram maddenin tamamı enerjiye dönüşse 9 × 10¹³ J ≈ 21,5 kiloton. Gerçek: CERN'de üretilen tüm antimadde toplamı, birkaç dakika bir ampulü yakmaya yeter (CERN açıklaması).
+- Kaynaklar: https://home.cern/science/physics/antimatter (CERN: antimadde ve üretim miktarı) · https://home.cern/resources/faqs/antimatter (CERN SSS; "ampulü yakar" ifadesi) · Hiroşima verimi için https://www.atomicarchive.com/ (yayından önce resmî Enerji Bakanlığı kaynağıyla teyit: ≈ 15 kt).
+- Görsel metafor: **Terazi**: bir kefede 1 g madde (çay şekeri kadar), öteki kefede 1 g antimadde; ikisi birbirine dokununca kefeler boşalır ve ortada tek bir sayı (43 kt) belirir. Altında Hiroşima ölçeği: 3 küçük kare yan yana. Kırmızı kalem yalnızca "43" rakamını boyar.
+- Türkiye bağlantısı: Zayıf; "bir gram antimaddenin enerjisi Türkiye'nin saniyedeki elektrik tüketiminin ... katı" kıyası için TEİAŞ verisi gerekli (uydurma yok; yayından önce teyit edilmeli).
+- Neden şimdi / tarih: Tarihsiz; "Eyfel Kulesi her saniye hafifliyor" bölümünün devamı olarak seriye bağlanabilir.
+- Puan (1-10): 8 · E = mc²'nin en çarpıcı hâli; tek satır hesap; ama konu savaş/bomba çağrışımı taşıyor (hassas ton gerek); doğruluk güveni yüksek.
+- Tuzaklar: Bunu bir silah olarak sunma; antimadde üretmek aşırı verimsiz (CERN, gram başına yüz milyarlarca yıl sürer ifadesini yayından önce birincil kaynaktan teyit et). "Bir gram antimadde" tek başına 21,5 kt değil, madde ile birlikte 43 kt'dir; bu fark en sık yapılan hata. Hiroşima verimi tahmini aralıklıdır (≈ 13–18 kt): "yaklaşık" de.
+
+### Yörüngede 1,2 milyon parça var: bir santimlik bilye, saatte 43 km giden bir arabanın enerjisini taşır
+- Kanca: Dünya'nın çevresinde, gözle görülemeyen 1,2 milyon uzay çöpü parçası dönüyor.
+- Sayılar: ESA Uzay Ortamı Raporu 2025: **1 cm'den büyük ≈ 1,2 milyon**, **10 cm'den büyük > 50.000** parça; takip edilen yaklaşık **40.000** nesneden yaklaşık **11.000**'i çalışan uydu (ESA istatistik sayfası farklı bir günde 41.670 ve 11.600 veriyor; tarih farkı). Enerji: 1 cm çaplı alüminyum bilye, hacmi 4/3 × π × 0,5³ ≈ 0,524 cm³ × 2,7 g/cm³ ≈ **1,41 g**; göreli hız 10 km/s = 10.000 m/s varsayımıyla E = ½ × 0,00141 × 10⁸ ≈ **70,7 kJ**. Aynı enerjiyi 1.000 kg bir otomobil v = √(2 × 70.700 ÷ 1000) ≈ 11,9 m/s ≈ **43 km/saat** hızda taşır. Yörünge hızı ≈ 7,5 km/s ≈ 27.000 km/saat.
+- Kaynaklar: https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025 (ESA) · https://sdup.esoc.esa.int/discosweb/statistics/ (ESA DISCOS istatistikleri, güncel sayı) · 2026 baskısı https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2026 (yayından önce güncel sayıları oradan al; bu turda 2026 sayıları okunamadı).
+- Görsel metafor: **Çizim masasında yörünge halkası**: ince bir daire üzerinde milyonlarca nokta; yakın plan: 1 cm'lik bilye ile arabanın aynı enerji kefesinde dengelenmesi (terazi sahnesi). Kırmızı kalem yalnızca bilyeyi işaretler.
+- Türkiye bağlantısı: Türksat 5A/5B, Göktürk uyduları: "Türkiye'nin yörüngedeki uyduları da bu kalabalığın içinde" (uydu sayıları için Uzay Ajansı kaynağıyla teyit; uydurma yok). Gece Türkiye üzerinden görülebilen ISS geçiş saatleri için güncel tablo kullanılabilir.
+- Neden şimdi / tarih: Tarihsiz; her yıl yeni ESA raporu (2026 baskısı çıkmış), Starlink/uydu fırlatma haberleriyle güncel.
+- Puan (1-10): 8 · Büyük ve belirsiz bir sayıyı tek somut karşılaştırmaya bağlıyor; "göremediğin tehlike" kancası; doğruluk güveni orta-yüksek (sayılar sürekli değişiyor, hız varsayımı belirtilmeli).
+- Tuzaklar: Göreli hız 10 km/s varsayımdır (çarpışma yönüne göre 0–15 km/s arası); sunumda "yaklaşık" de. Sayılar tahmindir (modelden), tek tek takip edilmiş nesneler 40.000 kadardır; ikisini karıştırma. Bilyenin malzemesi alüminyum varsayıldı. Korku üretme, tarafsız kal.
+
+### Sıfırın yaşı: ilk yazılı sıfır yaklaşık 1.700 yıllık, Türkçedeki "sıfır" Arapça "sıfr"dan geliyor
+- Kanca: Sıfır sayısını ilk kim yazdı ve bunun adı neden "sıfır"?
+- Sayılar: Oxford'un 2017 radyokarbon tarihlemesi: Bakhshali el yazmasındaki bazı yapraklar **224–383** arası (MS 3.–4. yüzyıl); 2026 − 383 ≈ 1.643 yıl, 2026 − 224 ≈ 1.802 yıl → "yaklaşık **1.700 yıl**". Aynı el yazmasının yaprakları yaklaşık 500 yıllık bir aralığa yayılıyor (en geç 8.–10. yüzyıl). Gwalior (Hindistan) Chaturbhuj Tapınağı yazıtı: **876** (Samvat 933), 270 ve 50 sayılarında yuvarlak sıfır. Tarih sırasına göre: Bakhshali (3.–4. yy) < Kamboçya K-127 yazıtı (683, tartışmalı) < Gwalior (876). Roma rakamlarında sıfır yoktur.
+- Kaynaklar: https://www.glam.ox.ac.uk/node/218481 (Bodleian: karbon tarihlemesi) · https://en.wikipedia.org/wiki/Bakhshali_manuscript (Plofker ve ekibinin itirazı dahil) · https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Gwalior. Birincil makale ve itiraz için Plofker vd. (yayından önce teyit).
+- Görsel metafor: **Çizim masasında bir çizgi üzerinde üç taş**: noktadan yuvarlağa dönüşen işaret; Bakhshali'de nokta, Gwalior'da yuvarlak sıfır; sonunda ekrana sıfırın kendisi büyür. Kırmızı kalem yalnızca yuvarlak sıfırı çizer.
+- Türkiye bağlantısı: "Sıfır" kelimesi Arapça "ṣifr" (boş) kökünden gelir; aynı kökten İngilizce "cipher" ve (İtalyanca üzerinden) "zero" türer: kanalın adı "Kaç Sıfır?" ile kelime yolculuğu. Harezmî'nin (9. yy) Hint rakamlarını İslam dünyasına ve Avrupa'ya aktarması ek kare olabilir (sayısal iddiaları yayından önce teyit).
+- Neden şimdi / tarih: Tarihsiz; hesap adının kökeni olduğu için kanal tanıtım/sabit gönderi bölümü olarak da uygun.
+- Puan (1-10): 8 · Kanal adıyla doğrudan örtüşen "kimlik bölümü"; paylaşılabilir; ama tarihleme tartışmalı olduğu için doğruluk güveni orta.
+- Tuzaklar: "İlk sıfır Bakhshali'de" kesin değil: Plofker vd. el yazmasının yapraklarının farklı yüzyıllardan olduğunu ve metnin bütün olarak daha geç yazıldığını savunuyor; Kamboçya K-127 (683) iddiası da var. "Tartışmalı, mevcut en eski kayıt" de. Mezopotamya'da sıfır "yer tutucu" olarak vardı: asıl iddia "sayı olarak sıfır"dır, bu ayrımı belirt. "Sıfır'ı Araplar icat etti" yanlış, Hint kökenli.
+
+### Dünyada her saniye 16 milyon ton su yağıyor: bu 1.280 İstanbul Boğazı'na eşit
+- Kanca: Dünyaya her saniye 6.400 olimpik havuz dolusu yağmur yağıyor.
+- Sayılar: Yıllık küresel yağış ≈ **505.000 km³** (okyanus + kara; USGS su döngüsü). 505.000 km³ = 505.000 × 10⁹ m³ = 5,05 × 10¹⁴ m³. Yıl = 31,56 milyon saniye → 5,05 × 10¹⁴ ÷ 3,156 × 10⁷ ≈ **1,6 × 10⁷ m³/s** = 16 milyon m³/s. Olimpik havuz 2.500 m³ → 16.000.000 ÷ 2.500 ≈ **6.400 havuz/sn**. Boğaz'ın debisi ≈ 12.500 m³/s (iki yönlü akışın tek yönü; önceki "Boğaz'dan saniyede 5 havuz" önerisiyle tutarlı) → 16.000.000 ÷ 12.500 = **1.280 Boğaz**.
+- Kaynaklar: https://www.usgs.gov/water-science-school/science/water-cycle (USGS su döngüsü; 505.000 km³ yağış) · https://www.nasa.gov/ (NASA su döngüsü sayfası; yayından önce alıntılanacak sayfa bulunmalı) · Boğaz debisi için önceki turdaki öneri; tek bir birincil kaynak gerekli.
+- Görsel metafor: **Havuz sırası**: ekranın üstünden saniyede altı bin dört yüz havuz kadar mavi kare dökülür ve bir tane Boğaz şeridi bu karelerin yanında hızla ince bir çizgi kalır. Kırmızı kalem yalnızca "6.400" yazar.
+- Türkiye bağlantısı: İstanbul Boğazı kıyası; Türkiye'ye yıllık düşen yağış ≈ 574 mm × 783.562 km² ≈ **450 km³** (MGM/DSİ verisiyle teyit edilmeli): bu yılda yağışın ≈ %0,09'u (450 ÷ 505.000).
+- Neden şimdi / tarih: Kış yağışları mevsimi; tarihsiz.
+- Puan (1-10): 7 · Güçlü ama çok sayılı; tek "6.400 havuz" kıyası yeter; doğruluk güveni orta (yağış toplamı için kaynaklar 500.000–520.000 km³ arası veriyor).
+- Tuzaklar: Yağışın %78'i okyanuslara düşer. Toplam değeri "yaklaşık 505.000" deyip aralığı ver. Boğaz debisi iki yönlü ve değişken; sabit sayı vermemek için "yaklaşık" de.
+
+### Radar Ay'a ilk kez 10 Ocak 1946'da çarptı: yankı 2,56 saniyede döndü
+- Kanca: Ay'a gönderdiğin sinyal 2,56 saniye sonra sana geri döner.
+- Sayılar: Ay'a ortalama mesafe **384.400 km**; ışık hızı **299.792,458 km/s**. Gidiş–dönüş mesafesi 2 × 384.400 = 768.800 km → 768.800 ÷ 299.792,458 ≈ **2,564 s**. Project Diana (ABD Ordusu Sinyal Birliği) 10 Ocak 1946'da Ay'dan radar yankısı aldı. Mesafe Ay'ın yörüngesinden dolayı ±%6 oynar (356.500–406.700 km) → yankı süresi 2,38–2,71 s arası.
+- Kaynaklar: https://en.wikipedia.org/wiki/Project_Diana (tarih ve yöntem; yayından önce birincil kaynak ve Evans Signal Laboratory belgesiyle teyit) · https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html (Ay mesafe aralığı) · https://www.nasa.gov/ (Apollo yansıtıcı deneyi, lazer aralığı: 2,5 saniye; sayfa seçilecek).
+- Görsel metafor: **Çizim masasında tek bir dalga**: soldan sağa yürüyen dalga Ay'a çarpar ve geri döner; üstte 2,56 saniyelik sayaç, altta Boğaz'da bir martı gibi sahnedeki "1 saniyede 7,5 kez dünyayı dolan ışık" ipucu. Kırmızı kalem yalnızca yankının dönüşünü boyar.
+- Türkiye bağlantısı: Zayıf; ışığın 1 saniyede Dünya'yı 7,5 kez dolaşması (40.075 km çevre → 299.792 ÷ 40.075 ≈ 7,48) kıyası; İstanbul–Ankara (≈ 450 km) mesafesinin ışıkla 1,5 milisaniye sürmesi.
+- Neden şimdi / tarih: **10 Ocak 2027** (Project Diana'nın 81. yıldönümü).
+- Puan (1-10): 7 · Basit ve zarif; ama tarihî olay çok bilinmiyor, kanca zayıf kalabilir; doğruluk güveni yüksek (tek bölme).
+- Tuzaklar: Tarih ve ayrıntıları (frekans, güç) yayından önce birincil kaynaktan teyit et; bu turda yalnızca tarih ikincil kaynakla kuruldu, ayrıntı verme. Ay mesafesi sabit değil; "ortalama" de.
+
+### Desibel: 3 dB iki kat, 10 dB on kat: iki arabanın sesi iki kat gürültü değil
+- Kanca: İki arabanın gürültüsü, tek arabanın iki katı değildir.
+- Sayılar: Desibel logaritmiktir: **ΔL = 10 × log₁₀(P₂ ÷ P₁)**. Aynı ses gücünde iki kaynak: 10 × log₁₀ 2 ≈ **3,01 dB** artış. 10 dB fark = güçte **10 kat**; 20 dB = **100 kat**; 120 dB ile 0 dB arası = **10¹² kat**. Örnek: bir fısıltı ≈ 30 dB, normal konuşma ≈ 60 dB → 30 dB fark = 10³ = **1.000 kat** ses gücü; algılanan "gürültü" ise yaklaşık 10 dB farkta iki katına çıkar (psikoakustik, yaklaşık).
+- Kaynaklar: https://www.cdc.gov/niosh/noise/about/what-is-noise.html (NIOSH: gürültü ve desibel; yayından önce güncel sayfa kontrol edilmeli) · https://en.wikipedia.org/wiki/Decibel · https://www.osha.gov/noise (OSHA).
+- Görsel metafor: **Çizim masasında ölçüm cetveli**: cetvelde her 10 dB'de aralık bir önceki çentiğin 10 katı; cetvel kısa çubuktan duvara dayanır. Kırmızı kalem yalnızca "3 dB" çentiğini işaretler.
+- Türkiye bağlantısı: İstanbul trafiği ve metro anonsları, stadyum tezahüratı gibi günlük sesler; stadyum rekor desibelleri (Galatasaray Rams Park 2011'de 131,76 dB'lik rekor iddiası) yayından önce Guinness kaydıyla teyit edilmeli: doğrulanamadı olarak işaretle.
+- Neden şimdi / tarih: Tarihsiz; konser/maç mevsimi.
+- Puan (1-10): 7 · Sıfır ve logaritma sezgisi kanalın "ölçek" diline uygun; kanca orta; doğruluk güveni yüksek.
+- Tuzaklar: Sağlık tavsiyesi verme (kural); "85 dB üstü zararlı" gibi eşikler yalnızca kaynak gösterilerek, tavsiye değil bilgi olarak. Algılanan gürültü ile güç farkı ayrı şeylerdir; "iki kat güç = 3 dB, ama iki kat yüksek ses ≈ +10 dB" ayrımını açık yap.
+
+### Baykal Gölü Van'dan 39 kat büyük ve dünyanın tatlı suyunun beşte birini tutuyor
+- Kanca: Bir göl, dünyadaki bütün tatlı suyun beşte birini tutabilir mi?
+- Sayılar: Baykal hacmi ≈ **23.615 km³**, azami derinlik **1.642 m**; Van Gölü hacmi ≈ **607 km³** (Wikipedia; yayından önce DSİ ile teyit) → 23.615 ÷ 607 ≈ **38,9 kat**. Baykal tüm yüzeyindeki tatlı suyun (buzullar hariç) yaklaşık %20'si (kaynaklar %20–23). Karşılaştırma: Marmara Denizi ≈ 3.378 km³ (teyit) → 23.615 ÷ 3.378 ≈ 7.
+- Kaynaklar: https://whc.unesco.org/en/list/754 (UNESCO Dünya Mirası: Baykal Gölü) · https://en.wikipedia.org/wiki/Lake_Baikal · https://en.wikipedia.org/wiki/Lake_Van (hacim). Yayından önce Van için birincil kaynak bulunmalı.
+- Görsel metafor: **Havuz kesiti**: Van Gölü'nü temsil eden küçük dikdörtgen, yanında Baykal'ın dev su sütunu; sütunun yanına dolu bir su bardağı dizisi (her biri 1 Van). Kırmızı kalem yalnızca "39" sayısını boyar.
+- Türkiye bağlantısı: Van Gölü, Türkiye'nin en büyük gölü ve sodalı (tatlı su değil): tatlı su kıyası için Beyşehir Gölü hacmi seçilebilir (teyit gerekli).
+- Neden şimdi / tarih: Tarihsiz; mevsimlik değil.
+- Puan (1-10): 6 · Güçlü bir sayı ama kanca bilinen bir "büyük göl" bilgisi; doğruluk güveni orta (hacimler kaynak başına değişiyor).
+- Tuzaklar: Van Gölü tatlı su değil, sodalı; "tatlı su" kıyasında dikkat. Baykal'ın tatlı su payı "yüzeydeki sıvı tatlı su" için geçerlidir, buzullar hariç; "%20" de ve kaynak aralığını (20–23) ver.
+
+### Dünyada 7.000'den fazla dil var, ama insanların yarısı yalnızca 23 dili konuşuyor
+- Kanca: Dünyada yedi bin dil var, ama insanlığın yarısı sadece yirmi üçünü konuşuyor.
+- Sayılar: Ethnologue sayımı **yaklaşık 7.100–7.200 yaşayan dil**; en çok konuşulan **23 dil** dünya nüfusunun **yarısından fazlasına** hizmet ediyor (Ethnologue tahmini). Dillerin ≈ %40'ı tehlikede (10.000'den az, çoğu 1.000'den az konuşur). Türkçe yaklaşık **85–90 milyon** anadili konuşuru (Ethnologue; tahmini) ile ilk 20'ye yakın.
+- Kaynaklar: https://www.ethnologue.com/insights/how-many-languages/ (Ethnologue) · https://www.ethnologue.com/insights/ethnologue200/ (en çok konuşulan diller; yayından önce güncel sayıyı oradan al) · https://www.unesco.org/en/languages (UNESCO). Doğrulanamadı: 23 dil istatistiği bu turda birincil sayfadan okunamadı; yayından önce teyit.
+- Görsel metafor: **Kütüphane rafı**: bir raf dolu cilt, 23 kalın cilt yarısını, geri kalan 7.000 ince cilt ise diğer yarıyı oluşturur; tek ciltlik "son konuşur" kutusu. Kırmızı kalem yalnızca "23" rakamını işaretler.
+- Türkiye bağlantısı: Türkiye'de yaşayan, tehlike altındaki diller (Hemşince, Abazaca, Lazca; UNESCO Atlas) yerelleştirmeyi güçlü kılar; sayılar yayından önce UNESCO'dan alınmalı.
+- Neden şimdi / tarih: **21 Şubat** Uluslararası Anadil Günü (penceredeki dışında; ileri tarih planı için).
+- Puan (1-10): 6 · İlginç ama görsel dolu değil ve "yarısı 23 dili konuşuyor" sayısı teyit gerektiriyor; doğruluk güveni orta-düşük.
+- Tuzaklar: "Dil" ile "lehçe" tanımı sayıyı değiştirir. Konuşur sayıları anadili ve ikinci dil olarak ayrılır. Tek bir sayı ile "kesin" iddia etme.
+
 ## 2026-12-17 turu
 
 **Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı; "şu an viral" iddiası yapılmadı. Öneriler, önceki turlarda hiç geçmeyen kalıcı ilgi konularından ve 2–4 haftalık pencerede yıldönümü olan olaylardan seçildi (çakışma taraması: Newton, Spirit/Opportunity, Hawking, Betelgeuse, Eratosthenes, Kepler, Huygens ve uzun/kısa ölçek daha önce hiç önerilmedi). Web aramasıyla doğrulananlar: Spirit/Opportunity'nin 90 sol'lük planı ve gerçek ömürleri, Huygens'in iniş tarihi ve 67 dakikalık ışık gecikmesi, Güneş kütleli kara deliğin Hawking sıcaklığı ve buharlaşma süresi (ikincil kaynaklar; büyüklük sırası doğru), Betelgeuse yarıçap tahminleri, Flyspeck/Kepler kanıtı, Eratosthenes yöntemi, Almanca "Billion" = 10¹². Tüm aritmetik Python ile yeniden hesaplandı. Atlanan fikir: "şahin 389 km/sa ile dalıyor" (kaynaklar tek bir 2005 televizyon ölçümüne dayanıyor; radarla güvenilir ölçüm 184 km/sa: doğrulanamadı, önerilmedi). Tarihli fırsatlar: 25 Aralık (Newton'ın Jülyen takvimdeki doğum günü), 27 Aralık (Kepler'in 455. doğum günü), 4 Ocak 2027 (Newton, Gregoryen doğum günü; Spirit'in Mars'a inişi, UTC), 8 Ocak (Hawking'in 85. doğum yılı), 14 Ocak (Huygens'in Titan'a inişi, 22. yıl).

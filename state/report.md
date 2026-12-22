@@ -1,4 +1,4 @@
-# Performans raporu · 2026-12-22 06:33 UTC
+# Performans raporu · 2026-12-22 13:48 UTC
 
 Gönderi: 9 · izlenme: 11293 · paylaşım: 14 · takip: 0
 

@@ -1,12 +1,12 @@
-# Performans raporu · 2026-12-22 18:14 UTC
+# Performans raporu · 2026-12-22 21:52 UTC
 
-Gönderi: 8 · izlenme: 9582 · paylaşım: 14 · takip: 0
+Gönderi: 8 · izlenme: 9584 · paylaşım: 14 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | [062 ucak-mi-ebabil-mi](https://www.instagram.com/reel/DgLEve9hbd3/) | ucus | 153 | 138 | 1.8 | 0 | 0 | 0 | 72.1 |
 | 2 | [068 bir-omur-kac-hafta](https://www.instagram.com/reel/DgJyGlTSqqd/) | cizgi | 1705 | 1531 | 0.32 | 3.3 | 1.3 | 0 | 28.5 |
-| 3 | [039 yalniz-george-ve-diego](https://www.instagram.com/reel/DgIgAWnG9OO/) | cizgi | 2192 | 1965 | 0.44 | 2 | 0.5 | 0 | 26.9 |
+| 3 | [039 yalniz-george-ve-diego](https://www.instagram.com/reel/DgIgAWnG9OO/) | cizgi | 2194 | 1966 | 0.44 | 2 | 0.5 | 0 | 26.9 |
 | 4 | [073 bir-omurde-kac-dolunay](https://www.instagram.com/reel/DgHNaycAlDq/) | cizgi | 1408 | 1254 | 0.23 | 4 | 0.8 | 0 | 26.9 |
 | 5 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1370 | 1056 | 0.36 | 0 | 0.9 | 0 | 16.2 |
 | 6 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1109 | 903 | 0.38 | 0 | 0 | 0 | 15.1 |

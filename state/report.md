@@ -1,6 +1,6 @@
-# Performans raporu · 2026-12-23 13:30 UTC
+# Performans raporu · 2026-12-23 18:12 UTC
 
-Gönderi: 7 · izlenme: 9321 · paylaşım: 14 · takip: 0
+Gönderi: 6 · izlenme: 7939 · paylaşım: 14 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
@@ -10,11 +10,10 @@ Gönderi: 7 · izlenme: 9321 · paylaşım: 14 · takip: 0
 | 4 | [073 bir-omurde-kac-dolunay](https://www.instagram.com/reel/DgHNaycAlDq/) | cizgi | 1408 | 1254 | 0.23 | 4 | 0.8 | 0 | 26.9 |
 | 5 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1370 | 1056 | 0.36 | 0 | 0.9 | 0 | 16.2 |
 | 6 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1109 | 903 | 0.38 | 0 | 0 | 0 | 15.1 |
-| 7 | [078 seksen-uc-yasinda-selimiye](https://www.instagram.com/reel/DgF7IfEjnqY/) | cizgi | 1382 | 1252 | 0.32 | 0 | 0.8 | 0 | 14.4 |
 
 ## Şablona göre ortalama puan
 - ucus: 72.1 (1 gönderi)
-- cizgi: 24.2 (4 gönderi)
+- cizgi: 27.4 (3 gönderi)
 - sun: 16.2 (1 gönderi)
 - depth: 15.1 (1 gönderi)
 

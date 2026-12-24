@@ -3,6 +3,92 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-24 turu
+
+**Tur notu:** Reddit (r/theydidthemath), X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (arama yalnızca üçüncü taraf sayfaları döndürdü); "şu an viral" iddiası yapılmadı. Öneriler, önceki turlarda geçmeyen kalıcı ilgi konularından seçildi (çakışma taramasıyla: Apophis, Neptün yılı, Plüton yılı, Everest Üs Kampı, ölçekli Güneş Sistemi, kırmızı cüceler, Satürn'ün yoğunluğu ve Fibonacci daha önce önerilmedi). Web aramasıyla doğrulananlar: Apophis'in 13 Nisan 2029 geçişi (NASA ve ESA: yaklaşık 32.000 km, yüzeyden), Neptün'ün keşfinden sonraki ilk turu 11–12 Temmuz 2011'de tamamlaması (164,79 yıl), kırmızı cücelerin ömrünün trilyon yıllarla ölçülmesi. Tüm aritmetik Python ile yeniden hesaplandı. Atlanan fikir: Ocak 2027'ye özgü kesin tarihli bir uzay görevi bulunamadı (Starliner-1 için en erken 19 Ocak 2027, Axiom-5 ve PLATO için Ocak 2027 hedefi geçiyor; hepsi planlama tarihi ve kayabilir, bu yüzden öneri yapılmadı). Tarihli fırsatlar: 18 Şubat 2027 (Plüton'un keşfinin 97. yılı), 13 Nisan 2029'a geri sayım (Apophis).
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Apophis, 2029'da geostasyoner uyduların içinden geçecek: Eyfel Kulesi boyunda bir asteroit
+- Kanca: 13 Nisan 2029'da Eyfel Kulesi boyunda bir asteroit, Dünya'ya Ay'dan 12 kat yakın geçecek.
+- Sayılar: Yüzeyden uzaklık yaklaşık **32.000 km** (NASA ve ESA). Dünya'nın merkezinden uzaklık: 32.000 + 6.371 = **38.371 km**. Ay'a ortalama uzaklık 384.400 km → 384.400 ÷ 32.000 ≈ **12,0** (merkezden: 384.400 ÷ 38.371 ≈ 10,0; yüzeyden say, "12 kat" ya da "10 kat" için hangisini seçtiğini ekranda yaz). Geostasyoner yörünge yüksekliği **35.786 km** → Apophis bunun **3.786 km içinden** geçer. Çap yaklaşık **340–350 m** (NASA yaklaşık 340, ESA 350). Eyfel Kulesi 330 m (antenle).
+- Kaynaklar: https://science.nasa.gov/solar-system/asteroids/apophis/ (NASA Apophis sayfası) · https://www.esa.int/Space_Safety/Planetary_Defence/Apophis (ESA; "32.000 km'den az") · https://earthsky.org/space/asteroid-99942-apophis-encounters-2029-2036-2068/ (EarthSky: nominal 31.643 km; ikincil kaynak). Farklı sayfalar 31.600–36.000 km arasında değerler veriyor; yayında "yaklaşık 32.000 km" kullan.
+- Görsel metafor: **Dünya etrafında yörünge halkaları**: Dünya'nın çevresinde ölçekli bir halka olarak geostasyoner yörünge çizilir, üzerinde uydular noktalar hâlinde durur; Apophis halkanın içine doğru gelen tek bir çizgi olarak girer ve halkanın 3.786 km içinden geçer. Kırmızı kalem yalnızca Apophis'in yolunu boyar.
+- Türkiye bağlantısı: NASA, geçişin Avrupa, Afrika ve batı Asya'dan çıplak gözle görülebileceğini söylüyor (Türkiye'den görünürlük saati ve parlaklığı yayından önce NASA/JPL'den teyit et). Türksat uyduları geostasyoner yörüngede: "Türksat'ın bulunduğu halkanın içinden geçecek" (Türksat'ın yörünge yüksekliği için resmî kaynak teyidi gerek).
+- Neden şimdi / tarih: **13 Nisan 2029**'a 2 yıl 4 ay var; "geri sayım" serisi olarak başlatılabilir. ESA Ramses görevi ve NASA OSIRIS-APEX, geçişte Apophis'i izleyecek.
+- Puan (1-10): 9 · Kanca güçlü ve görsel; merak ve korku kolayca paylaşılır; doğruluk güveni yüksek (iki resmî kurum aynı mesafeyi veriyor); tek eksik kesin yayın tarihi.
+- Tuzaklar: Korku üretme: NASA, en az 100 yıl çarpma riski olmadığını söylüyor, bunu videoda açıkça belirt. "Çarpacak" çağrışımı yapan başlık kullanma. Mesafe yüzeyden mi merkezden mi belirtilmeli; boyut 340 mi 350 mi, yuvarlak ver. Geçişin "Ay'dan 10 kat yakın" mı "12 kat yakın" mı olduğu ölçüm noktasına bağlı.
+
+### Bütün Güneş Sistemi futbol topu boyunda bir Güneş'le çizilse: en yakın yıldız 6.350 km uzakta
+- Kanca: Güneş bir futbol topu olsaydı, en yakın yıldız Türkiye'nin dört katı uzaklıkta olurdu.
+- Sayılar: Güneş çapı **1.391.400 km** → 22 cm'lik top için ölçek = 0,22 m ÷ 1,3914 × 10⁹ m ≈ **1,58 × 10⁻¹⁰**. Dünya çapı 12.742 km → **2,0 mm** (kum tanesi); Dünya'ya uzaklık 149,6 milyon km → **23,7 m**; Neptün 4,495 milyar km → **711 m**; Proxima Centauri 4,2465 ışık yılı = 4,0175 × 10¹⁶ m → 4,0175 × 10¹⁶ × 1,58 × 10⁻¹⁰ ≈ **6.350 km**. Karşılaştırma: Türkiye'nin doğu-batı uzunluğu yaklaşık 1.600 km (yayından önce teyit et) → 6.350 ÷ 1.600 ≈ **4 kat**.
+- Kaynaklar: https://nssdc.gsfc.nasa.gov/planetary/factsheet/ (NASA gezegen verileri) · https://science.nasa.gov/solar-system/planets/ · https://www.eso.org/public/ (ESO, Proxima Centauri 4,2465 ışık yılı; yayından önce sayfa linkini doğrula).
+- Görsel metafor: **Cetvel gibi uzayan tek bir yol**: soldaki nokta Güneş topu, 24. metrede kum tanesi Dünya, 711. metrede küçük bilye Neptün; kamera logaritmik geri çekilir, yol Türkiye haritasını aşar. Kırmızı kalem yalnızca Proxima'yı boyar.
+- Türkiye bağlantısı: Güneş topu Atatürk Olimpiyat Stadı'nın orta noktasında; Dünya'nın yeri stadın dışındaki ilk sokak (23,7 m); Neptün 711 m: Boğaziçi Köprüsü'nün yarısından kısa (köprü 1.510 m, yayından önce teyit). Proxima için Edirne'den Kars'a gidip dönüp bir kez daha gitmek.
+- Neden şimdi / tarih: Tarihsiz. Önceki "Bütün gezegenler Dünya ile Ay arasına sığar" ve Voyager bölümlerine bağlanır.
+- Puan (1-10): 8 · Boşluğun gerçek ölçeği için en sağlam görsel; paylaşılma gücü yüksek; doğruluk güveni yüksek (basit orantı).
+- Tuzaklar: Bu klasik bir "ölçekli model" fikri; farkı Türkiye ve stat kıyasıyla kur. Ölçekte yalnızca mesafeler gösterilir, gezegen boyutları kum tanesi gibi görünür: kamera yakınlığı dikkatli seçilmeli. Güneş'in çapı "futbol topu" için 22 cm varsayımıdır (FIFA 5 numara top 68–70 cm çevre; yayından önce teyit).
+
+### Everest'in başlangıç noktası, Türkiye'nin en yüksek zirvesinden daha yüksek
+- Kanca: Everest'e tırmanış, Ağrı Dağı'nın zirvesinden daha yüksek bir noktadan başlıyor.
+- Sayılar: Everest Güney Üs Kampı (Nepal) yaklaşık **5.364 m**; Ağrı Dağı **5.137 m** → 5.364 − 5.137 = **227 m** fark. Everest zirvesi **8.848,86 m** → üs kampından zirveye dikey tırmanış 8.848,86 − 5.364 = **3.484,86 m** (Erciyes 3.917 m'den kısa). Everest ÷ Ağrı = 8.848,86 ÷ 5.137 ≈ **1,72**.
+- Kaynaklar: https://en.wikipedia.org/wiki/Mount_Everest (zirve 8.848,86 m, Nepal–Çin 2020 ölçümü; üs kampı irtifasını birincil kaynakla teyit et) · https://en.wikipedia.org/wiki/Mount_Ararat (5.137 m) · Nepal Turizm Kurulu / Sagarmatha Ulusal Parkı sayfaları (üs kampı irtifası; yayından önce ekle). Üs kampı değeri kaynaklara göre 5.300–5.364 m arası; hepsi Ağrı'nın üstünde.
+- Görsel metafor: **Dikey kesit dağ silueti**: Ağrı'nın silueti, Everest'in içine "gömülü" çizilir; Ağrı'nın zirve çizgisi Everest'in yamacında üs kampı bayrağına denk gelir. Kırmızı kalem yalnızca o yatay çizgiyi boyar.
+- Türkiye bağlantısı: Ağrı Dağı (Ağrı/Iğdır). "Türkiye'nin tavanından başlayıp bir de Erciyes boyu daha çıkmak": Erciyes 3.917 m.
+- Neden şimdi / tarih: Tarihsiz; kış dağcılığı ve yılbaşı "hedef" mevsimi.
+- Puan (1-10): 8 · Beklenmedik kıyas, tek sayılık "aha"; Türkiye'ye çekiyor; doğruluk güveni orta-yüksek (üs kampı irtifası kaynakta değişiyor).
+- Tuzaklar: Üs kampının Nepal (güney, 5.364 m) ve Tibet (kuzey, ~5.150 m) tarafı farklıdır; kuzey üs kampı Ağrı'dan yalnızca birkaç yüz metre yüksek ya da neredeyse eşittir, bu yüzden "Nepal tarafı" de. "Yükseklikten başlamak kolay" imasında bulunma: oksijen ve irtifa riskleri sağlık tavsiyesi alanıdır, girme.
+
+### Neptün, keşfedildiğinden beri yalnızca bir yılını yaşadı
+- Kanca: Neptün, 1846'da keşfedildiğinden beri Güneş'in etrafında yalnızca bir tur attı.
+- Sayılar: Neptün'ün yörünge süresi **164,79 Dünya yılı** = 164,79 × 365,25 ≈ **60.190 gün**. Keşif: **23 Eylül 1846** (Galle, Le Verrier'nin hesabıyla). İlk tur tamamlanışı: **11–12 Temmuz 2011** (1846,73 + 164,79 ≈ 2011,5). Aradaki fark: Neptün'ün "1. doğum günü" 2011'de kutlandı. 2026 itibarıyla 2011'den bu yana 15,5 yıl → Neptün yılının yaklaşık %9,4'ü (15,5 ÷ 164,79).
+- Kaynaklar: https://physicstoday.aip.org/news/neptune-completes-its-first-orbit-since-discovery (Physics Today) · https://science.nasa.gov/missions/hubble/neptune-completes-its-first-circuit-around-the-sun-since-its-discovery (NASA/Hubble) · https://www.space.com/12249-neptune-completes-orbit-discovery-1846.html. Bazı kaynaklar 11, bazıları 12 Temmuz diyor (barisentrik / heliosentrik fark): "11–12 Temmuz" yaz.
+- Görsel metafor: **Tek halkalı yörünge çizgisi ve işaret kalemi**: Neptün'ün koca yörüngesi sahnede; keşif noktası kırmızı bir çentik; küçük bir nokta (Neptün) bir tur boyunca 1846'dan 2011'e akar ve çentiğe geri döner. Yanında ölçü çizgisiyle "164,79 yıl".
+- Türkiye bağlantısı: 1846'da Osmanlı tahtında Sultan Abdülmecid vardı (1839–1861); bir Neptün yılı boyunca Osmanlı yıkıldı, Cumhuriyet kuruldu (103 yıl), hâlâ bir tur bitmedi. Cumhuriyet ile Neptün'ün "ikinci turu" aynı çizelgede.
+- Neden şimdi / tarih: Tarihsiz; 23 Eylül (keşif yıldönümü) ya da 11–12 Temmuz için ideal. Plüton önerisiyle (aşağıda) seri olarak düşünülebilir.
+- Puan (1-10): 8 · "Bir yıl 165 yıl" kancası güçlü; kişisel bağ (kaç Neptün yaşındasın: 0); doğruluk güveni yüksek.
+- Tuzaklar: "Keşfedildi" ile "gözlendi" ayrımı: Galileo 1612–13'te Neptün'ü gözlemiş ama yıldız sanmıştı (Galileo kaydı için kaynağı yayından önce teyit et). 164,79 ile "yaklaşık 165" tutarlı kullan.
+
+### Plüton'un 1930'daki keşfinden bu yana yılının yalnızca %39'u geçti
+- Kanca: Plüton'da yaşasaydın, Cumhuriyet'in yaşı 0,4 yıl olurdu.
+- Sayılar: Plüton'un yörünge süresi **247,94 Dünya yılı** (NASA). Keşif: **18 Şubat 1930** (Clyde Tombaugh). Bugüne kadar geçen süre ≈ 2026,97 − 1930,13 = **96,84 yıl** → 96,84 ÷ 247,94 ≈ **%39**. İlk tur biteceği yıl ≈ 1930 + 248 = **2178**. Cumhuriyet: 103 ÷ 247,94 ≈ **0,415** Plüton yılı. Plüton, IAU kararıyla 24 Ağustos 2006'da cüce gezegen sayıldı.
+- Kaynaklar: https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html (NASA, yörünge süresi) · https://science.nasa.gov/dwarf-planets/pluto/ (NASA Plüton) · https://www.iau.org/public/themes/pluto/ (IAU).
+- Görsel metafor: **Pasta dilimi saat**: Plüton'un tek yörüngesi bir daire saat gibi çizilir; keşif tarihi 12 yönünde işaret; ibre bugün %39'a gelir; kalan %61 açık bırakılır. Kırmızı kalem yalnızca ibredir.
+- Türkiye bağlantısı: "Cumhuriyet Plüton'da 0,4 yaşında" ve "Plüton'da bir yıl = 3 Cumhuriyet ömrü" (247,94 ÷ 103 ≈ 2,4: "iki buçuk Cumhuriyet").
+- Neden şimdi / tarih: **18 Şubat 2027** keşfin 97. yılı; bu önerinin yayın penceresi 8 hafta sonra. Neptün önerisiyle birlikte "gezegen yılları" mini serisi olur.
+- Puan (1-10): 7 · Kişisel ve ülkesel kıyas çekici; ama Neptün önerisiyle benzer; ikisinden biri seçilmeli ya da tek bölümde birleştirilmeli.
+- Tuzaklar: "Plüton gezegen mi?" tartışmasına girme (cüce gezegen, IAU 2006). Plüton'un yörünge süresi yörüngenin eliptikliğinden dolayı sabit görünse de aslında binlerce yılda biraz oynar; "yaklaşık 248" de.
+
+### Kırmızı cücelerin ömrü trilyon yıl: evrenin yaşı henüz yüzde birini bile doldurmadı
+- Kanca: Evrende bugüne kadar hiçbir kırmızı cüce ölmedi, çünkü evren onlar için hâlâ çok genç.
+- Sayılar: Evrenin yaşı **13,8 milyar yıl**. Küçük kırmızı cücelerin ömrü **birkaç trilyondan 10 trilyon yıla** kadar (0,1 Güneş kütlesi ≈ 10 trilyon yıl). Oran: 13,8 milyar ÷ 10 trilyon = 0,00138 → **%0,14**. Güneş'in ana dizi ömrü yaklaşık 10 milyar yıl: kırmızı cüce ÷ Güneş = 10.000 ÷ 10 = **1.000 kat**. Samanyolu'ndaki yıldızların yaklaşık **dörtte üçü** kırmızı cüce (tahmini, ikincil kaynak).
+- Kaynaklar: https://www.universetoday.com/articles/why-do-red-dwarfs-live-so-long (Universe Today) · https://en.wikipedia.org/wiki/Red_dwarf (M cüceleri, ömürler; birincil makale için Laughlin, Bodenheimer ve Adams, 1997, ApJ 482, 420) · https://www.astroscu.unam.mx/rmaa/RMxAC..22/PDF/RMxAC..22_adams.pdf (Adams, yıldız evrimi). Kütleye göre ömür 2,5–10 trilyon yıl arasında değişiyor; "birkaç trilyondan on trilyona" yaz.
+- Görsel metafor: **Mum ve kibrit kutusu**: yan yana iki mum; biri Güneş (10 cm'de erir), diğeri kırmızı cüce (100 metre uzunlukta); evrenin yaşı ince bir kırmızı çizgi olarak sadece birkaç milimetre yanmış. Kırmızı kalem yalnızca o ince çizgiyi boyar.
+- Türkiye bağlantısı: "Gökyüzünde en çok bulunan yıldız türü, hiçbirini çıplak gözle göremezsin": Dünya'ya en yakın yıldız Proxima Centauri bir kırmızı cüce; gökyüzünden çıplak gözle görünmez.
+- Neden şimdi / tarih: Tarihsiz. "Ölçekli Güneş Sistemi" önerisinin Proxima'sıyla doğrudan bağlanır.
+- Puan (1-10): 7 · "Hiçbiri ölmedi" kancası çarpıcı; görsel olarak mum metaforu sade; doğruluk güveni orta (ömür aralığı kuramsal, hiç ölen gözlenmedi).
+- Tuzaklar: Ömür sayısı kuramsal modellerden çıkıyor; kesinlik ima etme. "Evrenin sonunda yıldız kalacak" gibi felsefi sonuçlara girme. Yıldızların %75'i kırmızı cüce oranı ikincil kaynaktan; yayından önce RECONS ya da bir akademik kaynakla teyit et.
+
+### Satürn'ü yeterince büyük bir havuza koysan yüzer
+- Kanca: Satürn'ün ortalama yoğunluğu sudan düşük: yeterince büyük bir havuz olsaydı yüzerdi.
+- Sayılar: Satürn'ün ortalama yoğunluğu **0,687 g/cm³** (NASA); suyun yoğunluğu **≈ 1,0 g/cm³** → 0,687 ÷ 1,0 = suyun **%69'u**. Dünya'nın yoğunluğu 5,51 g/cm³ → 5,51 ÷ 0,687 ≈ **8 kat**. Satürn'ün ekvator çapı **120.536 km**, Dünya'nın **12.756 km** → 120.536 ÷ 12.756 ≈ **9,45**. Ağırlık: Satürn'ün kütlesi 5,683 × 10²⁶ kg ≈ 95,2 Dünya kütlesi; hacmi yaklaşık 764 Dünya hacmi (kütle ÷ hacim oranı yoğunluğu verir, kontrol: 95,2 ÷ 764 × 5,51 ≈ 0,69).
+- Kaynaklar: https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html (NASA Satürn verileri) · https://science.nasa.gov/saturn/facts/ · https://nssdc.gsfc.nasa.gov/planetary/factsheet/ (karşılaştırma tablosu). Sayıları yayından önce sayfadan yeniden oku.
+- Görsel metafor: **Yan kesit havuz ve yüzen top**: aşırı büyük bir havuzun cetvel çizgisinde su seviyesi; Satürn bir halkalı bilye olarak suyun %69'u batık, %31'i dışarıda; yan yana Dünya küçük bir çakıl gibi dipte. Kırmızı kalem yalnızca su çizgisini boyar.
+- Türkiye bağlantısı: "Tuz Gölü'ne atsan?" gibi bir şaka yerine somut kıyas: Van Gölü'nün alanı 3.713 km² (teyit), Satürn'ün çapı bunun çok üstünde; "Karadeniz'e sığmaz" vurgusu. Tuz Gölü'nde insanın yüzmesiyle bağ kurulabilir (tuz yoğunluğu ≈ 1,2 g/cm³; birincil kaynak teyidi gerek).
+- Neden şimdi / tarih: Tarihsiz.
+- Puan (1-10): 7 · Bilinen bir "fun fact"; yine de kanca tek cümlede anlaşılır; doğruluk güveni yüksek; viral potansiyeli orta, çünkü sık dolaşan bir bilgi.
+- Tuzaklar: Satürn gaz devi: suya konsa "yüzmez, dağılırdı"; bu yüzden "düşünce deneyi" olarak sun. Ortalama yoğunluk içinde çekirdek de var; yüzey katmanları çok daha az yoğun. "Satürn yüzer" ifadesi çok yaygın; farklılık için Türkiye ölçeği ve havuz boyutunu ekle (havuz çapı en az 120.536 km olmalı: Dünya'dan 9 kat geniş).
+
+### Fibonacci'nin tavşanları: bir yılda 1 çiftten 377 çift
+- Kanca: Bir çift tavşan bir yılda yüzlerce tavşana dönüşür, ve bu kural doğada ve altın oranda karşına çıkar.
+- Sayılar: Fibonacci (Liber Abaci, 1202) problemi: her çift 2 aylıkken doğurmaya başlar ve her ay bir çift yavru verir, ölüm yok. Çift sayısı: 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, **377** (yıl sonunda). Oranlar altın orana yaklaşır: 233 ÷ 144 = 1,618 → φ = **1,618034**. 60. terim ≈ **1,548 × 10¹²**; 60 ay sonra bir trilyondan fazla çift. Kontrol: F₆₀ (1,1 başlangıçlı) = 1.548.008.755.920.
+- Kaynaklar: https://en.wikipedia.org/wiki/Fibonacci_sequence (Liber Abaci; "377" tablosunu birincil çeviri ile teyit et: Sigler, Fibonacci's Liber Abaci, Springer 2002) · https://mathworld.wolfram.com/FibonacciNumber.html · https://oeis.org/A000045 (dizi). Dizinin başlangıcı 1,1 mi 1,2 mi olduğu kaynaklara göre değişiyor; "377" Liber Abaci'nin tablosunda (ilk çift sayılırsa) bulunur, "233" ise yaygın modern sunum: hangisini seçtiğini ekranda yaz.
+- Görsel metafor: **Çimende ay ay çoğalan çift işareti**: aylık bir çizim defteri sayfası; her ay yeni çift küçük bir mürekkep leke; 12. ayda defter taşar. Yanında kare spirali (1, 1, 2, 3, 5, 8…) kırmızı kalemle çizilir. Kırmızı kalem yalnızca altın oran çizgisini boyar.
+- Türkiye bağlantısı: Fibonacci, Bejaia'da (bugünkü Cezayir) Arap rakamlarını öğrendi; Osmanlı döneminde yaygınlaşan rakam sistemi bağı kurulabilir (tarih için kaynak teyidi gerek). Çam kozalağı ve ayçiçeği (Trakya'nın ayçiçeği tarlaları): spiral sayıları ardışık Fibonacci sayıları olur (tipik olarak 34/55 ya da 55/89).
+- Neden şimdi / tarih: Tarihsiz. Yılbaşı öncesi "altın oran" mevsimlik ilgi.
+- Puan (1-10): 6 · Klasik ve çok işlenmiş; kanal için farkı "tavşan sayımı + 60. ay patlaması"; doğruluk güveni orta (başlangıç koşulu belirsiz).
+- Tuzaklar: "Doğadaki her şey altın orana uyar" yanlış bilinen bir efsane: bu iddiayı doğrudan kullanma. Ayçiçeği ve kozalak spiral sayılarının Fibonacci olması güçlü gözlem, ama her çiçek için geçerli değil ("tipik olarak"). Tavşan modeli gerçekçi değil; yalnızca bir matematik alıştırması.
+
 ## 2026-12-21 turu
 
 **Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (r/theydidthemath araması yalnızca üçüncü taraf ayna sayfaları döndürdü, haftalık sıralama doğrulanamadı); "şu an viral" iddiası yapılmadı. Öneriler, önceki turlarda hiç geçmeyen kalıcı ilgi konularından ve tarihli fırsatlardan seçildi (çakışma taraması: hiperenflasyon, sıfırın tarihi, antimadde, uzay çöpü, tutulma tesadüfü, desibel, Baykal, Project Diana, yağmur hacmi ve dil sayısı daha önce önerilmedi). Web aramasıyla doğrulananlar: Hanke–Krus hiperenflasyon tablosu (Macaristan 207 %/gün, 15,0 saat; Zimbabve 98 %/gün, 24,7 saat), 2 Ağustos 2027 tutulmasının 6 dk 23 sn süresi, Bakhshali el yazması karbon tarihlemesi (224–383) ve Gwalior yazıtı (876), ESA 2025 raporundaki 1,2 milyon / 50.000+ enkaz sayıları. Tüm aritmetik Python ile yeniden hesaplandı. Atlanan fikir: 2027 Ocak ayına özgü yeni bir uzay görevi tarihi bulunamadı (PLATO fırsatı 17 Aralık turunda zaten işlendi, tarihi hâlâ kesin değil). Tarihli fırsatlar: 10 Ocak 2027 (Project Diana, 81. yıl), 2 Ağustos 2027 (tutulma; erken hazırlık konusu).

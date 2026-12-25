@@ -1,15 +1,13 @@
-# Performans raporu · 2026-12-25 13:28 UTC
+# Performans raporu · 2026-12-25 17:55 UTC
 
-Gönderi: 3 · izlenme: 2640 · paylaşım: 0 · takip: 0
+Gönderi: 2 · izlenme: 2485 · paylaşım: 0 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | [062 ucak-mi-ebabil-mi](https://www.instagram.com/reel/DgLEve9hbd3/) | ucus | 155 | 139 | 1.78 | 0 | 0 | 0 | 71.2 |
-| 2 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1373 | 1058 | 0.36 | 0 | 0.9 | 0 | 16.2 |
-| 3 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1112 | 904 | 0.38 | 0 | 0 | 0 | 15.1 |
+| 1 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1373 | 1058 | 0.36 | 0 | 0.9 | 0 | 16.2 |
+| 2 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1112 | 904 | 0.38 | 0 | 0 | 0 | 15.1 |
 
 ## Şablona göre ortalama puan
-- ucus: 71.2 (1 gönderi)
 - sun: 16.2 (1 gönderi)
 - depth: 15.1 (1 gönderi)
 

@@ -1,15 +1,13 @@
-# Performans raporu · 2026-12-25 21:55 UTC
+# Performans raporu · 2026-12-26 05:39 UTC
 
-Gönderi: 2 · izlenme: 2485 · paylaşım: 0 · takip: 0
+Gönderi: 1 · izlenme: 1373 · paylaşım: 0 · takip: 0
 
 | # | bölüm | şablon | izlenme | erişim | izlenme oranı | paylaşım/1k | kaydetme/1k | takip/1k | puan |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | [009 gunes-dunya](https://www.instagram.com/reel/DgO7t7rORqE/) | sun | 1373 | 1058 | 0.36 | 0 | 0.9 | 0 | 16.2 |
-| 2 | [003 dunyanin-merkezi](https://www.instagram.com/reel/DgMW5UmTrBR/) | depth | 1112 | 904 | 0.38 | 0 | 0 | 0 | 15.1 |
 
 ## Şablona göre ortalama puan
 - sun: 16.2 (1 gönderi)
-- depth: 15.1 (1 gönderi)
 
 ## Okuma kuralları (PLAYBOOK §8)
 - İzlenme oranı < 0,5: kanca/ilk 3 sn sorunu → başlığı ve kare 0'ı yeniden yaz.

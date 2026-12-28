@@ -3,6 +3,92 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-28 turu
+
+**Tur notu:** Reddit (r/theydidthemath, r/todayilearned vb.), X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da güvenilir biçimde ulaşılamadı (arama yalnızca üçüncü taraf yansıma sayfaları döndürdü); "şu an viral" iddiası yapılmadı. Yine de r/theydidthemath yansımalarında "Titanik'i kaldırmaya yetecek helyum var mı?" ve "denizaltı kablolarını suşiyle değiştirmek" gibi hayali hesap sorularının ilgi gördüğü görüldü: bu türün (tek nesneyi başka bir nesneye çevirme) bu turdaki önerilere yansıması bilinçli. Web aramasıyla doğrulananlar: ECB'nin 1 Ocak 2002 geçiş verileri (14,89 milyar banknot, yaklaşık 52 milyar sikke, 250.000 ton metal), WMO'nun −89,2 °C Vostok rekoru (21 Temmuz 1983), A23a buzdağının 2026 başında parçalanıp mart sonunda izlemenin bitmesi (ABD Ulusal Buz Merkezi: 20 Mart 2026'da 141 km²), Boğaz'ın en dar yerinin 698–700 m olması, General Sherman'ın hacmi (NPS 1.486,6 m³), TÜİK'in 9 Şubat 2026 ADNKS sonuçları (86.092.168 kişi, +427.224). Ocak 2027 gökyüzü takvimi (Mars'ın 11 Ocak'ta geri harekete başlaması: yalnızca Star Walk, tek kaynak). Tüm aritmetik Python ile yeniden hesaplandı. Tarihli fırsatlar: **1 Ocak 2027** (euro nakitinin 25. yılı), Ocak 2027 boyunca kış soğuğu konusu, **Ocak–Şubat 2027** Mars geri hareketi ve karşıt konumu.
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Dünyanın en büyük buzdağı yok oldu: A23a, İstanbul'un yaklaşık dörtte üç büyüklüğündeydi
+- Kanca: Dünyanın en büyük buzdağı, bir yıl içinde İstanbul'dan büyük bir deniz buzundan birkaç yüz kilometrekarelik parçalara indi.
+- Sayılar: A23a 1986'da Filchner–Ronne Buz Sahanlığı'ndan koptu (Antarktika). Zirve alanı yaklaşık **3.900 km²** (kaynaklara göre 3.500–3.900). İstanbul il yüzölçümü yaklaşık **5.461 km²** (TÜİK; yayından önce teyit et) → 3.900 ÷ 5.461 ≈ **%71** ("dörtte üç" yerine "yaklaşık %70" yaz). ABD Ulusal Buz Merkezi: ocak 2026 başında **1.182 km²**; 20 Mart 2026'da **141 km²** (54 mil kare) ve izlemeyi bıraktılar → 141 ÷ 3.900 ≈ **%3,6** kaldı. Çin Meteoroloji İdaresi ocak sonu için 503 km² veriyor: kaynaklar arasında fark var, tek kaynak seç ve adını ekranda yaz.
+- Kaynaklar: https://science.nasa.gov/earth/earth-observatory/megaberg-ends-its-long-odyssey-at-sea/ (NASA Earth Observatory) · https://www.esa.int/ESA_Multimedia/Images/2026/01/Earth_from_Space_The_fate_of_a_giant (ESA, ocak 2026) · https://en.wikipedia.org/wiki/A23a (ikincil; ölçüm tarihleri).
+- Görsel metafor: **İstanbul il sınırının ölçekli haritası**: sınırın içine ince çizgili bir A23a konturu oturtulur; kontur ay ay küçülerek (3.900 → 1.182 → 141) tek bir lekeye iner. Kırmızı kalem yalnızca son 141 km²'yi boyar.
+- Türkiye bağlantısı: İstanbul haritası; 141 km², Beşiktaş+Şişli+Kadıköy gibi birkaç ilçenin toplamı kadar (ilçe alanlarını TÜİK'ten toplayıp teyit et, kesin ilçe adı seçmeden önce).
+- Neden şimdi / tarih: Tarihsiz ama güncel (2026'nın hikâyesi); yıl sonu "2026'da ne oldu" derlemeleriyle uyumlu. Kış mevsimi buz/soğuk konularıyla birlikte planlanabilir.
+- Puan (1-10): 8 · Güncel, görsel, tek cümlelik kanca; doğruluk güveni orta-yüksek (alan değerleri ölçüm tarihine ve kuruma göre değişiyor).
+- Tuzaklar: "Eriyip yok oldu" derken iklim değişikliği tartışmasına girme; NASA ve ESA parçalanma/erimeyi anlatıyor, nedeni tek cümleyle atfetmeden anlat (okyanus sıcaklığı, yüzeysel eriyik su). Zirve alan 3.500 mü 3.900 mü kaynağa göre değişir. Buzdağı sudaki bir buz kütlesidir: erimesi deniz seviyesini anlamlı artırmaz (yüzen buz); bunu söylersen "korku" tonundan uzak kalırsın.
+
+### 1 Ocak 2002: 52 milyar sikke ve 14,89 milyar banknot bir gecede dolaşıma girdi
+- Kanca: 25 yıl önce yılbaşında 12 ülkenin cüzdanı bir gecede değişti.
+- Sayılar: ECB: 1 Ocak 2002'ye kadar yaklaşık **14,89 milyar banknot** (lojistik stok dahil) ve yaklaşık **52 milyar sikke**, toplam sikke değeri **15,75 milyar €**, **250.000 ton** metal, 16 darphane. Sikke başına ortalama değer: 15,75 ÷ 52 ≈ **0,30 €**; sikke başına ortalama kütle: 250.000.000 kg ÷ 52.000.000.000 ≈ **4,8 g** (yaklaşık bir 1 € sikkesi kadar; 1 € sikkesinin kütlesini ECB'den teyit et). Geri çekilen: yaklaşık **6 milyar banknot** ve yaklaşık **30 milyar** ulusal sikke.
+- Kaynaklar: https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html (ECB geçiş sayfası) · https://www.ecb.europa.eu/press/pr/date/2002/html/pr020104.en.html (ECB basın bildirisi, 4 Ocak 2002). Not: 14,25 milyar, 2001 Nisan bülteninin üretim öngörüsüdür; 14,89 milyar sonraki gerçekleşen rakamdır.
+- Görsel metafor: **Kasa ve darphane tartısı**: bir kefede 250.000 ton metal, öteki kefede sikkeler tek tek sayılır; kamera sikke yığınını Türkiye'nin sıfır atmasıyla bağlayan bir "sıfır atma" çizgisine geçer. Kırmızı kalem yalnızca 52 milyar rakamını boyar.
+- Türkiye bağlantısı: Türkiye 1 Ocak 2005'te 6 sıfır attı (YTL): euro'dan 3 yıl sonra. 250.000 ton = yaklaşık 25 Eyfel Kulesi demiri (Eyfel ≈ 10.100 ton, yapının kendisi; yayından önce teyit). "Bir yılbaşı gecesi, iki farklı sıfır hikâyesi."
+- Neden şimdi / tarih: **1 Ocak 2027**: euro nakitinin 25. yıl dönümü; **31 Aralık 2026** gece paylaşımı için ideal.
+- Puan (1-10): 8 · Resmî kaynaklı, tarihli, rakamlar etkileyici; doğruluk güveni yüksek (ECB tek kaynak, ama birincil); viral potansiyel orta.
+- Tuzaklar: Banknot sayısında 14,25 ile 14,89 karıştırılıyor: 14,89 kullan, dipnotta 14,25'in öngörü olduğunu yaz. 12 ülke 2002'de katılan ülkelerdir; bugün euro bölgesinin ülke sayısı artmıştır, "12 ülke" yalnızca 2002 için doğrudur. Kur ya da yatırım tavsiyesi verme.
+
+### Bir gün Dünya, kuru buzdan daha soğuktu: −89,2 °C
+- Kanca: Dünya'da bir gün, kuru buzun buharlaştığı sıcaklıktan 10 derece daha soğuk oldu.
+- Sayılar: WMO onaylı rekor: **−89,2 °C**, Vostok İstasyonu (Antarktika), **21 Temmuz 1983**. Kuru buz (katı CO₂) 1 atm'de **−78,5 °C**'de süblimleşir → −78,5 − (−89,2) = **10,7 °C** fark. Ev tipi derin dondurucu −18 °C → 89,2 − 18 = **71,2 °C** daha soğuk. Kuzey Yarımküre rekoru: **−69,6 °C** (Grönland, 22 Aralık 1991, WMO).
+- Kaynaklar: https://wmo.int/asu-map?map=Temp_020 (WMO uç değer arşivi) · https://wmo.int/node/21084 (WMO, Grönland rekoru) · https://www.guinnessworldrecords.com/world-records/66137-lowest-temperature-recorded-on-earth (Guinness). Kuru buzun −78,5 °C'si için NIST Chemistry WebBook'u ekle (yayından önce link teyidi).
+- Görsel metafor: **Büyük bir termometre dikeyi**: sıfırdan aşağı inen cetvelde sırasıyla dondurucu (−18), kuru buz (−78,5) ve rekor (−89,2) bayrakları; kırmızı kalem yalnızca son bayrağı boyar. (Mürekkep zemini kâğıt rengi: soğuk için mavi kullanılmaz.)
+- Türkiye bağlantısı: Türkiye'nin resmî en düşük sıcaklığı için MGM kaydı yayından önce eklenmeli (bu turda doğrulanamadı); "Doğu Anadolu kışı −30'lara iner, ama Vostok'un yarısına bile ulaşmaz" gibi bir kıyas için MGM değeri şart.
+- Neden şimdi / tarih: Ocak 2027 kış soğukları; kar/soğuk haberleri döneminde paylaşım fırsatı.
+- Puan (1-10): 8 · Kanca güçlü, tek bir rakam ve beklenmedik kıyas; doğruluk güveni yüksek (WMO).
+- Tuzaklar: Uydu ölçümleri daha düşük (yaklaşık −93 °C) değerler verir ama WMO'nun yer ölçümü rekoru değildir; videoda "yerde termometreyle ölçülen" de. Bir kaynak eski değeri −89,4 olarak anıyor: WMO'nun −89,2'sini kullan. Sağlık/soğuk tavsiyesi yok.
+
+### Burj Halife yatsa Boğaz'ı geçer, hem de 130 metre taşar
+- Kanca: Dünyanın en yüksek binasını Boğaz'ın en dar yerine yatırsan, öbür kıyıya sığmaz.
+- Sayılar: Burj Halife **828 m**; Boğaz'ın en dar yeri **698 m** (bazı kaynaklar 700 m; Rumeli ve Anadolu Hisarı çevresi) → 828 − 698 = **130 m** taşar; 828 ÷ 698 ≈ **1,19**. Boğaz uzunluğu yaklaşık **31 km** (kaynaklara göre 30–35 km). Bina boyuyla Boğaz boyu: 31.000 ÷ 828 ≈ **37,4** Burj Halife uç uca.
+- Kaynaklar: https://www.ctbuh.org/ (CTBUH, Burj Khalifa 828 m; derin bağlantıyı yayından önce ekle) · https://en.wikipedia.org/wiki/Bosporus (en dar nokta 698 m, uzunluk ≈ 31 km) · Hürriyet/Bianet Boğaz yazıları (bianet.org/haber/bogazlara-yakin-plan-bakis-4062: 31 km, 18 deniz mili). Kaynaklar 698–700 m arasında; yayında "yaklaşık 700 m" kullan.
+- Görsel metafor: **Boğaz'ın kuşbakışı kesiti**: iki kıyı arasına ince çizgili yatay bir kule uzanır; ucu karşı kıyının 130 m ötesinde biter. Kırmızı kalem yalnızca taşan 130 metreyi boyar.
+- Türkiye bağlantısı: Rumeli Hisarı ile Anadolu Hisarı arası (Fatih Sultan Mehmet'in 1452 yapımı); Fatih Sultan Mehmet Köprüsü'nün de bu bölgede olması; 15 Temmuz Şehitler Köprüsü ve Çamlıca Kulesi (369 m, teyit et) ile ikinci bir kıyas.
+- Neden şimdi / tarih: Tarihsiz. Önceki "Çanakkale köprüsü kaç Eyfel" ve domino bölümüyle (Burj 31. taş) bağlanır.
+- Puan (1-10): 7 · Görsel ve yerel; ama "yatırma" klişesi sık; farkı "taşan 130 m" ile kur. Doğruluk güveni orta-yüksek (en dar nokta tanımı kaynağa göre değişiyor).
+- Tuzaklar: Boğaz'ın "en dar yeri" 698 mi 700 mü; ölçüm kıyı çizgisinden kıyı çizgisine. Bina "yatay" olduğunda yapısal olarak anlamsız bir kıyas: yalnızca uzunluk karşılaştırması de. Burj'un 828 m'si antenle dahil, çatı yüksekliği değildir.
+
+### Mars geri mi gidiyor? 11 Ocak 2027'de gökyüzünde ters yöne dönecek
+- Kanca: Mars önümüzdeki hafta gökyüzünde geri geri gidecek: ama aslında geri gitmiyor.
+- Sayılar: Dünya'nın yörünge hızı **29,78 km/s**, Mars'ın **24,07 km/s** (NASA gezegen verileri) → 29,78 − 24,07 = **5,71 km/s**: Dünya Mars'ı "içerden sollar". İki karşıt konum arası (sinodik dönem) yaklaşık **780 gün** (2,14 yıl). Mars'ın geri hareketi yaklaşık 2 ay sürer (kesin aralığı yayından önce Sky & Telescope ya da NASA/JPL takviminden teyit et). Star Walk: **11 Ocak 2027**'de başlıyor. Karşıt konum ve en yakın geçiş için tarih teyidi gerek (yaklaşık şubat 2027).
+- Kaynaklar: https://starwalk.space/en/news/astronomical-events-calendar-2027 (Star Walk 2027 takvimi; geri hareket tarihi: tek kaynak) · https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html (NASA Mars verileri) · https://science.nasa.gov/mars/ (NASA Mars; sinodik dönem için kullanılmadan önce teyit). Geri hareket tarihi ikinci bir kaynakla (Planetary Society takvimi: https://www.planetary.org/articles/calendar-of-space-events-2027) teyit edilmeli.
+- Görsel metafor: **İki koşucu pisti**: iç şeritte hızlı koşan Dünya, dış şeritte yavaş Mars'ı geçerken, Mars'ın gökyüzündeki izi ters bir ilmek çizer. Kırmızı kalem yalnızca ilmek bölümünü boyar (Mars zaten kırmızı: bilinçli eşleşme).
+- Türkiye bağlantısı: İstanbul'dan görünürlük (Mars gece boyu doğuda doğar, karşıt konumda gün batarken doğar); "Sen otobüste yan şeritteki otobüsü geçerken o geriye gidiyormuş gibi görünür" yerel analojisi (İstanbul trafiği, Boğaz köprüsü).
+- Neden şimdi / tarih: **11 Ocak 2027** (başlangıç) ve karşıt konum dönemi (yaklaşık şubat 2027); bu iki tarih arasında yayınlanırsa gözlem çağrısı yapılabilir.
+- Puan (1-10): 7 · Sezgiye ters klasik "aha" (paralaks/görünür hareket), tarihli; doğruluk güveni orta (tarih tek kaynaklı).
+- Tuzaklar: Astroloji çağrışımı yapma (burç yorumu yok). "Mars geri gidiyor" kancası yanıltıcı olabilir; ilk saniyede "gibi görünür" de. Tarihler UTC mi yerel mi: kaynaklar bir gün oynayabilir.
+
+### General Sherman: tek bir ağaç yarım olimpik havuzu dolduracak kadar odun
+- Kanca: Dünyanın en hacimli ağacı, yarım olimpik havuzu dolduracak kadar odundan oluşuyor.
+- Sayılar: NPS: gövde hacmi yaklaşık **1.486,6 m³** (52.500 ft³), boy **83,8 m**. Olimpik havuz en az 50 × 25 × 2 = **2.500 m³** → 1.486,6 ÷ 2.500 ≈ **0,59**. Guinness 2013 için daha yüksek bir değer veriyor (1.591 m³) → kaynak seç ve adını ekranda yaz. Kütle: yaş kütle için kaynaklar 1.910 ton (1938 tahmini, Wikipedia) ile gövde kuru kütle ≈ 582 ton (Guinness) arasında değişiyor: kütle yerine hacim kullan.
+- Kaynaklar: https://www.nps.gov/seki/learn/nature/sherman.htm (NPS, General Sherman) · https://www.nps.gov/seki/learn/nature/largest-trees-in-world.htm (NPS, en büyük ağaçlar) · https://www.guinnessworldrecords.com/world-records/largest-living-tree (Guinness).
+- Görsel metafor: **Havuz ve odun**: kesit olarak bir olimpik havuz çizilir; içine ağacın hacmi kadar kalıp "su gibi" dökülür ve 0,59'unda durur. Kırmızı kalem yalnızca doluluk çizgisini boyar.
+- Türkiye bağlantısı: Boy 83,8 m ≈ Galata Kulesi'nin (yaklaşık 67 m, teyit et) 1,25 katı; Türkiye'deki en yaşlı ve büyük ağaç örneği için Orman Genel Müdürlüğü ya da Anıt Ağaçlar kaydı (ör. Kızılcahamam/Abant çevresi); yayından önce teyit.
+- Neden şimdi / tarih: Tarihsiz; kış, "ağaç" ve doğa temalı içerik boşluğunu doldurur.
+- Puan (1-10): 7 · Beklenmedik hacim kıyası, görsel; doğruluk güveni orta (hacim değerleri kurumlar arasında değişiyor).
+- Tuzaklar: "Dünyanın en büyük canlısı" tartışması: hacim ölçütü (Sherman) ile alan ölçütü (bal mantarı, önceki turdaki öneri) farklı; "en hacimli tekil ağaç" de. Hacim tahmini yöntemleri farklıdır; NPS değerini baz al.
+
+### İki zarda en sık gelen toplam 7: tavlada çifte gelme olasılığı tam 1/6
+- Kanca: İki zar attığında neden en çok 7 gelir, 2 ve 12 neden bu kadar nadirdir?
+- Sayılar: İki zarın **6 × 6 = 36** eşit olasılıklı sonucu var. Toplam 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = **6/36 = %16,7**. Toplam 2 ya da 12: yalnızca **1/36 = %2,8**; 7, 2'den **6 kat** sık. Çifte (iki zar aynı): 6/36 = **1/6 ≈ %16,7**. Şeş-beş (6 ve 5): 2/36 ≈ **%5,6**, düşeş (6-6): 1/36 ≈ **%2,8**.
+- Kaynaklar: https://www.britannica.com/science/probability (Britannica olasılık) · https://www.khanacademy.org/math/statistics-probability/probability-library (Khan Academy; iki zar örneği; doğrudan bağlantı yayından önce eklenmeli) · https://en.wikipedia.org/wiki/Dice (ikincil). Hesap temel kombinatoriktir.
+- Görsel metafor: **36 gözlü zar tablosu**: 6 × 6'lık bir ızgara, her hücrede iki zarın yüzü; toplamı 7 olan çapraz hücreler sırayla kırmızıya dönmez, yalnızca tek çaprazın (toplam 7) üzeri boyanır. Zar yüzleri nokta çizimleri.
+- Türkiye bağlantısı: Tavla (kahvehane kültürü): "şeş beş", "düşeş", "çifte". Şeş-beşin düşeşten iki kat olası olduğunu söylemek yerel bir "aha".
+- Neden şimdi / tarih: Tarihsiz; yılbaşı masa oyunları döneminde uygun.
+- Puan (1-10): 7 · Yerel kültürle eşleşiyor, tek bakışta anlaşılır; çok bilinen bir konu olduğundan "yeni" etkisi orta. Doğruluk güveni çok yüksek (kesin matematik).
+- Tuzaklar: Kumar/bahis çağrışımı yok: yalnızca tavla ve masa oyunu ve olasılık; para, bahis ya da "kazanma stratejisi" dili kullanma. "Zarın hafızası yok" yanılgısı ayrı bir konu; karıştırma.
+
+### Türkiye'nin nüfusu her 74 saniyede bir kişi artıyor
+- Kanca: Türkiye'nin nüfusu, bu videoyu izlediğin sürede de artıyor: her 74 saniyede bir kişi.
+- Sayılar: TÜİK ADNKS: 31 Aralık 2025 nüfusu **86.092.168**, bir önceki yıla göre **+427.224** (Esenyurt tarihte ilk kez 1 milyonu geçen ilçe oldu). 427.224 ÷ 365 ≈ **1.170 kişi/gün**; 1.170 ÷ 24 ≈ **48,8 kişi/saat**; 86.400 sn ÷ 1.170,5 ≈ **73,8 sn** → yaklaşık her 74 saniyede bir kişi. Yıllık artış oranı 427.224 ÷ 85.664.944 ≈ **%0,5**.
+- Kaynaklar: https://data.tuik.gov.tr/ (TÜİK ADNKS 2025 bülteni; doğrudan bülten bağlantısını yayından önce ekle) · https://www.bloomberght.com/turkiye-nin-nufusu-yuzde-0-5-artisla-86-1-milyon-oldu-3768634 (Bloomberg HT) · https://www.dha.com.tr/gundem/tuik-turkiye-nufusu-86-milyon-92-bin-168-kisi-oldu-2815103 (DHA). Bir haber başlığı 86.082.168 yazmış: TÜİK bülteni 86.092.168'dir.
+- Görsel metafor: **Nüfus sayacı kadranı**: mekanik bir sayaç (kilometre sayacı gibi) her 74 saniyede bir basamak atlar; arkada şehir silüeti. Kırmızı kalem yalnızca atlayan basamağı boyar.
+- Türkiye bağlantısı: Yıllık +427.224 ≈ Bayburt, Tunceli ve Ardahan gibi küçük illerin birkaçı kadar (il nüfuslarını TÜİK'ten alıp teyit et). Esenyurt 1 milyon sınırını aştı.
+- Neden şimdi / tarih: **9 Şubat 2027 civarı** TÜİK'in bir sonraki ADNKS sonucu beklenir (tarih kayabilir); bu turun penceresinin dışında, ama yılbaşı "yeni yıl, yeni sayı" çerçevesi uygulanabilir. Önceki "Bu videoyu izlerken bir bebek doğdu" önerisinin güncel, resmî rakamlı sürümüdür.
+- Puan (1-10): 6 · Resmî kaynaklı, kişisel; ama sayaç klişesi ve siyaset/göç tartışmasına kayma riski var; doğruluk güveni yüksek.
+- Tuzaklar: Artış doğum, ölüm ve uluslararası göçün net sonucudur: "her 74 saniyede bir bebek" deme. Siyasi çağrışım (göç, doğurganlık politikası) taşımadan sade sayısal anlatım kullan. 2026 sonu nüfusu henüz açıklanmadı; "2025 sonu verisi" de.
+
 ## 2026-12-24 turu
 
 **Tur notu:** Reddit (r/theydidthemath), X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da ulaşılamadı (arama yalnızca üçüncü taraf sayfaları döndürdü); "şu an viral" iddiası yapılmadı. Öneriler, önceki turlarda geçmeyen kalıcı ilgi konularından seçildi (çakışma taramasıyla: Apophis, Neptün yılı, Plüton yılı, Everest Üs Kampı, ölçekli Güneş Sistemi, kırmızı cüceler, Satürn'ün yoğunluğu ve Fibonacci daha önce önerilmedi). Web aramasıyla doğrulananlar: Apophis'in 13 Nisan 2029 geçişi (NASA ve ESA: yaklaşık 32.000 km, yüzeyden), Neptün'ün keşfinden sonraki ilk turu 11–12 Temmuz 2011'de tamamlaması (164,79 yıl), kırmızı cücelerin ömrünün trilyon yıllarla ölçülmesi. Tüm aritmetik Python ile yeniden hesaplandı. Atlanan fikir: Ocak 2027'ye özgü kesin tarihli bir uzay görevi bulunamadı (Starliner-1 için en erken 19 Ocak 2027, Axiom-5 ve PLATO için Ocak 2027 hedefi geçiyor; hepsi planlama tarihi ve kayabilir, bu yüzden öneri yapılmadı). Tarihli fırsatlar: 18 Şubat 2027 (Plüton'un keşfinin 97. yılı), 13 Nisan 2029'a geri sayım (Apophis).

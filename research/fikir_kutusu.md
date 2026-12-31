@@ -3,6 +3,92 @@
 Bu dosya fikir avcısının önerilerini tutar. Her tur en üste eklenir; eski turlar silinmez.
 Konular `research/topics.md` ve `research/new_topics.md` ile mevcut bölümlerle (001–017) çakışmaz.
 
+## 2026-12-31 turu
+
+**Tur notu:** Reddit, X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da güvenilir biçimde ulaşılamadı (arama yalnızca üçüncü taraf yansıma sayfaları döndürdü); "şu an viral" iddiası yapılmadı. r/theydidthemath yansımalarında hayali hesap soruları (Titanik'i helyumla kaldırmak, denizaltı kablolarını başka bir nesneyle değiştirmek) yine görüldü; ikincisi önceki turda işlendi, birincisi bu turda hesap iskeleti olarak eklendi. Bu turda arama ile doğrulananlar: IERS Bulletin C 72 (6 Temmuz 2026) uyarınca 2026 sonunda artık saniye yok; Çin 2026 Bahar Bayramı yolculuk rakamları (9,5 milyar tahmin, 2025'te 9,02 milyar; sonradan 9,4 milyar revize); 2 Ağustos 2027 tutulmasının azami süresi 6 dk 23 sn; Luna 1'in 5.995 km ıskalaması; Quadrantid doruk saatinin kaynaklar arasında 03:25–05:47 UTC değişmesi. Doğrulanamayanlar ilgili önerilerde açıkça belirtildi. Tüm aritmetik elle yeniden kontrol edildi. Tarihli fırsatlar: **31 Aralık 2026 gecesi** (artık saniye yok), **2–4 Ocak 2027** (Luna 1 yıldönümü), **4 Ocak 2027** (Quadrantidler), **Şubat 2027 başı** (Çin Yeni Yılı, tarih teyitli değil), **2 Ağustos 2027** (tutulma; erken tanıtım).
+
+Sıralama puana göredir (yüksekten düşüğe).
+
+### Bu gece 2026'ya saniye eklenmiyor: yıl tam 31.536.000 saniye sürecek
+- Kanca: Bu yılbaşında saat 23:59:59'dan doğrudan 00:00:00'a geçilecek, çünkü yıla fazladan bir saniye eklenmiyor.
+- Sayılar: 2026 artık yıl değil: 365 × 86.400 = **31.536.000 saniye**. 1972'den beri UTC'ye toplam **27** artık saniye eklendi; sonuncusu **31 Aralık 2016**'da (2016 yılı 31.622.401 saniye: 366 × 86.400 + 1 = 31.622.401). IERS Bulletin C 72 (6 Temmuz 2026): 2026 sonunda artık saniye yok. 1972–2016 arası 44 yılda 27 saniye ≈ 1,6 yılda bir. CGPM kararı: kaynaklara göre artık saniye uygulaması bırakılıyor (2022 kararı "2035'e kadar" diyordu; bir ikincil kaynak 20 Mayıs 2027'den itibaren sürekli UTC yazıyor: **doğrulanamadı**, BIPM metnini kontrol et).
+- Kaynaklar: https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.dat (IERS Bulletin C; en güncel sayıyı aç) · https://lists.iana.org/hyperkitty/list/tz@iana.org/thread/QXCI2R2IOCR6XHSWBBTYXXE4WT2LEY3R/ (Bulletin C 72'nin tz listesinde yayımı) · https://ftp.iana.org/tz/code/leapseconds (artık saniye listesi). CGPM için: BIPM sitesinden karar metni (yayından önce teyit).
+- Görsel metafor: **Dev bir yılbaşı saati kadranı**: saniye ibresi 59'dan 60. çentiğe (var olmayan çizgi) gidebilecekken, o çentik kâğıttan silgiyle silinir; kırmızı kalem yalnızca "yok olan" 60. saniyeyi çizer. Yan şeritte 1972'den bu yana 27 çentikli bir cetvel.
+- Türkiye bağlantısı: Türkiye saati UTC+3 sabit; "Saatimiz 00:00:00'a Türkiye'de de aynı anda geçecek" ve TRT/Kandilli saat servisi kıyası (kurum adını kullanmadan önce teyit et). 2005'te Türkiye 6 sıfır attı, dünya ise saniyeyi hâlâ eklemeyi tartışıyor.
+- Neden şimdi / tarih: **31 Aralık 2026 gecesi** yayın için ideal; kaçırılırsa 1–2 Ocak "yıl 31.536.000 saniye sürdü" biçiminde.
+- Puan (1-10): 8 · Anlık tarihli, tek cümlelik kanca, "ya ekleniyorsa" merakı; doğruluk güveni yüksek (IERS) ama gelecek kararı belirsiz.
+- Tuzaklar: Artık saniye ile artık yıl (ve artık gün) karıştırılır; bunu ilk 10 saniyede ayır. Dünya'nın dönüşü düzensizdir; "yavaşlıyor" demek tek yönlü bir basitleştirmedir (kısa vadede hızlanma dönemleri var; kesin ifade için IERS'ten teyit). Gelecekteki CGPM kararını kesin tarihle söyleme.
+
+### Çin Seddi uzaydan görünmez: neden, ve kaç kat küçük kalıyor?
+- Kanca: "Çin Seddi uzaydan görünür" diyorlar, ama oradaki bir astronot onu göremedi.
+- Sayılar: Çin Seddi eni yaklaşık **6 m** (kaynaklara göre değişir); ISS yüksekliği yaklaşık **400 km**. Açı: 6 ÷ 400.000 = **1,5 × 10⁻⁵ rad** ≈ **3 yay saniyesi**. Çıplak gözün ayırt etme sınırı yaklaşık **1 yay dakikası** = 60 yay saniyesi → 60 ÷ 3,1 ≈ **19 kat** küçük. Yani 400 km'den göz yalnızca yaklaşık 116 m genişlikteki bir şeridi ayırabilir (400.000 × 2,9 × 10⁻⁴ ≈ 116 m). Yang Liwei (Shenzhou 5, 2003): duvarı göremediğini söyledi. Toplam uzunluk (Çin kültürel miras idaresi 2012 ölçümü) **21.196 km**: **doğrulanamadı** bu turda; yayından önce kaynakla teyit et.
+- Kaynaklar: https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf (NASA) · https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/ (Scientific American) · https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth (Yang Liwei). Leroy Chiao'nun zum lensli fotoğrafı için Universe Today yazısı (tek ikincil kaynak).
+- Görsel metafor: **Göz merceği ve şerit**: kâğıdın ortasında 6 mm'lik bir çizgi (duvar) ve onun 19 katı genişliğinde yarı saydam bir "gözün görebildiği en ince şerit"; çizgi şeridin içinde kaybolur. Kırmızı kalem yalnızca "19 kat" farkını boyar.
+- Türkiye bağlantısı: Duvarın 21.196 km'si, Türkiye'nin doğu-batı uzunluğunun (yaklaşık 1.600 km, teyit et) yaklaşık 13 katı; "Edirne'den Kars'a 13 kez git". Görünür olan şeyle kıyas: İstanbul'un geceki ışıkları uzaydan rahat seçilir (NASA Earth Observatory gece görüntüsü).
+- Neden şimdi / tarih: **Çin Yeni Yılı (6 Şubat 2027; teyit et)** öncesi; Bahar Bayramı yolculuğu önerisiyle ikili yayınlanabilir.
+- Puan (1-10): 8 · Efsane kırıcı, tek cümlelik kanca, hesap kısa ve sağlam; doğruluk güveni orta-yüksek (genişlik değeri kaynağa göre oynar).
+- Tuzaklar: "Hiç görünmez" kesin değil: zum lensli fotoğraflar var, ayrıca ayrıntı ve renk kontrastı önemlidir. Genişlik her bölümde 6 m değildir. Yang Liwei'nin açıklamasını abartma ("hiçbir şey göremedi" de deme: "duvarı göremedi" de).
+
+### Dünyanın en büyük yıllık göçü: 40 günde 9,5 milyar yolculuk
+- Kanca: Çin'de her yıl 40 günde 9,5 milyar yolculuk yapılıyor: bu, Türkiye nüfusunun 110 katı.
+- Sayılar: 2026 Bahar Bayramı yolculuk dönemi (**2 Şubat – 13 Mart 2026**, 40 gün): tahmin **9,5 milyar** (2025'te **9,02 milyar**); sonradan Ulaştırma Bakanlığı **9,4 milyar** olarak revize etti. Demiryolu yaklaşık **540 milyon**, hava yaklaşık **95 milyon**. Hesap: 9,5 × 10⁹ ÷ 40 = **237,5 milyon/gün**; ÷ 86.400 = **≈ 2.749 yolculuk/saniye**. Türkiye nüfusu **86.092.168** (TÜİK, 9 Şubat 2026): 9,5 × 10⁹ ÷ 86.092.168 ≈ **110**. 2027 tahmini henüz yayımlanmadı (genellikle ocak sonu açıklanıyor).
+- Kaynaklar: https://www.caixinglobal.com/2026-02-03/china-forecasts-record-95-billion-trips-during-spring-festival-travel-rush-102410853.html (Caixin) · https://en.people.cn/n3/2026/0129/c90000-20420458.html (People's Daily) · TÜİK 9 Şubat 2026 ADNKS bülteni (nüfus). Not: "yolculuk" kişi sayısı değil, bölgeler arası yolculuk sayısıdır.
+- Görsel metafor: **Tren biletinin kontrol damgası**: tek bir bilet üzerinde saniye başına damga sayacı 2.749'a kadar tırmanır; kâğıdın altında Türkiye nüfusunu temsil eden 110 satır bilet. Kırmızı kalem yalnızca "110 Türkiye" rakamını boyar.
+- Türkiye bağlantısı: Bayram trafiği: Kurban/Ramazan bayramı İstanbul çıkışları (KGM bayram verisi, yayından önce teyit); "Çin'de bir günün yolculuğu, Türkiye'deki bir bayramın birkaç katı".
+- Neden şimdi / tarih: 2027 yolculuk dönemi başlamadan (şubat başı); resmî tahmin ocak sonunda çıkınca sayıları güncelleyip yayınla.
+- Puan (1-10): 7 · Büyük sayı, anlaşılır birim dönüşümü; doğruluk güveni orta (tahmin/revize farkı, "yolculuk" tanımı).
+- Tuzaklar: Her yolculuk ayrı bir kişi değildir (aynı kişi çok sefer). 9,5 tahmindir, 9,4 revize rakamdır. Çin nüfusuna bölüp "herkes 6 yolculuk yaptı" deme: kıyas yanıltıcı olur. Siyasi yorum yok.
+
+### Bir atomun çekirdeği, 100 metrelik stadyumun ortasında 1 milimetrelik bir toz tanesi
+- Kanca: Bir atomu stadyum büyüklüğüne çıkarsan, çekirdeği bir toz tanesi kadar kalır.
+- Sayılar: Atom çapı yaklaşık **10⁻¹⁰ m**; çekirdek çapı yaklaşık **10⁻¹⁵ m** (hidrojen) ile **10⁻¹⁴ m** arası (ağır çekirdek) → oran **10.000 ile 100.000**. Stadyum 100 m ise: 100 ÷ 100.000 = **1 mm** (hidrojen), 100 ÷ 10.000 = **1 cm** (ağır). Kütle: proton/elektron kütle oranı **1.836** → hidrojende çekirdek kütlesi 1.836 ÷ 1.837 ≈ **%99,95**.
+- Kaynaklar: https://physics.nist.gov/cgi-bin/cuu/Value?mpsme (NIST CODATA, proton-elektron kütle oranı; link teyidi) · https://www.britannica.com/science/atom (Britannica; boyut oranları) · ders kitabı kaynağı olarak LibreTexts ya da Feynman Lectures eklenebilir.
+- Görsel metafor: **Stadyumun kuşbakışı planı**: orta yuvarlakta tek bir nokta (çekirdek), tribünlerin en üst sırasında tek bir tozlu elektron noktası; aradaki boşluk kâğıt rengi. Kırmızı kalem yalnızca ortadaki noktayı boyar.
+- Türkiye bağlantısı: Stadyum yerine Atatürk Olimpiyat Stadyumu ya da İstanbul'daki bir mahalle sahası (saha ölçüsünü TFF/TÜİK dışı bir kaynaktan teyit et); "madde aslında neredeyse boşluk" mesajı.
+- Neden şimdi / tarih: Tarihsiz (evergreen).
+- Puan (1-10): 7 · Klasik ama güçlü görsel; sık anlatılan bir benzetme: farkı "1 mm" ile kur. Doğruluk güveni yüksek (oran aralığı belirtilirse).
+- Tuzaklar: Elektronlar "yörüngede dönen toplar" değil, bulut gibi dağılır (basitleştirme olduğunu söyle). "Madde boşluktur" ifadesi fiziksel olarak da kesin değildir; elektron bulutu ve kuvvetler vardır. Çekirdek boyutu elemente göre değişir: aralık ver.
+
+### 2 Ağustos 2027 tutulmasında gün 6 dakika 23 saniye boyunca karanlık olacak
+- Kanca: Yedi ay sonra Mısır'da güneş 6 dakikadan uzun süre kaybolacak.
+- Sayılar: NASA hesabı: azami tam tutulma süresi **6 dk 23 sn = 383 sn** (Luxor yakınları; Luxor şehrinde kaynaklara göre 6 dk 20–22 sn). Yol genişliği yaklaşık **258 km**. 21. yüzyılın en uzunu **22 Temmuz 2009: 6 dk 39 sn = 399 sn** (Sky & Telescope), bu da 2027'yi ikinci en uzun yapar. 8 Nisan 2024 tutulması azami **4 dk 28 sn = 268 sn** (teyit et) → 383 ÷ 268 ≈ **1,43** kat.
+- Kaynaklar: https://skyandtelescope.org/astronomy-news/plan-for-the-2027-eclipse-of-the-century-one-year-from-now/ (Sky & Telescope) · https://www.space.com/total-solar-eclipse-2027-complete-guide-where-when-how-to-see-it (Space.com) · https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027 (ikincil) · NASA GSFC tutulma sayfasını (eclipse.gsfc.nasa.gov) yayından önce ekle.
+- Görsel metafor: **Güneş diski ve Ay diski çizimi**: iki dairenin merkezleri 6 dakika boyunca çakışır; saat kadranında yalnızca 6 dk 23 sn'lik dilim kırmızı boyanır. (Önceki "Güneş 400 kat büyük, 400 kat uzak" önerisi ile aynı seride.)
+- Türkiye bağlantısı: Türkiye'den tam tutulma görülmez; kısmi görünürlük için şehir bazlı tutulma yüzdesi (TimeandDate / NASA) teyit edilmeli. Mısır'da yol, Luxor, Asuan civarında; "Türkiye'den uçakla yaklaşık 3 saat" benzeri bir yerel bağ ancak uçuş süresi teyit edilirse kullanılabilir.
+- Neden şimdi / tarih: **2 Ağustos 2027**; şimdi yalnızca erken tanıtım. 6 Şubat 2027'deki halkalı tutulma (Güney Amerika; teyit et) aya yakın bir "ön tanıtım" fırsatı verebilir.
+- Puan (1-10): 7 · Kanca güçlü, tarih büyük; ama yayın penceresi çok ileride. Doğruluk güveni orta-yüksek.
+- Tuzaklar: Her kaynak "yüzyılın tutulması" der ama 2009 daha uzundu: "en uzun" deme, "ikinci en uzun" de. Kaynaklar süreyi 6 dk 20 ile 6 dk 23 arasında verir (yer ve tanım farkı). Güvenli izleme tavsiyesi vermek istersen resmî gözlem uyarısına yönlendir (sağlık tavsiyesi vermeden).
+
+### Luna 1 Ay'ı 5.995 kilometre ıskaladı: iki buçuk Ay çapı kadar bile değil ama yeterli bir ıskalama
+- Kanca: İnsanlığın Ay'a ilk gönderdiği araç, hedefi 6.000 kilometre ıskaladı.
+- Sayılar: Luna 1 **2 Ocak 1959**'da fırlatıldı; **4 Ocak 1959**'da (yaklaşık 34 saat sonra, 02:59 UTC) Ay yüzeyine **5.995 km** yaklaştı (bazı kaynaklar 5.900–6.400 km arası). Neden: üst kademeyi durdurma sinyali geç gitti, araç fazladan yaklaşık **175 m/s** aldı. Ay çapı **3.474 km** → 5.995 ÷ 3.474 ≈ **1,73 Ay çapı**. Karşılaştırma: İstanbul–Ankara kuş uçuşu yaklaşık 350 km (teyit et) → 5.995 ÷ 350 ≈ **17**. Dünya'nın kaçış hızı **11,2 km/s**: Güneş yörüngesine giren ilk insan yapımı cisim.
+- Kaynaklar: https://en.wikipedia.org/wiki/Luna_1 (ikincil; ölçümler ve ıskalama nedeni) · https://earthsky.org/space/this-date-in-science-luna-1-spacecraft-heads-toward-moon/ (EarthSky) · NASA NSSDCA Luna 1 sayfası (https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-012A; link ve değer teyidi gerekli: bu turda doğrudan okunamadı).
+- Görsel metafor: **Ay ve ıskalanan mesafe cetveli**: Ay'ın tam boyutlu çizimi, yanında 1,73 Ay çapı uzunluğunda kırmızı olmayan bir ölçü çizgisi ve çizginin ucunda bir "mermi izi"; kırmızı kalem yalnızca 5.995 km'yi boyar.
+- Türkiye bağlantısı: İstanbul–Ankara çizgisinin 17 katı uzunluğunda bir ıskalama; "Beşiktaş'tan atıp Kars'ı ıskalamak" gibi bir ölçek benzetmesi (mesafeyi teyit et).
+- Neden şimdi / tarih: **2–4 Ocak 2027** (68. yıl); yalnızca yıldönümü penceresi.
+- Puan (1-10): 6 · Tarihli ve beklenmedik "ıskaladı" kancası; ama kısa ve küçük bir hikâye. Doğruluk güveni orta (ıskalama mesafesi kaynaklarda 5.900–6.400 km).
+- Tuzaklar: "İlk Ay görevi" doğru; "Ay'a ulaşan ilk araç" yanlış (Luna 2, Eylül 1959). Mesafe tanımı (yüzeyden mi, merkezden mi) kaynaklara göre değişir: "yüzeyden" de. Soğuk Savaş tonuna girme.
+
+### Quadrantid meteor yağmuru 4 Ocak'ta: adı artık var olmayan bir takımyıldızdan geliyor
+- Kanca: Bu yılın ilk meteor yağmuru, bir kuyruklu yıldızdan değil, bir asteroitten geliyor.
+- Sayılar: Doruk: **4 Ocak 2027** sabaha karşı; kaynaklara göre **03:25 UTC** (theweather.com, Sterngucker) ya da **05:47 UTC** (EarthSky). Türkiye saati (UTC+3): 06:25 ile 08:47 arası. İstanbul'da güneş doğuşu yaklaşık 08:10 (teyit et) → 05:47 UTC doruğu gün ağardıktan sonra olur. Saatlik meteor sayısı (ZHR) yaklaşık **80–120** (IMO verisi, teyit et). Ay ince hilal: gökyüzü karanlık.
+- Kaynaklar: https://www.theweather.com/news/astronomy/astronomical-calendar-for-january-2027-quadrantids-supermoon-and-an-encounter-with-jupiter-to-start-the-year.html · https://earthsky.org/tonight/best-stargazing-of-2027-top-events/ · https://starwalk.space/en/news/january-meteor-showers · asıl doğrulama için Uluslararası Meteor Örgütü (https://www.imo.net) takvimi.
+- Görsel metafor: **Gökyüzü haritası**: var olmayan "Quadrans Muralis" (duvar kadranı) takımyıldızının çizimi silinir; meteorlar bu sönük çizimden çıkan ışınlar gibi, kırmızı kalem yalnızca radyant noktasını boyar.
+- Türkiye bağlantısı: İstanbul'da şehir ışığı yüzünden saatlik 10 civarı; Anadolu'da karanlık gökyüzü bölgeleri (teyit edilmiş bir bölge adı ekle); "saat 06:00'da kalkıp batıya bak" gibi pratik bir not.
+- Neden şimdi / tarih: **4 Ocak 2027**; yayın 2–3 Ocak.
+- Puan (1-10): 6 · Tarihli ama doruk saati kaynaklar arasında farklı; geçen ay Geminid ile benzer. Doğruluk güveni orta.
+- Tuzaklar: Doruk süresi çok kısa (birkaç saat): bunu belirt. Bulutlu hava ve şehir ışığı gözlemi öldürür. "Ana kaynak asteroit" bilgisini (2003 EH1) ve takımyıldız bilgisini yayından önce IMO/NASA'dan teyit et.
+
+### Titanik'i helyumla kaldırmak için kaç olimpik havuz gerekir? (hesap iskeleti)
+- Kanca: Titanik'i balonlarla yüzeye çıkarmak için kaç olimpik havuz dolusu helyum gerekir?
+- Sayılar: Titanik'in yer değiştirmesi yaklaşık **52.000 ton** (teyit et). Yüzeyde hava yaklaşık **1,2 kg/m³**, helyum yaklaşık **0,18 kg/m³** → kaldırma ≈ **1,0 kg/m³**. 52.000.000 kg ÷ 1,0 ≈ **5,2 × 10⁷ m³**; olimpik havuz **2.500 m³** → 5,2 × 10⁷ ÷ 2.500 ≈ **20.800 havuz**. Ama batık yaklaşık **3.800 m** derinde, su altındaki basınç yaklaşık **380 atm**: helyum çok sıkışır, hesap yüzeydeki değerle yapılamaz. Su altındaki ağırlık, 52.000 ton'dan çok daha az (suyun kaldırması): bu turda doğrulanamadı.
+- Kaynaklar: https://www.britannica.com/topic/Titanic (Britannica; boyut ve ağırlık, derin bağlantıyı teyit et) · NOAA Titanic programı sayfası (yayından önce teyit). Bu hesap için güvenilir bir "tamamlanmış" kaynak bulunamadı: kendi hesabımız olarak etiketle.
+- Görsel metafor: **Havuzlar sırası**: gemi siluetinin yanına sıra sıra olimpik havuz kareleri dizilir; her kare bir balon olur ve gemiyi yukarı çeker. Kırmızı kalem yalnızca "20.800" sayısını boyar.
+- Türkiye bağlantısı: Olimpik havuz yerine İstanbul'daki bir havuz ya da Ataşehir/Beşiktaş ölçeği; "Haliç'in yarısı" gibi bir hacim kıyası (Haliç hacmi teyit edilmeli).
+- Neden şimdi / tarih: Tarihsiz. r/theydidthemath yansımalarında benzer "Titanik'i helyumla kaldır" sorusu 450+ oy almış görünüyor (canlı doğrulama yok).
+- Puan (1-10): 5 · Yaratıcı ve eğlenceli ama fizik (derinlik, basınç) hesabı zor; doğruluk güveni düşük-orta.
+- Tuzaklar: Basınçta gaz yoğunluğu değişir; dipte ağırlık suyun kaldırmasıyla farklıdır. Gerçek bir kurtarma önerisi gibi sunma; "düşünce deneyi" olduğunu söyle. Hatalı sayı riski yüksek: yayınlamadan önce uzman kaynak bul.
+
 ## 2026-12-28 turu
 
 **Tur notu:** Reddit (r/theydidthemath, r/todayilearned vb.), X, Ekşi Sözlük ve Google Trends canlı sıralamalarına bu turda da güvenilir biçimde ulaşılamadı (arama yalnızca üçüncü taraf yansıma sayfaları döndürdü); "şu an viral" iddiası yapılmadı. Yine de r/theydidthemath yansımalarında "Titanik'i kaldırmaya yetecek helyum var mı?" ve "denizaltı kablolarını suşiyle değiştirmek" gibi hayali hesap sorularının ilgi gördüğü görüldü: bu türün (tek nesneyi başka bir nesneye çevirme) bu turdaki önerilere yansıması bilinçli. Web aramasıyla doğrulananlar: ECB'nin 1 Ocak 2002 geçiş verileri (14,89 milyar banknot, yaklaşık 52 milyar sikke, 250.000 ton metal), WMO'nun −89,2 °C Vostok rekoru (21 Temmuz 1983), A23a buzdağının 2026 başında parçalanıp mart sonunda izlemenin bitmesi (ABD Ulusal Buz Merkezi: 20 Mart 2026'da 141 km²), Boğaz'ın en dar yerinin 698–700 m olması, General Sherman'ın hacmi (NPS 1.486,6 m³), TÜİK'in 9 Şubat 2026 ADNKS sonuçları (86.092.168 kişi, +427.224). Ocak 2027 gökyüzü takvimi (Mars'ın 11 Ocak'ta geri harekete başlaması: yalnızca Star Walk, tek kaynak). Tüm aritmetik Python ile yeniden hesaplandı. Tarihli fırsatlar: **1 Ocak 2027** (euro nakitinin 25. yılı), Ocak 2027 boyunca kış soğuğu konusu, **Ocak–Şubat 2027** Mars geri hareketi ve karşıt konumu.

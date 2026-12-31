@@ -59,7 +59,7 @@ Sıralama puana göredir (yüksekten düşüğe).
 - Puan (1-10): 7 · Kanca güçlü, tarih büyük; ama yayın penceresi çok ileride. Doğruluk güveni orta-yüksek.
 - Tuzaklar: Her kaynak "yüzyılın tutulması" der ama 2009 daha uzundu: "en uzun" deme, "ikinci en uzun" de. Kaynaklar süreyi 6 dk 20 ile 6 dk 23 arasında verir (yer ve tanım farkı). Güvenli izleme tavsiyesi vermek istersen resmî gözlem uyarısına yönlendir (sağlık tavsiyesi vermeden).
 
-### Luna 1 Ay'ı 5.995 kilometre ıskaladı: iki buçuk Ay çapı kadar bile değil ama yeterli bir ıskalama
+### Luna 1 Ay'ı 5.995 kilometre ıskaladı: bu, Ay çapının 1,7 katı
 - Kanca: İnsanlığın Ay'a ilk gönderdiği araç, hedefi 6.000 kilometre ıskaladı.
 - Sayılar: Luna 1 **2 Ocak 1959**'da fırlatıldı; **4 Ocak 1959**'da (yaklaşık 34 saat sonra, 02:59 UTC) Ay yüzeyine **5.995 km** yaklaştı (bazı kaynaklar 5.900–6.400 km arası). Neden: üst kademeyi durdurma sinyali geç gitti, araç fazladan yaklaşık **175 m/s** aldı. Ay çapı **3.474 km** → 5.995 ÷ 3.474 ≈ **1,73 Ay çapı**. Karşılaştırma: İstanbul–Ankara kuş uçuşu yaklaşık 350 km (teyit et) → 5.995 ÷ 350 ≈ **17**. Dünya'nın kaçış hızı **11,2 km/s**: Güneş yörüngesine giren ilk insan yapımı cisim.
 - Kaynaklar: https://en.wikipedia.org/wiki/Luna_1 (ikincil; ölçümler ve ıskalama nedeni) · https://earthsky.org/space/this-date-in-science-luna-1-spacecraft-heads-toward-moon/ (EarthSky) · NASA NSSDCA Luna 1 sayfası (https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-012A; link ve değer teyidi gerekli: bu turda doğrudan okunamadı).
